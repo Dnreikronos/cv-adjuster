@@ -453,7 +453,7 @@ Avoid:
 
 ## Page Overflow Rule
 
-Target length: 1-2 pages. When the generated CV exceeds 2 pages, cut in this order:
+Target length: 1-3 pages. When the generated CV exceeds 3 pages, cut in this order:
 
 1. Bullets from the OLDEST roles (cut whole bullets, not partial sentences)
 2. Bullets least relevant to the JD inside older roles
@@ -466,7 +466,7 @@ Never cut from:
 - The summary
 - Contact information
 
-If still over 2 pages after cuts: reduce vertical spacing in LaTeX before removing more content.
+If still over 3 pages after cuts: reduce vertical spacing in LaTeX before removing more content.
 
 ---
 
@@ -1000,7 +1000,7 @@ Before delivering the final CV:
 - [ ] Links are visible and readable
 - [ ] No AI-style filler language remains
 - [ ] No fabricated information exists
-- [ ] CV length is appropriate (usually 1-2 pages)
+- [ ] CV length is appropriate (usually 1-3 pages)
 - [ ] LaTeX compiles successfully
 - [ ] Output filename is correct
 - [ ] Zero em dashes in the final output

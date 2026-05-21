@@ -1,0 +1,41 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[margin=1in]{geometry}
+\usepackage{hyperref}
+
+\ifdefined\pdfglyphtounicode
+\input{glyphtounicode}
+\pdfgentounicode=1
+\fi
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{8pt}
+
+\begin{document}
+
+\textbf{João Roberto Lawall Soares}\\
+blsoaresdev@gmail.com $\cdot$ \href{https://github.com/Dnreikronos}{github.com/Dnreikronos} $\cdot$ \href{https://www.linkedin.com/in/blsoaresdev/}{linkedin.com/in/blsoaresdev} $\cdot$ Brazil (UTC-3, Remote)
+
+\vspace{12pt}
+
+To the Helius team,
+
+I am applying for the Staff Engineer role on the Data Streaming team. Laserstream and the next generation of webhooks sit in exactly the part of the Solana stack I have been building against in my own projects, and the engineering values in the Helius manifesto (performance, simplicity, ownership) match how I prefer to work.
+
+The overlap with my background is direct. In zkSettle, a compliance layer I built for Solana stablecoins, I use Helius webhooks as the indexing path that pins on-chain attestations to Arweave. The on-chain side is an Anchor program with a Token-2022 Transfer Hook that verifies Groth16 proofs through Solana's \texttt{alt\_bn128} syscalls in under 200K compute units, and the off-chain workspace is Rust (axum, OFAC Sparse Merkle Tree, issuer service). So I am already operating in the same surface area you are growing.
+
+On the streaming side, in my current role at RD Saúde (Brazil's largest pharmaceutical retailer) I hardened Apache Kafka consumers with lock-based deduplication, reaching 99.99\% idempotency across the invoicing stream and stopping duplicate generation across 140M+ monthly transactions. I rolled out Datadog Orchestrion auto-instrumentation across 60+ Golang microservices to give on-call engineers real tracing during incidents. On the database side I migrated the layer from Oracle to PostgreSQL and rewrote execution plans, cutting query times by over a minute on the heaviest queries.
+
+On Rust specifically, I contribute regularly to the Zed code editor (70k+ stars): 56 PRs submitted, 30 merged, across GPUI, terminal, multibuffer, LSP, DAP, and platform layers on macOS and Linux/X11. Public proof of how I write production Rust at scale.
+
+I would be glad to talk through Laserstream's current bottlenecks and where I could plug in fastest.
+
+\vspace{12pt}
+
+Best,\\
+João Soares
+
+\end{document}

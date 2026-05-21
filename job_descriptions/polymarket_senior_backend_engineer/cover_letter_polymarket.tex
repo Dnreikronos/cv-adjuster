@@ -1,0 +1,36 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[margin=1in]{geometry}
+\usepackage{hyperref}
+\usepackage{xcolor}
+
+\definecolor{accentcolor}{RGB}{0, 51, 102}
+\hypersetup{colorlinks=true, linkcolor=accentcolor, urlcolor=accentcolor}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{8pt}
+
+\begin{document}
+
+{\large\bfseries João Roberto Lawall Soares}\\
+blsoaresdev@gmail.com $\cdot$ \href{https://github.com/Dnreikronos}{github.com/Dnreikronos} $\cdot$ \href{https://www.linkedin.com/in/blsoaresdev/}{linkedin.com/in/blsoaresdev} $\cdot$ Brazil (UTC-3, US/EU overlap)
+
+\vspace{12pt}
+
+Hiring Team, Polymarket DeFi Trading
+
+Polymarket sits at the rare intersection I actually care about: a high-throughput exchange where on-chain settlement is part of the critical path, not a sidecar. The work described in this role, profiling the CLOB hot path, reducing lock contention without breaking correctness, and reasoning about how confirmations and reorgs ripple into off-chain state, is the kind of problem I want to spend the next years of my career on.
+
+My day job is Go concurrency at scale. At RD Sa\'{u}de I debugged and fixed a race condition in the invoicing pipeline that was causing fiscal compliance failures across 140M+ monthly transactions, then hardened the downstream Kafka consumers with lock-based deduplication to reach 99.99\% idempotency. I rolled out Datadog auto-instrumentation across 60+ Go microservices and refactored goroutine lifecycle and worker pools to cut request latency by 40\%. Tail latency, lock contention, and runtime visibility are familiar territory.
+
+On the Rust and on-chain side, I built DarkPool-Exchange, a ZK dark-pool DEX with a batch-auction matching engine that clears orders every 5 seconds against a Solidity verifier on EVM. I built the Rust circuit code (halo2 / arkworks), the WASM proof generation, and the on-chain integration. I also built zkSettle, a Solana compliance layer that verifies Groth16 proofs in under 200K compute units and reconciles on-chain settlement events with off-chain state via a Helius-webhook indexer. Separately, I have 30 merged PRs to the Zed editor in Rust (70k+ stars on GitHub), including a macOS deadlock fix in the GPUI rendering framework.
+
+That combination, low-latency Go concurrency in production plus Rust and on-chain settlement work on personal infrastructure, is exactly the surface this role asks for. I would love to bring it to the CLOB engine.
+
+Thanks for reading,\\
+João Soares
+
+\end{document}
