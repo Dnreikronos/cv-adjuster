@@ -2,39 +2,43 @@
 \usepackage[utf8]{inputenc}
 \usepackage[margin=1in]{geometry}
 \usepackage{hyperref}
-\usepackage[skip=6pt plus 1pt]{parskip}
+\usepackage{parskip}
 
-\hypersetup{colorlinks=true, urlcolor=blue}
 \pagestyle{empty}
 
 \begin{document}
 
-\noindent Jo\~{a}o Roberto Lawall Soares\\
-Lajeado, RS, Brazil\\
-blsoaresdev@gmail.com\\
-+55 51 991363373\\[12pt]
+\noindent João Roberto Lawall Soares\\
+Lajeado, RS, Brazil (Remote)\\
+blsoaresdev@gmail.com \quad $\cdot$ \quad +55 51 991363373\\
+\href{https://www.linkedin.com/in/blsoaresdev/}{LinkedIn} \quad $\cdot$ \quad \href{https://github.com/Dnreikronos}{GitHub}
 
-\noindent May 7, 2026\\[12pt]
+\vspace{1em}
 
-\noindent Hiring Team\\
-Akuity\\[12pt]
+\noindent May 20, 2026
 
-\noindent Dear Hiring Team,
+\vspace{1em}
 
-I'm applying for the Senior Golang Engineer position at Akuity. I've spent 6+ years building backend systems, with the last 3+ focused on Go. The work you're doing around Argo CD and Kargo is the kind of infrastructure I want to work on -- developer tooling that has to hold up at scale.
+\noindent Hiring Team, Trace Labs\\
+\textit{Re: Rust / Substrate Engineer (OriginTrail Polkadot parachain)}
 
-At my current role (Platform Builders, contracted to RD Sa\'{u}de), I work on a Go platform processing 140M+ monthly transactions. I tracked down and fixed a concurrency bug in the invoicing pipeline that was causing fiscal compliance failures across distributed Kafka consumers. The fix involved mutex-based synchronization to eliminate race conditions, and we deployed it with zero downtime. I also led the database migration from Oracle to PostgreSQL, rewriting execution plans and adding indexes that cut query times by over a minute on the worst cases.
+\vspace{1em}
 
-Before that, at Docile Alimentos, I broke apart a Java monolith into containerized microservices, built Go services that pushed throughput up 50\%, and spent a lot of time tuning PostgreSQL and MongoDB queries. I work with Docker, Kubernetes, AWS, Prometheus, and Grafana day to day.
+\noindent Hi,
 
-Outside of work, I contribute to the Zed code editor, a Rust project with 70k+ GitHub stars. 19 merged PRs across 15+ subsystems -- rendering framework bugs, LSP integration, terminal handling. Working on a developer tool used by thousands of people changed how I think about the developer-facing side of infrastructure. I also built Auto-Issue, a Go backend that takes GitHub issues and produces PRs autonomously, with worktree isolation, a work queue, and PostgreSQL persistence.
+I'm applying for the Rust/Substrate engineer role. OriginTrail's mix of decentralized knowledge graphs, on-chain infrastructure, and core blockchain development in Rust is the area I've been building toward in my open-source work, and the parachain side is where I want to take that next.
 
-I haven't used Argo CD or Kargo directly, but I work with the patterns they rely on: containerized deployments, CI/CD pipelines, and distributed systems on AWS. I pick up new codebases fast -- the Zed work proves that -- and I'd be glad to get into the GitOps tooling you're building.
+The Rust depth is in my public work. I have 30 PRs merged into the Zed editor (70k+ GitHub stars, around 6,800 lines across 15+ subsystems), including a macOS deadlock fix in the GPUI rendering framework and a terminal layout bug rooted in floating-point tolerance. Outside Zed I ship Rust on-chain: halo2 and arkworks circuits plus a proof aggregator for a batch-auction dark pool DEX (Rust client, WASM proof generation, Solidity verifier on EVM), and an Anchor program on Solana verifying Groth16 proofs via \texttt{alt\_bn128} syscalls under 200K compute units, with off-chain services in axum. The data-structure work there (Sparse Merkle Trees, nullifier sets, state compression) sits close to what blockchain internals demand.
 
-I'm based in Brazil (GMT-3), which overlaps with US Eastern time. Happy to discuss further.
+On scalable software, I have six years of paid backend at scale in Go and Java: PostgreSQL, microservices on Kubernetes, Apache Kafka, CI/CD on ArgoCD. At Platform Builders I work on RD Sa\'{u}de's invoicing stack (140M+ monthly transactions), where I led the Oracle to PostgreSQL migration across 60+ services and cut query times by over a minute on the worst aggregations.
 
-\vspace{12pt}
+Honest gaps: I have not shipped a Substrate-based chain in production, and libp2p / semantic web are not yet in my background. The Rust, ZK, data-structures, EVM, WASM, and database pieces are. I learn fast in open codebases (Zed is the evidence), and the parachain ecosystem is where I want to spend the next few years.
+
+I'm in Brazil (UTC-3) and already overlap daily with European teams; I can structure hours around CET.
+
+\vspace{1em}
+
 \noindent Best,\\
-Jo\~{a}o Roberto Lawall Soares
+João Roberto Lawall Soares
 
 \end{document}

@@ -1,0 +1,50 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage{fontspec}
+\setmainfont{lmroman10-regular.otf}[
+    BoldFont = lmroman10-bold.otf,
+    ItalicFont = lmroman10-italic.otf,
+    BoldItalicFont = lmroman10-bolditalic.otf,
+    Ligatures = {TeX, NoCommon}
+]
+\usepackage[margin=1in]{geometry}
+\usepackage{hyperref}
+\usepackage{parskip}
+
+\pagestyle{empty}
+
+\begin{document}
+
+\noindent João Roberto Lawall Soares\\
+Lajeado, RS, Brazil (Remote)\\
+blsoaresdev@gmail.com \quad $\cdot$ \quad +55 51 991363373\\
+\href{https://www.linkedin.com/in/blsoaresdev/}{LinkedIn} \quad $\cdot$ \quad \href{https://github.com/Dnreikronos}{GitHub}
+
+\vspace{1em}
+
+\noindent May 21, 2026
+
+\vspace{1em}
+
+\noindent Hiring Team, Aembit\\
+\textit{Re: Senior Engineer (Identity, Security, Systems)}
+
+\vspace{1em}
+
+\noindent Hi,
+
+I'm applying for the senior engineer role. Workload identity is the kind of problem I want to spend the next stretch on, and the chance to help shape a security product from the ground up with a small team is rare. Your note about supporting engineers transitioning to Rust also matches where my own work has been heading.
+
+The systems engineering I can bring on day one is in Go. Six years of paid backend at scale: I'm currently on the invoicing pipeline at RD Sa\'{u}de, Brazil's largest pharmacy retailer, running across 140M+ monthly transactions. I fixed a concurrency bug there with mutex-based synchronization, hardened Apache Kafka consumers with lock-based deduplication to reach 99.99\% idempotency, and reworked goroutine and worker-pool lifecycles to cut request latency by 40\%. We hold 98\%+ unit test coverage across 60+ microservices under a TDD workflow, on Kubernetes with ArgoCD and Datadog.
+
+My Rust depth is in public work. 30 PRs merged into the Zed editor (70k+ stars), around 6,800 lines across 15+ subsystems, including a macOS deadlock fix in the GPUI rendering framework where re-entrant key status changes froze the UI. Outside Zed I ship Rust on-chain: halo2 and arkworks circuits for a batch-auction dark pool DEX, and an Anchor program on Solana that verifies Groth16 proofs via \texttt{alt\_bn128} syscalls under 200K compute units, with off-chain services in axum.
+
+On identity protocols, I have OAuth (Twitch and Kick) and JWT with refresh-token rotation shipping in givemoney.fun. SAML and production PKI / CA work are not in my background yet; the cryptographic primitives and signature verification side is.
+
+I'm Brazil-based (UTC-3) and overlap daily with US hours.
+
+\vspace{1em}
+
+\noindent Best,\\
+João Roberto Lawall Soares
+
+\end{document}

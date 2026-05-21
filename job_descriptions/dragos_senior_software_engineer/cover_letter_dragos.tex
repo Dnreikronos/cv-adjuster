@@ -1,0 +1,44 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[margin=1in]{geometry}
+\usepackage{hyperref}
+\usepackage{parskip}
+
+\pagestyle{empty}
+
+\begin{document}
+
+\noindent João Roberto Lawall Soares\\
+Lajeado, RS, Brazil (Remote)\\
+blsoaresdev@gmail.com \quad • \quad +55 51 991363373\\
+\href{https://www.linkedin.com/in/blsoaresdev/}{LinkedIn} \quad • \quad \href{https://github.com/Dnreikronos}{GitHub}
+
+\vspace{1em}
+
+\noindent May 18, 2026
+
+\vspace{1em}
+
+\noindent Hiring Team, Dragos\\
+\textit{Re: Senior Software Engineer (Rust)}
+
+\vspace{1em}
+
+\noindent Hi,
+
+I'm writing about the Senior Software Engineer role on the Dragos Platform team. The mission caught my eye more than most postings do: defending the systems that keep water, power, and industrial plants running is the kind of work where bugs have weight. The combination of OT security, Rust, and a matrix-style backend community is what I want to be doing for the next chunk of my career.
+
+My paid track record is six years of backend at scale in Go and Java: PostgreSQL, microservices on Kubernetes, Apache Kafka, distributed tracing with Datadog. At Platform Builders I work on RD Sa\'{u}de's invoicing stack (140M+ monthly transactions). The recent wins that map best to what you're hiring for: fixed a Kafka concurrency bug that was breaking fiscal compliance, hardened consumers to 99.99\% idempotency, led the Oracle to PostgreSQL migration across 60+ microservices, and cut query times by over a minute on the worst offenders. I also helped ship the company's first RAG feature, integrating LLM services directly into the backend, which is the kind of "incorporating AI tools into development workflows" you mention.
+
+The honest note on Rust: I haven't been paid to write it yet, but the depth is there. 30 PRs merged into the Zed editor (70k+ stars), about 6,800 lines across 15+ subsystems, including a macOS deadlock fix in the GPUI rendering framework and a terminal layout bug rooted in floating-point tolerance. Outside Zed I've shipped Rust on-chain: halo2 / arkworks circuits plus a proof aggregator for a batch-auction DEX, and an Anchor program on Solana for a stablecoin compliance layer verifying Groth16 proofs under 200K compute units. The systems instincts from production Go (concurrency, debugging odd production behavior, owning Postgres performance) carry over cleanly.
+
+Networking is where I'd be ramping. I have not worked on VLAN/SDN/VXLAN configurations or firewall integrations in production. I'm flagging it up front because I'd rather you know now than discover it later, and because the rest of the role (Rust, Postgres, microservices, AI integration, third-party device data) is squarely in what I do.
+
+Thanks for reading. Happy to dig into any of the above on a call.
+
+\vspace{1em}
+
+\noindent Best,\\
+João Roberto Lawall Soares
+
+\end{document}

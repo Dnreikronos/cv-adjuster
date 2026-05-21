@@ -1,0 +1,130 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[margin=0.5in]{geometry}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{xcolor}
+\usepackage{hyperref}
+
+\definecolor{headercolor}{RGB}{51, 51, 51}
+\definecolor{subtitlecolor}{RGB}{102, 102, 102}
+\definecolor{accentcolor}{RGB}{0, 102, 204}
+
+\hypersetup{colorlinks=true, linkcolor=accentcolor, urlcolor=accentcolor}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlist[itemize]{leftmargin=*, nosep, itemsep=0.5pt, label=\textbullet}
+
+\titleformat{\section}{\large\bfseries\centering}{}{0em}{}[\titlerule]
+\titlespacing*{\section}{0pt}{6pt}{3pt}
+
+\newcommand{\experienceheader}[4]{
+    \textbf{\color{subtitlecolor}#1} \hfill #2\\
+    \textbf{#3} \hfill \textit{#4}\\
+}
+
+\begin{document}
+
+\begin{center}
+    {\LARGE\bfseries\color{headercolor} Jo\~{a}o Roberto Lawall Soares}\\[3pt]
+    {\large\color{subtitlecolor} Senior Golang Engineer | Kubernetes \& Cloud Infrastructure | Platform Engineering}\\[4pt]
+    {\footnotesize +55 51 991363373 \quad \textbullet \quad blsoaresdev@gmail.com \quad \textbullet \quad \href{https://www.linkedin.com/in/blsoaresdev/}{LinkedIn} \quad \textbullet \quad \href{https://github.com/Dnreikronos}{GitHub} \quad \textbullet \quad Lajeado, RS, Brazil (GMT-3)}
+\end{center}
+
+\section{Summary}
+{\footnotesize Senior Golang Engineer with 6+ years of development experience. 3+ years writing Go services for high-throughput workloads, including a platform processing 140M+ monthly transactions. Day-to-day work spans Kubernetes, Docker, Amazon Web Services (AWS), PostgreSQL, and observability (Prometheus, Grafana). Contribute to the Zed code editor (70k+ stars) in Rust -- 19 merged PRs across rendering, LSP, and terminal subsystems. BS in Computer Science.}
+
+\section{Professional Experience}
+
+\vspace{2pt}
+\experienceheader{Platform Builders}{Brazil (Remote)}{Senior Golang Engineer}{Aug 2025 - Present}
+\textbf{\footnotesize Full-time | RD Sa\'{u}de - Brazil's largest pharmaceutical retailer}
+\begin{itemize}
+    \item {\footnotesize Fixed a concurrency bug in the invoicing pipeline that caused fiscal compliance failures across 140M+ monthly transactions. Used mutex-based synchronization to eliminate the race condition, deployed with zero downtime.}
+    \item {\footnotesize Added mutex-based locking to Apache Kafka consumers, reaching 99.99\% idempotency and stopping duplicate invoice generation entirely.}
+    \item {\footnotesize Migrated the database layer from Oracle to PostgreSQL. Rewrote execution plans and added targeted indexes, cutting query times by over 1 minute on the slowest queries.}
+    \item {\footnotesize Shipped 15+ Golang features with zero production incidents. Reworked goroutine management to reduce system latency by 40\%.}
+    \item {\footnotesize Set up and maintained Docker-based deployment pipelines on Oracle Cloud Infrastructure (OCI). Ran containerized microservices across multiple environments.}
+    \item {\footnotesize Mentored 5 developers on Go concurrency patterns and systems architecture. Team velocity increased 30\% over the following quarter.}
+    \item {\footnotesize Tech Stack: Golang, Apache Kafka, PostgreSQL, Docker, Kubernetes, OCI, REST API, Microservices, CI/CD Pipelines.}
+\end{itemize}
+
+\vspace{2pt}
+\experienceheader{Docile Alimentos LTDA}{Lajeado, RS, Brazil (Remote)}{Backend Engineer}{Jan 2020 - Aug 2025}
+\textbf{\footnotesize Full-time}
+\begin{itemize}
+    \item {\footnotesize Built Golang backend services for data processing. Introduced concurrency patterns that increased throughput by 50\%.}
+    \item {\footnotesize Broke apart a Java/JSF monolith into Spring Boot microservices with containerized deployments via Docker. System performance improved 40\%.}
+    \item {\footnotesize Rewrote indexes on 20+ PostgreSQL queries, averaging 45\% faster execution times. Also optimized MongoDB aggregation pipelines, cutting query times by 85\% (30s reduction).}
+    \item {\footnotesize Automated file imports with RPA, cutting 15 hours/week of manual work (70\% reduction).}
+    \item {\footnotesize Built REST APIs consumed by Angular and React frontends. Shipped 50+ bug fixes and features across Java, Spring Boot, and NestJS services. 98\% delivered on schedule.}
+    \item {\footnotesize Tech Stack: Golang, Java, Spring Boot, NestJS, Docker, Linux, PostgreSQL, MongoDB, SQL Server, REST API, CI/CD.}
+\end{itemize}
+
+\vspace{2pt}
+\experienceheader{Borderless Coding}{London Area, UK (Remote)}{Web3 Technical Mentor \& Ambassador}{Sep 2025 - Present}
+\textbf{\footnotesize Part-time}
+\begin{itemize}
+    \item {\footnotesize Mentored 60+ professionals on smart contract development and blockchain infrastructure. 95\% satisfaction rate across cohorts.}
+    \item {\footnotesize Ran 20+ live workshops on Solidity, Foundry, and Hardhat tooling. 90\% of participants completed the full course.}
+\end{itemize}
+
+\section{Technical Skills}
+
+\vspace{2pt}
+\noindent{\footnotesize
+\textbf{Languages:} Go (Golang), Java, TypeScript, JavaScript, Rust, Solidity, SQL, Bash\\
+\textbf{Cloud \& Infrastructure:} Amazon Web Services (AWS) (EC2, S3, RDS, Lambda, EKS), Oracle Cloud Infrastructure (OCI), Docker, Kubernetes, CI/CD Pipelines, Linux, Terraform\\
+\textbf{Databases:} PostgreSQL, MySQL, MongoDB, Redis, Elasticsearch, SQL Server, Query Optimization\\
+\textbf{Backend \& API Design:} REST API, GraphQL, gRPC, Microservices, Spring Boot, NestJS, Express.js\\
+\textbf{Messaging \& Streaming:} Apache Kafka, RabbitMQ, Amazon SQS, Event-Driven Architecture\\
+\textbf{Observability:} Prometheus, Grafana, OpenTelemetry, ELK Stack, Application Performance Monitoring\\
+\textbf{Systems Design:} Microservices, Clean Architecture, SOLID, Design Patterns, DDD, TDD, Distributed Systems Design\\
+\textbf{DevOps \& Tooling:} Git, GitHub, GitLab, Jira, Agile/Scrum, GitOps Workflows
+}
+
+\section{Open Source Contributions}
+
+\vspace{2pt}
+\noindent\textbf{\footnotesize Zed Editor} \textbullet\ {\footnotesize\href{https://github.com/zed-industries/zed}{GitHub (70k+ Stars)} -- Rust}\\
+{\footnotesize Contributor to Zed, a code editor written in Rust. 53 PRs submitted (19 merged) across 15+ subsystems, totaling 6,800+ lines:}
+\begin{itemize}
+    \item {\footnotesize Found and fixed a macOS deadlock in the GPUI rendering framework where re-entrant key status changes froze the UI. (\href{https://github.com/zed-industries/zed/pull/51035}{\#51035} -- Merged)}
+    \item {\footnotesize Reworked picker selection logic across 11 files so non-selectable entries can no longer confirm unintended actions in the command palette. (\href{https://github.com/zed-industries/zed/pull/50705}{\#50705} -- Merged, +185/-51)}
+    \item {\footnotesize Fixed \texttt{formatter: "auto"} so it skips language servers that cannot actually format, instead of failing silently. (\href{https://github.com/zed-industries/zed/pull/50661}{\#50661} -- Merged)}
+    \item {\footnotesize Stopped the agent panel from stealing focus away from modals on workspace restore. (\href{https://github.com/zed-industries/zed/pull/50511}{\#50511} -- Merged, +116/-62)}
+    \item {\footnotesize Fixed SVG renderer text rendering when system fonts are unavailable in GPUI. (\href{https://github.com/zed-industries/zed/pull/51623}{\#51623} -- Merged, +120/-7)}
+    \item {\footnotesize Fixed visible escape characters in LSP diagnostic messages. (\href{https://github.com/zed-industries/zed/pull/51766}{\#51766} -- Merged, +195/-27)}
+    \item {\footnotesize Also contributed to terminal rendering, semantic tokens, git panel, code folding, debugger, and platform-specific fixes. (\href{https://github.com/zed-industries/zed/pulls?q=author\%3ADnreikronos}{View all PRs})}
+    \item {\footnotesize 5 PRs (all merged) to the OCaml extension: Dune package management, MLX file support, LSP argument forwarding. (\href{https://github.com/zed-extensions/ocaml/pulls?q=author\%3ADnreikronos}{View all PRs})}
+\end{itemize}
+
+\section{Projects}
+
+\vspace{2pt}
+\noindent\textbf{\footnotesize Auto-Issue | Autonomous GitHub Issue Agent} \textbullet\ {\footnotesize\href{https://github.com/yuribodo/auto-issue}{GitHub}}\\
+{\footnotesize Electron + Go app that takes a GitHub issue, sends it to an AI agent, and produces a PR with self-reviewed code. Built the Go backend: multi-provider agent system with PTY streaming, an orchestrator with work queue and concurrency limiter, git worktree isolation per issue, SSE real-time output, and a REST API with 15+ endpoints. GORM with PostgreSQL for persistence.}
+
+\vspace{2pt}
+\noindent\textbf{\footnotesize DarkPool-Exchange | ZK Dark Pool DEX} \textbullet\ {\footnotesize\href{https://github.com/Dnreikronos/DarkPool-Exchange}{GitHub}}\\
+{\footnotesize DEX with private order matching via batch auctions. Built halo2/arkworks ZK circuits in Rust, client-side proof generation (WASM + native CLI), proof aggregation, and Solidity verifier integration.}
+
+\vspace{2pt}
+\noindent\textbf{\footnotesize zkSettle | ZK Compliance Infrastructure for Solana} \textbullet\ {\footnotesize\href{https://github.com/yuribodo/zksettle}{GitHub}}\\
+{\footnotesize Compliance layer for stablecoin fintechs. Built an Anchor program with Transfer Hook verifying Groth16 proofs, nullifier storage on Light Protocol, off-chain Rust services (issuer, OFAC updater, Helius-webhook indexer, axum API gateway).}
+
+\section{Education}
+
+\vspace{2pt}
+\noindent\textbf{\footnotesize Universidade do Vale do Taquari - Univates} \hfill {\footnotesize 2021 - 2025}\\
+{\footnotesize Bachelor's Degree, Computer Science}
+
+\section{Languages}
+
+\vspace{2pt}
+\begin{center}
+{\footnotesize \textbf{English} - Proficient (Professional Working Proficiency) \quad\quad \textbf{Portuguese} - Native Speaker}
+\end{center}
+
+\end{document}

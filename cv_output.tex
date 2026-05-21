@@ -1,136 +1,141 @@
 \documentclass[10pt,a4paper]{article}
+\usepackage[T1]{fontenc}
 \usepackage[utf8]{inputenc}
+\usepackage{lmodern}
 \usepackage[margin=0.5in]{geometry}
 \usepackage{enumitem}
-\usepackage{titlesec}
 \usepackage{xcolor}
 \usepackage{hyperref}
+\usepackage{needspace}
 
-\definecolor{headercolor}{RGB}{51, 51, 51}
-\definecolor{subtitlecolor}{RGB}{102, 102, 102}
-\definecolor{accentcolor}{RGB}{0, 102, 204}
+\ifdefined\pdfglyphtounicode
+\input{glyphtounicode}
+\pdfgentounicode=1
+\fi
+
+\definecolor{headercolor}{RGB}{0, 0, 0}
+\definecolor{accentcolor}{RGB}{0, 51, 102}
 
 \hypersetup{colorlinks=true, linkcolor=accentcolor, urlcolor=accentcolor}
 
 \pagestyle{empty}
 \setlength{\parindent}{0pt}
-\setlist[itemize]{leftmargin=*, nosep, itemsep=0.5pt, label=\textbullet}
+\setlist[itemize]{leftmargin=*, nosep, itemsep=1pt, label=\textbullet}
 
-\titleformat{\section}{\large\bfseries\centering}{}{0em}{}[\titlerule]
-\titlespacing*{\section}{0pt}{6pt}{3pt}
+\newcommand{\cvsection}[1]{%
+    \vspace{5pt}%
+    {\large\bfseries\uppercase{#1}}\\[1pt]%
+    \vspace{1pt}%
+}
 
-\newcommand{\experienceheader}[4]{
-    \textbf{\color{subtitlecolor}#1} \hfill #2\\
-    \textbf{#3} \hfill \textit{#4}\\
+\newcommand{\rolehead}[4]{%
+    \needspace{4\baselineskip}%
+    \textbf{#1} \hfill #2\\
+    \textit{#3} \hfill #4\\
 }
 
 \begin{document}
 
 \begin{center}
-    {\LARGE\bfseries\color{headercolor} Jo\~{a}o Roberto Lawall Soares}\\[3pt]
-    {\large\color{subtitlecolor} Founding Engineer | DeFi \& DEX Architecture | Smart Contracts (Solidity, Rust)}\\[4pt]
-    {\footnotesize +55 51 991363373 \quad \textbullet \quad blsoaresdev@gmail.com \quad \textbullet \quad \href{https://www.linkedin.com/in/blsoaresdev/}{LinkedIn} \quad \textbullet \quad \href{https://github.com/Dnreikronos}{GitHub} \quad \textbullet \quad Lajeado, RS, Brazil (GMT-3)}
+    {\LARGE\bfseries\color{headercolor} João Roberto Lawall Soares}\\[3pt]
+    {\normalsize Backend Engineer | Distributed Systems \& Data Pipelines | Rust \& Solana}\\[4pt]
+    {\footnotesize +55 51 991363373 $\cdot$ blsoaresdev@gmail.com $\cdot$ \href{https://www.linkedin.com/in/blsoaresdev/}{linkedin.com/in/blsoaresdev} $\cdot$ \href{https://github.com/Dnreikronos}{github.com/Dnreikronos} $\cdot$ Brazil (UTC-3) | Remote | US/EU Time Zone Overlap}
 \end{center}
 
-\section{Summary}
-{\footnotesize Engineer building decentralized exchanges and DeFi infrastructure across the smart contract layer, off-chain indexers, keepers, and wallet integrations. Shipped a ZK dark-pool DEX with batch auctions that reduces MEV exposure, a Solana stablecoin compliance protocol verifying Groth16 proofs in under 200K compute units, and production smart contracts in Solidity (Ethereum) and Rust (Solana). 6+ years building production Go systems with tight security and reliability budgets. Used to making pragmatic calls in early-stage environments and mentoring the engineers around me.}
+\cvsection{Summary}
+{\footnotesize Backend engineer with 6+ years building large-scale distributed systems, data pipelines, and high-throughput services. Rust depth proven by 30 merged PRs to the Zed code editor (70k+ stars) across 15+ subsystems, plus Anchor / Rust Solana programs (Token-2022 Transfer Hooks, delegate-authority PDAs, on-chain Groth16 verification via \texttt{alt\_bn128}). Owns the data pipeline for a 140M+ monthly-transaction invoicing system on PostgreSQL and Apache Kafka, cut query times by up to 85\% through schema and index redesign, and mentors engineers on concurrency and performance debugging. Comfortable in ambiguous, high-ownership environments where ingestion, indexing, and retrieval performance is the product.}
 
-\section{Core Skills}
-{\footnotesize
-\textbf{Smart Contracts:} Solidity, Rust (Solana), Anchor, Token-2022, Foundry, Hardhat, Remix IDE, reentrancy guards, gas optimization\\
-\textbf{DeFi \& DEX:} AMMs, order books, batch auctions, hybrid models, liquidity mechanisms, settlement, MEV mitigation, front-running protection, DEX architecture\\
-\textbf{Blockchain Infrastructure:} Ethereum (EVM), Solana, NEAR Protocol, oracles, bridges, cross-chain, SPL tokens, MetaMask, Phantom Wallet integrations\\
-\textbf{Zero-Knowledge:} halo2, arkworks, Groth16 (BN254), Noir, ZK proofs, proof aggregation, on-chain verifiers, Light Protocol state compression\\
-\textbf{Off-Chain Infrastructure:} Indexers (Helius webhooks), keepers, relayers, REST APIs (Go, axum), event-driven architecture, Apache Kafka, Arweave\\
-\textbf{Backend \& Frontend:} Go, Rust, TypeScript, Node.js, NestJS, Next.js, React, Angular, WASM, PostgreSQL, Redis\\
-\textbf{Security \& Operations:} Smart contract testing, security reviews, monitoring, Docker, Kubernetes, CI/CD pipelines, Linux\\
-\textbf{Leadership:} Mentored 60+ Web3 engineers, led 5-engineer team, ran 20+ Solidity workshops
+\cvsection{Professional Experience}
+
+\rolehead{Platform Builders}{Aug 2025 - Present}{Senior Golang Engineer}{Brazil (Remote)}
+{\footnotesize Full-time | RD Sa\'{u}de, Brazil's largest pharmaceutical retailer}
+\nopagebreak
+\begin{itemize}
+    \item {\footnotesize Owned the ingestion and processing pipeline for an invoicing system handling 140M+ monthly transactions; diagnosed and fixed a concurrency bug causing fiscal compliance failures using mutex-based synchronization.}
+    \item {\footnotesize Hardened Apache Kafka consumers with lock-based deduplication and idempotency keys, reaching 99.99\% idempotency and eliminating duplicate writes under retry conditions across the high-throughput pipeline.}
+    \item {\footnotesize Led the migration of the database layer from Oracle to PostgreSQL: redesigned schemas, rewrote execution plans, and added targeted indexes, cutting query times by over 1 minute on the heaviest queries.}
+    \item {\footnotesize Refactored goroutine lifecycle and pool management across backend services, reducing request latency by 40\% through profiling and connection-pool tuning.}
+    \item {\footnotesize Drove the rollout of Datadog Orchestrion auto-instrumentation across 60+ Golang microservices, giving the team request tracing, runtime metrics, and a baseline for performance profiling in production.}
+    \item {\footnotesize Eliminated Oracle Database licensing fees and cut JVM memory footprint by migrating the invoicing stack from Java / Oracle to Golang / PostgreSQL, saving roughly \$10k in licensing and compute.}
+    \item {\footnotesize Architected the company's first AI feature: a Retrieval-Augmented Generation (RAG) system letting users query business rules and endpoint behavior in natural language.}
+    \item {\footnotesize Mentored 5 engineers on Go concurrency patterns, distributed-systems debugging, and service architecture; team velocity rose 30\% the following quarter.}
+    \item {\footnotesize Tech Stack: Golang, Rust, Apache Kafka, PostgreSQL, Docker, Kubernetes, ArgoCD, Datadog, OCI, REST API, Microservices.}
+\end{itemize}
+
+\rolehead{Borderless Coding}{Sep 2025 - Present}{Web3 Technical Mentor \& Ambassador}{USA (Remote)}
+{\footnotesize Part-time}
+\nopagebreak
+\begin{itemize}
+    \item {\footnotesize Mentored 60+ engineers on Solidity smart contracts, Solana / Anchor programs, and blockchain architecture across distributed cohorts. 95\% satisfaction rate.}
+    \item {\footnotesize Ran 20+ live workshops on smart contract development with Foundry, Hardhat, and Anchor; 90\% completion rate.}
+\end{itemize}
+
+\rolehead{Docile Alimentos LTDA}{Jan 2020 - Aug 2025}{Senior Fullstack Engineer}{Brazil (Remote)}
+{\footnotesize Full-time | B2C food manufacturer (\textasciitilde R\$1B annual revenue)}
+\nopagebreak
+\begin{itemize}
+    \item {\footnotesize Built a MongoDB-backed fiscal-document validation service for Accounting. Owned the schema, indexing strategy, and aggregation pipelines, cutting query times by up to 85\% (over 1 minute reduction on the heaviest aggregations).}
+    \item {\footnotesize Rewrote indexes and execution plans on 20+ PostgreSQL queries, averaging 45\% faster execution across high-traffic endpoints.}
+    \item {\footnotesize Built Golang backend services with concurrency patterns (worker pools, fan-out / fan-in pipelines) that increased data-processing throughput by 50\%.}
+    \item {\footnotesize Designed and built a Golang internal platform used by Commercial and Marketing to manage promotional campaigns, replacing manual spreadsheet workflows.}
+    \item {\footnotesize Migrated a Java / JSF monolith to Spring Boot microservices, cutting new-feature delivery time by \textasciitilde3 days per task.}
+    \item {\footnotesize Tech Stack: Golang, Java, Spring Boot, Python, MongoDB, PostgreSQL, SQL Server, Docker, Linux, REST API, Microservices.}
+\end{itemize}
+
+\cvsection{Open Source Contributions}
+
+\noindent\textbf{\footnotesize Zed Editor} {\footnotesize $\cdot$ \href{https://github.com/zed-industries/zed}{github.com/zed-industries/zed} (70k+ Stars), Rust}\\
+{\footnotesize Contributor to Zed, a high-performance code editor written in Rust. 56 PRs submitted (30 merged) across 15+ subsystems, totaling 6,800+ lines of production Rust:}
+\begin{itemize}
+    \item {\footnotesize Found and fixed a macOS deadlock in the GPUI rendering framework where re-entrant key status changes froze the UI. (\href{https://github.com/zed-industries/zed/pull/51035}{\#51035}, Merged)}
+    \item {\footnotesize Reworked picker selection logic across 11 files so non-selectable entries can no longer confirm unintended actions in the command palette. (\href{https://github.com/zed-industries/zed/pull/50705}{\#50705}, Merged, +185/-51)}
+    \item {\footnotesize Debugged and fixed terminal rendering missing the first line due to floating-point tolerance in the layout calculation. (\href{https://github.com/zed-industries/zed/pull/52111}{\#52111}, Merged)}
+    \item {\footnotesize Fixed semantic tokens not appearing when opening a buffer from multibuffer, a core editor path for accurate syntax highlighting. (\href{https://github.com/zed-industries/zed/pull/53712}{\#53712}, Merged)}
+    \item {\footnotesize Fixed \texttt{formatter: "auto"} so it skips language servers that cannot actually format, instead of failing silently. (\href{https://github.com/zed-industries/zed/pull/50661}{\#50661}, Merged)}
+    \item {\footnotesize Fixed deleted files persisting in project search results. (\href{https://github.com/zed-industries/zed/pull/50551}{\#50551}, Merged, +175/-18)}
+    \item {\footnotesize Also contributed to GPUI (font fallback, drag states), DAP debugger, theme selector, markdown rendering, and macOS / Linux platform fixes. (\href{https://github.com/zed-industries/zed/pulls?q=author\%3ADnreikronos}{View all PRs})}
+    \item {\footnotesize 5 PRs (all merged) to the OCaml extension: Dune package management, MLX file support, LSP argument forwarding, project root detection.}
+\end{itemize}
+
+\cvsection{Projects}
+
+\noindent\textbf{\footnotesize zkSettle, ZK Compliance Infrastructure for Solana Stablecoins} {\footnotesize $\cdot$ \href{https://github.com/yuribodo/zksettle}{github.com/yuribodo/zksettle}}\\
+{\footnotesize Solana compliance layer for stablecoin fintechs. Built the Rust and on-chain stack: an Anchor program with a Token-2022 Transfer Hook that verifies Groth16 proofs (BN254) via Solana \texttt{alt\_bn128} syscalls in under 200K compute units, nullifier storage on Light Protocol state compression, and the off-chain Rust workspace (issuer service, OFAC sanctions updater with a Sparse Merkle Tree, Helius-webhook indexer pinning attestations to Arweave, axum API gateway). Proof generation runs in the user's browser via Noir + WASM, so PII never leaves the device.}
+
+\vspace{4pt}
+\noindent\textbf{\footnotesize DarkPool-Exchange, ZK Dark Pool DEX with Batch Auctions} {\footnotesize $\cdot$ \href{https://github.com/Dnreikronos/DarkPool-Exchange}{github.com/Dnreikronos/DarkPool-Exchange}}\\
+{\footnotesize DEX where orders stay encrypted until settlement; the engine matches them in periodic batch auctions (every 5 seconds) with a clearing price per round, cutting front-running and MEV exposure. Built the Rust and on-chain layer: halo2 / arkworks circuits proving order validity, client-side proof generation in Rust (WASM + native CLI), a proof aggregator batching individual proofs into one on-chain verification, and integration with the Solidity verifier and settlement contract.}
+
+\vspace{4pt}
+\noindent\textbf{\footnotesize Pattpay, Web3 Payment Gateway on Solana} {\footnotesize $\cdot$ \href{https://github.com/Dnreikronos/pattpay}{github.com/Dnreikronos/pattpay} (26 Stars, Cypherpunk Hackathon)}\\
+{\footnotesize Anchor / Rust payment program on Solana for one-time and recurring subscription charges. A delegate-authority PDA lets the program debit subscribers automatically via a backend scheduler / processor pipeline (Fastify + Prisma + PostgreSQL). Supports SPL Token and Token-2022 with \textasciitilde400ms finality and <\$0.01 fees.}
+
+\vspace{4pt}
+\noindent\textbf{\footnotesize givemoney.fun, Web3 Streaming Donation Platform} {\footnotesize $\cdot$ \href{https://github.com/Dnreikronos/givememoney.fun-backend}{Backend} \& \href{https://github.com/Dnreikronos/givememoney.fun-crypto}{Contracts}}\\
+{\footnotesize Cross-chain crypto donation platform for Twitch and Kick streamers. Built the Go / Gin / GORM backend (Twitch + Kick OAuth, JWT refresh-token rotation, IP-based rate limiting, Zap + ELK logging, real-time OBS alerts via WebSocket) and the on-chain layer: a Solidity StreamerDonations contract (Foundry + OpenZeppelin) for ETH / ERC-20 donations and an Anchor program on Solana for SOL / SPL Token-2022 donations with PDA-based authorization.}
+
+\cvsection{Skills}
+
+\noindent{\footnotesize
+\textbf{Languages:} Rust, Go (Golang), Solidity, TypeScript, Java, SQL, Python, Bash\\
+\textbf{Systems \& Performance:} Distributed Systems, Data Pipelines, Ingestion \& Indexing, High-Throughput Services, Low-Latency Engineering, Concurrency, Goroutines, Async Rust, Performance Profiling, Backpressure, Idempotency\\
+\textbf{Databases:} PostgreSQL, Schema Design, Query Optimization, Indexing, Execution Plans, Database Migrations, MongoDB, Redis, Elasticsearch, SQL Server\\
+\textbf{Messaging \& Streaming:} Apache Kafka, RabbitMQ, Amazon SQS, Event-Driven Architecture\\
+\textbf{Solana / Web3:} Solana (Rust, Anchor, SPL, Token-2022, Transfer Hooks, PDAs, CPI, \texttt{alt\_bn128}), Helius webhooks, Light Protocol state compression, Ethereum, Solidity, Foundry, Hardhat, ZK Proofs (Groth16, halo2, arkworks, Noir, Circom)\\
+\textbf{Backend:} REST API, gRPC, GraphQL, WebSockets, Microservices, axum, Fastify, Gin, GORM, Spring Boot, NestJS\\
+\textbf{Cloud \& Infrastructure:} AWS (EC2, S3, RDS, Lambda), Oracle Cloud Infrastructure (OCI), Docker, Kubernetes, ArgoCD, Linux, CI/CD Pipelines\\
+\textbf{Observability:} Datadog, Datadog Orchestrion, Grafana, Prometheus, ELK Stack, Distributed Tracing\\
+\textbf{Architecture:} System Design, Distributed Systems Design, Clean Architecture, SOLID, DDD, TDD, Design Patterns\\
+\textbf{Tools:} Git, GitHub, GitLab, Jira, Agile / Scrum
 }
 
-\section{Professional Experience}
+\cvsection{Education}
 
-\vspace{2pt}
-\experienceheader{Borderless Coding}{London Area, UK (Remote)}{Web3 Technical Mentor \& Ambassador}{Sep 2025 -- Present}
-\textbf{\footnotesize Part-time}
-\begin{itemize}
-    \item {\footnotesize Mentored 60+ engineers on Solidity smart contract development, DEX architecture, and DeFi protocol design with a 95\% satisfaction rate across cohorts.}
-    \item {\footnotesize Ran 20+ live workshops on smart contract development, security patterns, and gas optimization using Foundry, Hardhat, and Remix IDE. 90\% completion rate.}
-    \item {\footnotesize Wrote hands-on material covering Ethereum, Solana, AMMs, order books, oracles, and cross-chain primitives. Community grew 200\%.}
-\end{itemize}
-
-\vspace{2pt}
-\experienceheader{Platform Builders}{Brazil (Remote)}{Senior Backend Engineer}{Aug 2025 -- Present}
-\textbf{\footnotesize Full-time | RD Sa\'{u}de -- Brazil's largest pharmaceutical retailer}
-\begin{itemize}
-    \item {\footnotesize Fixed a concurrency bug in a distributed pipeline processing 140M+ monthly transactions. Applied mutex-based synchronization to eliminate the race condition with zero downtime.}
-    \item {\footnotesize Added mutex-based locking to Apache Kafka consumers, reaching 99.99\% idempotency and stopping duplicate event processing across the microservice cluster.}
-    \item {\footnotesize Migrated database layer from Oracle to PostgreSQL. Rewrote execution plans and added targeted indexes, cutting query times by over 1 minute on the slowest queries.}
-    \item {\footnotesize Shipped 15+ features in Go with zero production incidents. Reworked goroutine management to reduce system latency by 40\%.}
-    \item {\footnotesize Mentored 5 engineers on Go concurrency patterns and distributed system architecture. Team velocity went up 30\% over the following quarter.}
-    \item {\footnotesize Tech Stack: Go, Apache Kafka, PostgreSQL, Docker, Kubernetes, CI/CD pipelines, REST APIs, microservices.}
-\end{itemize}
-
-\vspace{2pt}
-\experienceheader{Docile Alimentos LTDA}{Lajeado, RS, Brazil (Remote)}{Backend Engineer}{Jan 2020 -- Aug 2025}
-\textbf{\footnotesize Full-time}
-\begin{itemize}
-    \item {\footnotesize Built Go backend services with concurrency patterns that raised throughput by 50\% in production systems with tight reliability and security requirements.}
-    \item {\footnotesize Broke apart a monolith into microservices behind REST APIs. Performance improved 40\%.}
-    \item {\footnotesize Rewrote indexes on 20+ PostgreSQL queries (45\% average speedup) and reworked MongoDB aggregation pipelines, cutting query times by 85\% (30s reduction).}
-    \item {\footnotesize Shipped 50+ features and fixes across the stack on schedule (98\% on-time delivery).}
-    \item {\footnotesize Tech Stack: Go, Node.js, React, Angular, Docker, Linux, PostgreSQL, MongoDB, REST APIs.}
-\end{itemize}
-
-\section{DeFi \& Web3 Projects}
-
-\vspace{2pt}
-\noindent\textbf{\footnotesize DarkPool-Exchange | ZK Dark Pool DEX with Batch Auctions} \textbullet{} {\footnotesize\href{https://github.com/Dnreikronos/DarkPool-Exchange}{GitHub}}\\
-{\footnotesize Hybrid DEX where orders stay private until settlement. Traders encrypt orders to the operator and the engine matches them in periodic batch auctions (5s rounds) with a uniform clearing price per round, cutting front-running and MEV exposure. Built the Rust and on-chain layer end to end: halo2 / arkworks circuits proving order validity, client-side proof generation in Rust (WASM and native CLI), a proof aggregator that batches per-order proofs into a single on-chain check for gas efficiency, and integration with the Solidity verifier and settlement contract. Order size and price surface only after the round closes.}
-
-\vspace{2pt}
-\noindent\textbf{\footnotesize zkSettle | ZK Compliance Infrastructure for Solana Stablecoins} \textbullet{} {\footnotesize\href{https://github.com/yuribodo/zksettle}{GitHub}}\\
-{\footnotesize Solana compliance layer for stablecoin protocols. Proves travel-rule and sanctions conformance without putting user PII on-chain. Built the Rust and on-chain side: Anchor program with a Token-2022 Transfer Hook that verifies Groth16 proofs (BN254) via Solana \texttt{alt\_bn128} syscalls in under 200K compute units, nullifier storage on Light Protocol state compression, plus the off-chain Rust workspace (issuer service, OFAC sanctions updater with a Sparse Merkle Tree, Helius-webhook indexer pinning attestations to Arweave, axum API gateway). Browser-side proof generation via Noir + WASM keeps PII off the device.}
-
-\vspace{2pt}
-\noindent\textbf{\footnotesize Crypto-Tip | Cross-Chain Tipping Smart Contracts} \textbullet{} {\footnotesize\href{https://github.com/Dnreikronos/crypto-tip}{GitHub (34 Stars)}}\\
-{\footnotesize Smart contracts in Solidity (Ethereum) and Rust (Solana) for open-source funding. Wallet integrations with MetaMask and Phantom. Reentrancy guards, access control, and event-driven on-chain accounting.}
-
-\vspace{2pt}
-\noindent\textbf{\footnotesize givemoney.fun | Web3 Streaming Donation Platform}\\
-{\footnotesize Solidity (Ethereum) and Rust (Solana) smart contracts for streamers to receive on-chain donations. Built reentrancy guards, withdrawal queues, and wallet integrations.}
-
-\vspace{2pt}
-\noindent\textbf{\footnotesize Pattpay | On-Chain Subscription Payments on Solana} \textbullet{} {\footnotesize\href{https://github.com/Dnreikronos/pattpay}{GitHub (Cypherpunk Hackathon)}}\\
-{\footnotesize Recurring billing on Solana with sub-second finality. Smart contracts handle authorization, scheduled SPL token transfers, and on-chain accounting under tight compute budgets.}
-
-\vspace{2pt}
-\noindent\textbf{\footnotesize Proof Of Learn | NEAR Protocol + ZK Credentials} \textbullet{} {\footnotesize\href{https://github.com/Dnreikronos/proof-of-learn}{GitHub (NearX \& ZKVerify Hackathon)}}\\
-{\footnotesize NEAR Protocol smart contracts that issue NFT credentials backed by zero-knowledge proofs. Integrates AI-generated learning roadmaps with on-chain incentive mechanisms.}
-
-\section{Open Source Contributions}
-
-\vspace{2pt}
-\noindent\textbf{\footnotesize Zed Editor} \textbullet{} {\footnotesize\href{https://github.com/zed-industries/zed}{GitHub (70k+ Stars)} -- Rust}\\
-{\footnotesize 56 PRs (30 merged) across 15+ subsystems, totaling 6,800+ lines in Rust:}
-\begin{itemize}
-    \item {\footnotesize Fixed a macOS deadlock in the GPUI rendering framework where re-entrant key status changes froze the UI. (\href{https://github.com/zed-industries/zed/pull/51035}{\#51035} -- Merged)}
-    \item {\footnotesize Reworked picker selection logic across 11 files so non-selectable entries no longer trigger unintended actions. (\href{https://github.com/zed-industries/zed/pull/50705}{\#50705} -- Merged, +185/-51)}
-    \item {\footnotesize Fixed visible escape characters in LSP diagnostic messages rendered via markdown. (\href{https://github.com/zed-industries/zed/pull/51766}{\#51766} -- Merged, +195/-27)}
-    \item {\footnotesize Fixed semantic tokens not appearing when opening a buffer from multibuffer. (\href{https://github.com/zed-industries/zed/pull/53712}{\#53712} -- Merged)}
-    \item {\footnotesize Additional contributions to GPUI, DAP debugger, theme selector, markdown rendering, terminal, and platform-specific macOS/Linux fixes. (\href{https://github.com/zed-industries/zed/pulls?q=author\%3ADnreikronos}{View all PRs})}
-\end{itemize}
-
-\section{Education}
-
-\vspace{2pt}
-\noindent\textbf{\footnotesize Universidade do Vale do Taquari -- Univates} \hfill {\footnotesize 2021 -- 2025}\\
+\noindent\textbf{\footnotesize Universidade do Vale do Taquari, Univates} \hfill {\footnotesize 2021 - 2025}\\
 {\footnotesize Bachelor's Degree, Computer Science}
 
-\section{Languages}
+\cvsection{Languages}
 
-\vspace{2pt}
-\begin{center}
-{\footnotesize \textbf{English} -- Professional Working Proficiency \quad\quad \textbf{Portuguese} -- Native Speaker}
-\end{center}
+\noindent{\footnotesize \textbf{English}, Proficient (Professional Working Proficiency) \quad \textbf{Portuguese}, Native Speaker}
 
 \end{document}

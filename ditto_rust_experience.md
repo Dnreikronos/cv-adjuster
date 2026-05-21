@@ -1,0 +1,5 @@
+# Please tell me a bit about your commercial experience with Rust
+
+Honest answer: I haven't been paid to write Rust yet. It's been open source and serious side projects, but the depth is there. 30 PRs merged into the Zed editor (70k+ stars), about 6,800 lines across 15+ subsystems. The ones I'd point to first: a macOS deadlock fix in the GPUI rendering framework, a terminal layout bug rooted in floating-point tolerance, and a picker-selection rework touching 11 files. Outside Zed I've shipped Rust on-chain work too: halo2 / arkworks circuits plus a proof aggregator for a batch-auction DEX, and an Anchor program for a Solana stablecoin compliance layer that verifies Groth16 proofs under 200K compute units.
+
+My paid day job has been Golang at scale (services behind 140M+ monthly transactions), so the systems instincts around concurrency and debugging weird production behavior carry over. Treat me as someone who's been writing Rust seriously in public for a while, but who'd be doing it commercially for the first time at Ditto.

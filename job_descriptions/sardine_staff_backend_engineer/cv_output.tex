@@ -1,0 +1,123 @@
+\documentclass[10pt,letterpaper]{article}
+\usepackage{fontspec}
+\defaultfontfeatures{Ligatures={TeX,NoCommon}}
+\setmainfont{lmroman10-regular.otf}[
+  BoldFont=lmroman10-bold.otf,
+  ItalicFont=lmroman10-italic.otf,
+  BoldItalicFont=lmroman10-bolditalic.otf
+]
+\setmonofont{lmmono10-regular.otf}
+\usepackage[margin=0.5in]{geometry}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage[hidelinks]{hyperref}
+\usepackage{needspace}
+
+\definecolor{headercolor}{HTML}{1A1A1A}
+\definecolor{sectioncolor}{HTML}{222222}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlist[itemize]{leftmargin=*, nosep, itemsep=2pt, label=\textbullet}
+
+\newcommand{\sectiontitle}[1]{%
+  \vspace{8pt}%
+  {\color{sectioncolor}\large\bfseries\MakeUppercase{#1}}\par%
+  \vspace{3pt}%
+}
+
+\newcommand{\role}[4]{%
+  \needspace{4\baselineskip}%
+  \textbf{#1} \hfill #4 \\
+  \textit{#3} \hfill #2 \\
+  \nopagebreak
+}
+
+\begin{document}
+
+\begin{center}
+  {\Huge\bfseries\color{headercolor} João Roberto Lawall Soares} \\[4pt]
+  {\normalsize Staff Backend Engineer | Golang | Distributed Systems | Regulated Domains} \\[4pt]
+  {\small blsoaresdev@gmail.com | \href{https://github.com/Dnreikronos}{github.com/Dnreikronos} | \href{https://linkedin.com/in/blsoaresdev}{linkedin.com/in/blsoaresdev} | Brazil (UTC-3) | Remote | US/EU Time Zone Overlap}
+\end{center}
+
+\sectiontitle{Summary}
+Backend engineer with 6+ years building production Golang services on Kubernetes, focused on high-throughput data processing, real-time event pipelines, and regulated-domain reliability. At Brazil's largest pharmaceutical retailer, owns a Kafka-driven invoicing platform processing 140M+ monthly fiscal transactions under NF-e regulatory rules, including critical concurrency work and idempotency hardening for audit traceability. Builds highly available APIs and complex data integrations across 60+ Go microservices, with cross-team technical leadership and architectural ownership across the platform.
+
+\sectiontitle{Professional Experience}
+
+\role{Platform Builders / RD Sa\'{u}de}{Brazil (Remote)}{Senior Golang Engineer}{Aug 2025 - Present}
+\textbf{Full-time | RD Sa\'{u}de, Brazil's largest pharmaceutical retailer (regulated fiscal domain)}
+\begin{itemize}
+  \item Fixed a concurrency bug in the invoicing pipeline that caused fiscal compliance failures across 140M+ monthly transactions, using mutex-based synchronization to eliminate the race condition.
+  \item Hardened Apache Kafka consumers with lock-based deduplication, reaching 99.99\% idempotency and stopping duplicate fiscal-document generation in a real-time event pipeline.
+  \item Built and maintained backend services integrating with NF-e regulatory reporting workflows, ensuring auditable transaction records across the invoicing platform.
+  \item Migrated the database layer from Oracle to PostgreSQL across critical compliance services. Rewrote execution plans and added targeted indexes, cutting query times by over 1 minute on the slowest queries.
+  \item Refactored goroutine lifecycle and pool management across backend services, reducing request latency by 40\% under peak load.
+  \item Rolled out Datadog Orchestrion auto-instrumentation across 60+ Golang microservices, giving full request tracing and runtime visibility for compliance auditability and regulatory examinations.
+  \item Maintained 98\%+ unit test coverage across 60+ Golang microservices, catching regressions before they reached the fiscal-compliance pipeline.
+  \item Helped ship the company's first Retrieval-Augmented Generation (RAG) feature for natural-language queries against internal business rules and endpoint behavior.
+  \item Mentored 5 engineers on Go concurrency patterns, distributed systems design, and code review standards. Team velocity rose 30\% in the following quarter.
+  \item Tech Stack: Golang, Apache Kafka, PostgreSQL, Docker, Kubernetes, ArgoCD, Datadog, Oracle Cloud Infrastructure (OCI), REST APIs, gRPC, Microservices.
+\end{itemize}
+
+\role{Borderless Coding}{USA (Remote)}{Web3 Technical Mentor \& Ambassador}{Sep 2025 - Present}
+\textbf{Part-time}
+\begin{itemize}
+  \item Mentored 60+ engineers on Solidity smart contracts, on-chain compliance patterns, and blockchain architecture (95\% satisfaction across cohorts).
+  \item Ran 20+ live workshops on smart-contract development with Foundry, Hardhat, and Remix IDE; 90\% completion rate.
+  \item Grew the technical community by 200\% via hands-on content on Ethereum, Solana, and DeFi protocols.
+\end{itemize}
+
+\role{Docile Alimentos LTDA}{Brazil (Remote)}{Senior Fullstack Engineer}{Jan 2020 - Aug 2025}
+\textbf{Full-time | B2C food manufacturer (\textasciitilde R\$1B annual revenue)}
+\begin{itemize}
+  \item Built a MongoDB-backed rules engine for the Accounting team that auto-validates fiscal documents (NF-e) against user-defined rule sets, an in-house compliance and screening pipeline analog to AML rule engines. Owned the database and indexing strategy, cutting query times by up to 85\% (over 1 minute on the heaviest aggregations).
+  \item Owned end-to-end system design, architecture, and implementation of a Golang internal platform used by Commercial and Marketing teams to manage promotional campaigns for B2C clients, replacing manual spreadsheet workflows.
+  \item Built Golang backend data-processing services. Introduced concurrency patterns that increased throughput by 50\%.
+  \item Rewrote indexes on 20+ PostgreSQL queries, averaging 45\% faster execution times.
+  \item Migrated a Java/JSF monolith to Spring Boot microservices, cutting new-feature delivery time by roughly 3 days per task and resolving long-standing reliability issues from the legacy system.
+  \item Tech Stack: Golang, Java, Spring Boot, Python, MongoDB, PostgreSQL, SQL Server, Docker, Linux, REST APIs, Microservices.
+\end{itemize}
+
+\sectiontitle{Open Source Contributions}
+\textbf{Zed Editor} | \href{https://github.com/zed-industries/zed}{github.com/zed-industries/zed} (70k+ stars, Rust) \\
+56 PRs submitted (30 merged) across 15+ subsystems, totaling 6,800+ lines:
+\begin{itemize}
+  \item Fixed a macOS deadlock in the GPUI rendering framework where re-entrant key status changes froze the UI (PR \#51035, merged).
+  \item Reworked picker selection logic across 11 files so non-selectable entries no longer confirm unintended actions in the command palette (PR \#50705, merged).
+  \item Fixed \texttt{formatter: "auto"} to skip language servers that cannot actually format, instead of failing silently (PR \#50661, merged).
+  \item Fixed visible escape characters in LSP diagnostic messages rendered via markdown (PR \#51766, merged).
+  \item Also contributed to GPUI internals, DAP debugger, theme selector, markdown rendering, and platform-specific fixes on macOS and Linux; plus 5 merged PRs to the Zed OCaml extension.
+\end{itemize}
+
+\sectiontitle{Projects}
+\textbf{zkSettle} | ZK Compliance Infrastructure for Solana Stablecoins | \href{https://github.com/yuribodo/zksettle}{github.com/yuribodo/zksettle} \\
+Solana compliance layer for stablecoin fintechs. Proves travel-rule and sanctions conformance without putting user PII on-chain. Built the on-chain layer (Anchor program with Token-2022 Transfer Hook verifying Groth16 proofs in under 200K compute units, nullifier storage on Light Protocol state compression) and the off-chain Rust workspace (issuer service, OFAC sanctions updater with a Sparse Merkle Tree, Helius-webhook indexer pinning attestations to Arweave, axum API gateway). Direct overlap with KYC, sanctions screening, and AML reporting workflows.
+
+\textbf{Auto-Issue} | Autonomous GitHub Issue Agent | \href{https://github.com/yuribodo/auto-issue}{github.com/yuribodo/auto-issue} \\
+Electron desktop and Go backend tool driving a Kanban of GitHub issues through AI agents. Built the Go backend: REST + SSE API, per-issue git worktree isolation, multi-provider agent orchestration with a self-review and human-approval loop, PostgreSQL-backed state.
+
+\textbf{givemoney.fun} | Web3 Streaming Donation Platform | \href{https://github.com/Dnreikronos/givememoney.fun-backend}{github.com/Dnreikronos/givememoney.fun-backend} \\
+Crypto donation platform for Twitch and Kick streamers. Built the Go/Gin/GORM backend (Twitch and Kick OAuth, JWT refresh-token rotation, IP-based rate limiting, Zap + ELK logging) and the on-chain layer: Solidity StreamerDonations contract (Foundry + OpenZeppelin) for ETH/ERC-20 and an Anchor program on Solana for SOL/SPL Token-2022 with PDA-based authorization.
+
+\sectiontitle{Skills}
+\textbf{Languages:} Go (Golang), Java, TypeScript, JavaScript, Rust, Solidity, SQL, Bash \\
+\textbf{Backend:} Highly Available APIs, REST APIs, gRPC, Microservices, Spring Boot, NestJS, Event-Driven Architecture, Distributed Systems \\
+\textbf{Data \& Messaging:} Apache Kafka, RabbitMQ, Amazon SQS, Real-Time Event Pipelines, High-Throughput Data Processing \\
+\textbf{Databases:} PostgreSQL, MongoDB, Redis, Elasticsearch, MySQL, SQL Server, Query Optimization, Indexing Strategy \\
+\textbf{Cloud \& Infrastructure:} Amazon Web Services (AWS: EC2, S3, RDS, Lambda), Oracle Cloud Infrastructure (OCI), Docker, Kubernetes, ArgoCD, CI/CD Pipelines, Linux \\
+\textbf{Observability:} Datadog, Datadog Orchestrion, Grafana, Prometheus, ELK Stack, Application Performance Monitoring, Audit Logging \\
+\textbf{Architecture:} Clean Architecture, SOLID, Domain-Driven Design (DDD), Test-Driven Development (TDD), System Design, Complex System Integrations \\
+\textbf{Regulated Domains:} NF-e Fiscal Compliance, Transaction Monitoring, Rules-Engine Validation, Alert Pipelines, Auditability, Idempotent Event Processing, Regulatory Reporting Integrations \\
+\textbf{Web3:} Solidity, Solana (Rust/Anchor), Smart Contracts, Ethereum, Zero-Knowledge Proofs, Token-2022 \\
+\textbf{Tools:} Git, GitHub, GitLab, Jira, Agile/Scrum
+
+\sectiontitle{Education}
+\textbf{Universidade do Vale do Taquari (Univates)} | 2021 - 2025 \\
+Bachelor's Degree, Computer Science
+
+\sectiontitle{Languages}
+\textbf{English} - Professional Working Proficiency \quad\quad \textbf{Portuguese} - Native Speaker
+
+\end{document}

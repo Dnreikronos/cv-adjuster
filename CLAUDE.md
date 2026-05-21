@@ -88,6 +88,15 @@ Analyze:
 - Remote/distributed collaboration
 - Project scale
 - Performance/security/reliability achievements
+- Years of experience per technology (compute from role date ranges)
+
+### Years-of-Experience Check
+
+If the JD states "5+ years of X", verify the actual years of professional X usage in the base CV.
+
+- If years match or exceed: include the technology prominently
+- If short: do NOT claim the requirement. Reframe adjacent experience (e.g., "production Python services" instead of claiming a missing year count)
+- Never fabricate dates or extend role ranges to reach a year threshold
 
 ---
 
@@ -96,6 +105,10 @@ Analyze:
 Extract and classify:
 
 ### Hard Requirements
+
+Split every hard requirement into two buckets. ATS and recruiters weight "required" much higher than "preferred":
+
+**Must-Have** (explicit signals: "required", "must have", "X+ years", listed under Requirements):
 - Languages
 - Frameworks
 - Infrastructure
@@ -104,6 +117,13 @@ Extract and classify:
 - DevOps tooling
 - Security/compliance
 - Methodologies
+
+**Nice-to-Have** (explicit signals: "preferred", "bonus", "a plus", listed under Nice to Have):
+- Same categories, but secondary stack
+
+Treatment:
+- Must-Have keywords MUST appear in Summary, Skills, and at least one Experience bullet
+- Nice-to-Have keywords appear in Skills only, unless genuinely strong experience exists
 
 ### Soft Requirements
 - Communication
@@ -120,6 +140,8 @@ Extract and classify:
 - IC vs leadership
 - Remote-first culture
 - Timezone requirements
+- Location / work authorization / visa sponsorship (ATS often filters first on these)
+- Country, region, or timezone overlap requirements
 
 ### Keywords
 Extract:
@@ -146,6 +168,108 @@ Priority order:
 6. Older or less relevant experience
 
 Most relevant bullets should appear FIRST inside each role.
+
+### Seniority Alignment
+
+Compare candidate seniority to the JD level before generating bullets:
+
+- JD junior, candidate senior: trim staff-level signals (architecture decisions, mentorship, team leadership). Emphasize hands-on implementation. Avoid sounding overqualified, which triggers auto-rejection.
+- JD senior, candidate matches: keep ownership, scope, and impact bullets prominent.
+- JD senior, candidate junior: do not apply. Do not inflate scope to bridge the gap.
+- JD principal/staff, candidate senior: only apply if the base CV shows genuine staff-level scope (cross-team, multi-system, technical strategy). Otherwise skip.
+
+---
+
+## Step 4 - Order Sections by JD Signal
+
+Section order is NOT fixed. Reorder based on what the JD weighs most.
+
+Default base order:
+1. Summary
+2. Professional Experience
+3. Skills
+4. Open Source Contributions
+5. Projects
+6. Education
+7. Languages / Certifications
+
+Adjust based on JD signal:
+
+### JD emphasizes proof of work (Senior/Staff, OSS-heavy, product-engineering)
+Promote artifacts above Skills:
+1. Summary
+2. Professional Experience
+3. Open Source Contributions
+4. Projects
+5. Skills
+6. Education
+7. Languages
+
+Triggers:
+- "Open source contributions" listed in requirements
+- Mentions of specific OSS projects, ecosystems, communities
+- Staff/Principal/Senior IC roles where artifacts > keyword match
+- Product engineering, developer tooling, dev experience roles
+- The candidate has substantial OSS work (e.g., merged PRs to notable projects)
+
+### JD emphasizes specific tech stack match (ATS-driven, recruiter-heavy)
+Keep Skills high for keyword density near top:
+1. Summary
+2. Professional Experience
+3. Skills
+4. Projects
+5. Open Source Contributions
+6. Education
+7. Languages
+
+Triggers:
+- Heavy bullet list of required technologies
+- Recruiter-style language ("must have X, Y, Z")
+- Enterprise / regulated industries where ATS filtering is aggressive
+- Roles where the company filters first on keywords
+
+### JD emphasizes education or research
+Promote Education:
+1. Summary
+2. Education
+3. Professional Experience
+4. Projects / Publications
+5. Open Source Contributions
+6. Skills
+
+Triggers:
+- "PhD required" / "Masters preferred"
+- Research roles, ML/AI research, academic-adjacent positions
+- New-grad roles where work history is short
+
+### Rationale
+
+For Staff/Senior candidates with strong artifacts, Skills is just a keyword surface for ATS. The artifacts are the proof a hiring manager actually evaluates on. Burying Projects + OSS under Skills wastes the strongest signal.
+
+For roles where ATS filtering is the first gate, keyword proximity to the top of the document matters more than artifact depth, so Skills moves up.
+
+Always justify the chosen order when explaining major optimization decisions in Step 6 of the workflow.
+
+---
+
+## Step 5 - Build Keyword Coverage Matrix
+
+Before compiling, build a coverage matrix that maps every Must-Have and high-priority Nice-to-Have keyword from the JD to its location(s) in the generated CV.
+
+Format (one row per keyword):
+
+```text
+| Keyword            | Required | Summary | Skills | Experience | Projects | Count |
+|--------------------|----------|---------|--------|------------|----------|-------|
+| Kubernetes         | yes      | yes     | yes    | yes (3x)   | no       | 5     |
+| Terraform          | yes      | no      | yes    | no         | no       | 1     |  <-- gap
+| OpenTelemetry      | nice     | no      | yes    | no         | no       | 1     |
+```
+
+Rules:
+- Every Must-Have with Count = 0 is a blocker. Fix before delivery.
+- Every Must-Have should appear at least once in Experience or Projects, not Skills alone.
+- Save the matrix to the per-application archive (see Output Rules) as `coverage.md`.
 
 ---
 
@@ -327,6 +451,23 @@ Avoid:
 - Multi-sentence bullets
 - Dense explanations
 
+## Page Overflow Rule
+
+Target length: 1-2 pages. When the generated CV exceeds 2 pages, cut in this order:
+
+1. Bullets from the OLDEST roles (cut whole bullets, not partial sentences)
+2. Bullets least relevant to the JD inside older roles
+3. Secondary projects with no keyword overlap
+4. Skills not referenced by the JD at all
+
+Never cut from:
+- The most recent role (always full set of bullets)
+- The role most relevant to the JD
+- The summary
+- Contact information
+
+If still over 2 pages after cuts: reduce vertical spacing in LaTeX before removing more content.
+
 ---
 
 ## Technical Depth
@@ -347,6 +488,21 @@ Strong:
 
 ---
 
+# Job Title Alignment
+
+The header job title must remain truthful. Never replace the actual title with the JD's title.
+
+Allowed:
+- Keep the actual title in the role header
+- Mirror the JD's title language inside the Summary if scope genuinely matches (e.g., the role was titled "Software Engineer" but spanned ownership of distributed systems, the summary may use "backend engineer focused on distributed systems")
+- Append `(equivalent to Senior Backend Engineer)` only when scope, responsibility, and seniority genuinely match the JD title
+
+Never:
+- Rewrite a "Software Engineer" title to "Senior Software Engineer" in the role header
+- Inflate "Engineer" to "Tech Lead" or "Staff Engineer" without scope evidence
+
+---
+
 # Formatting Rules for ATS
 
 ## Layout
@@ -363,6 +519,58 @@ NEVER use:
 - Floating elements
 - Multi-column layouts
 - Absolute positioning
+
+## Typography Rules for ATS
+
+### Avoid Italic for Keywords
+
+Never apply italic styling to any keyword, technology name, tool, framework, or skill term.
+
+Italic is acceptable only for:
+- Role titles in role headers
+- Publication titles
+
+Reason: older ATS parsers (Taleo, iCIMS in certain configurations) strip italic styling or misread italic glyphs depending on font embedding, which can drop or distort technology keywords during extraction. Bold and underline are safe.
+
+### Minimum Text Contrast
+
+All body text MUST be pure black (`#000000`) on white.
+
+Accent color (section headers, name) may use dark navy or charcoal, but never lighter than `#444444`.
+
+Banned: any text lighter than `#444444`.
+
+Reason: some ATS pipelines re-rasterize PDFs and run OCR as a fallback when text extraction yields low confidence. Low-contrast text fails OCR, and the affected fields drop entirely.
+
+### No Horizontal Rules as Section Dividers
+
+Never use `\hrule`, `\rule`, `\hline`, or `\noalign{\hrule}` to separate sections.
+
+Use whitespace plus a bold uppercase heading instead:
+
+```latex
+\vspace{8pt}
+\textbf{\uppercase{Professional Experience}}
+\vspace{4pt}
+```
+
+Reason: graphics-object rules can break parsers that detect section boundaries via font-delta heuristics, causing the bullets immediately after the rule to be attributed to the previous section.
+
+### Page-Break Protection Inside Roles
+
+A single role MUST never split across pages. Force the role header and its first bullets to stay together:
+
+```latex
+\needspace{3\baselineskip}
+\textbf{Company Name} \hfill Jan 2024 - Present \\
+\textit{Role Title}
+\nopagebreak
+\begin{itemize}
+\item ...
+\end{itemize}
+```
+
+Reason: some ATS (certain Workday and Greenhouse configurations) parse PDFs page-by-page. A role split across pages is parsed as two separate experience entries, with the second entry missing its title and company, polluting the parsed work history.
 
 ---
 
@@ -407,6 +615,33 @@ Preferred:
 
 Avoid inconsistent formats.
 
+### Date Placement
+
+Dates MUST appear on the SAME line as the role/company, right-aligned with `\hfill`:
+
+```latex
+\textbf{Company Name} \hfill Jan 2024 - Present \\
+\textit{Role Title}
+```
+
+Never place dates:
+- On a separate line above or below the role
+- In a side column
+- Centered or left-aligned on their own line
+
+Reason: dates on a separate line are frequently mis-attributed to the adjacent role by ATS parsers. Same-line placement preserves the role↔date pairing in `pdftotext` extraction order.
+
+## Role Header Order
+
+Within each role block, the field order MUST be:
+
+1. Company (bold)
+2. Role title
+3. Dates (right-aligned via `\hfill` on the same line as Company)
+4. Location (optional, same line as Role or below)
+
+Many ATS parsers use positional pattern matching tuned to `Company → Role → Dates`. Reordering (e.g., `Role → Company → Dates`) confuses parsers and can drop the company name from the parsed experience entry.
+
 ---
 
 ## Contact Information
@@ -423,6 +658,31 @@ Do NOT place critical information in:
 - Headers
 - Footers
 - Icons-only sections
+
+### Contact Block Layout
+
+The contact block MUST be a single line (or at most two lines) directly below the name, with fields separated by a pipe `|` or middle dot `·`:
+
+```text
+João Soares
+blsoaresdev@gmail.com | github.com/Dnreikronos | linkedin.com/in/... | Location
+```
+
+Never:
+- Split contact fields across left and right columns
+- Use a sidebar for contact info
+- Place fields in a multi-block grid
+
+Reason: multi-block contact layouts cause ATS parsers to extract fields out of order, so the email can end up in the phone field or get dropped entirely.
+
+### No Photos, No Icon-Fonts
+
+Never include:
+- Profile photo
+- Company logos
+- Icon-font glyphs (FontAwesome social icons, Material Icons, etc.)
+
+Reason: icon-font glyphs use Private Use Area Unicode codepoints that extract as garbage characters next to the contact info, polluting the email and phone fields. Photos auto-fail many US/UK ATS for bias-compliance reasons (Workday, Greenhouse on EEO-strict configurations).
 
 ---
 
@@ -493,6 +753,40 @@ Use simple bullets:
 \end{itemize}
 ```
 
+### Bullet Character Whitelist
+
+Only `•` (U+2022) or `-` (hyphen-minus) are permitted as bullet markers.
+
+Never use:
+- `▸ ★ ➤ → ◦ ●` (extended dingbats)
+- Any emoji
+- Custom Unicode glyphs
+
+Reason: exotic bullet glyphs extract as `?`, `□`, or get dropped entirely by `pdftotext` and ATS parsers, which then mis-attribute or lose the bullet's text.
+
+### Single-Level Bullets Only
+
+Never nest `itemize` environments. One level only.
+
+Bad:
+```latex
+\begin{itemize}
+\item Built service X
+  \begin{itemize}
+  \item Sub-detail Y
+  \end{itemize}
+\end{itemize}
+```
+
+Good:
+```latex
+\begin{itemize}
+\item Built service X with detail Y inlined into the same bullet.
+\end{itemize}
+```
+
+Reason: nested bullets get flattened or duplicated by ATS parsers, and child bullets are frequently attributed to the wrong parent role.
+
 Avoid:
 - Custom bullet rendering systems
 - Nested complex formatting
@@ -525,6 +819,21 @@ Order by:
 
 Do NOT alphabetize blindly.
 
+### Group Order
+
+The FIRST skills group must reflect the JD's primary stack, and individual entries within that group should appear in the same order the JD lists them. Recruiters skim left to right, and ATS scoring weights early tokens more heavily.
+
+Example, JD lists "Go, Kubernetes, PostgreSQL, AWS" as primary stack:
+
+Good:
+- Backend: Go, Kubernetes, PostgreSQL, AWS, ...
+
+Bad (alphabetized):
+- Backend: AWS, Go, Kubernetes, PostgreSQL, ...
+
+Bad (unrelated group first):
+- Frontend: React, TypeScript, ... (when the JD is a backend role)
+
 ---
 
 ## Truthfulness
@@ -548,10 +857,13 @@ Goals:
 - Preserve technical precision
 
 Specifically remove:
-- Excessive em dashes
+- ALL em dashes. Hard ban. Replace every `—` and `--` with a comma, colon, or parentheses depending on context. No exceptions in CV, cover letter, or outreach output.
 - Overly polished corporate wording
 - Buzzword stacking
 - Formulaic sentence patterns
+- The rhetorical pattern "not just X, but Y"
+- Triplet constructions ("fast, reliable, and scalable")
+- Vague intensifiers ("leveraged", "utilized", "spearheaded")
 
 The final CV should sound like:
 - A strong engineer wrote it
@@ -592,11 +904,62 @@ Before delivery, ALWAYS validate:
 
 Perform:
 1. Copy-paste test from generated PDF
-2. `pdftotext` extraction test if available
+2. `pdftotext` extraction test (mandatory, not optional)
 3. Verify bullets extract correctly
 4. Verify links extract correctly
 5. Verify no broken glyphs
 6. Verify UTF-8 characters render correctly
+
+Concrete validation commands:
+
+```bash
+pdftotext joao_soares_curriculum_vitae.pdf - > /tmp/cv_extracted.txt
+
+# For every Must-Have keyword from the JD, confirm it appears:
+grep -i "kubernetes" /tmp/cv_extracted.txt
+grep -i "terraform" /tmp/cv_extracted.txt
+# ... etc, one grep per Must-Have keyword
+
+# Confirm contact info extracts:
+grep -i "blsoaresdev@gmail.com\|github.com\|linkedin.com" /tmp/cv_extracted.txt
+```
+
+Any Must-Have keyword that fails its grep is a blocker. Do not deliver.
+
+### Reading-Order Validation
+
+Run `pdftotext` WITHOUT the `-layout` flag and confirm the extracted text reads top-to-bottom in the same logical order as the visual document:
+
+```bash
+pdftotext joao_soares_curriculum_vitae.pdf - > /tmp/cv_reading_order.txt
+```
+
+Verify in `/tmp/cv_reading_order.txt`:
+1. Name appears first
+2. Contact line appears immediately after name
+3. Sections appear in the intended order (Summary → Experience → Skills → ...)
+4. Within each role: Company, Role, Dates, then bullets, in that order
+5. No bullets appear before their parent role
+6. No fragments from page 2 interleave with page 1
+
+Also run with `-layout` to cross-check:
+
+```bash
+pdftotext -layout joao_soares_curriculum_vitae.pdf - > /tmp/cv_layout.txt
+diff /tmp/cv_reading_order.txt /tmp/cv_layout.txt
+```
+
+Significant content reordering between the two outputs indicates a parser-confusing layout. Any reading-order mismatch is a blocker.
+
+### Scaffolding Guard
+
+Before compiling, grep the .tex source for leftover scaffolding:
+
+```bash
+grep -niE 'TODO|FIXME|XXX|lorem|placeholder|\{\{[a-z_]+\}\}|<insert' cv_output.tex
+```
+
+Any hit is a blocker. Resolve before compile.
 
 ---
 
@@ -640,6 +1003,22 @@ Before delivering the final CV:
 - [ ] CV length is appropriate (usually 1-2 pages)
 - [ ] LaTeX compiles successfully
 - [ ] Output filename is correct
+- [ ] Zero em dashes in the final output
+- [ ] Coverage matrix shows every Must-Have keyword with Count >= 1
+- [ ] pdftotext extraction confirms every Must-Have keyword is parseable
+- [ ] Scaffolding grep returns no hits
+- [ ] Per-application archive folder is populated
+- [ ] Bullet markers are only `•` or `-`, no exotic glyphs
+- [ ] No nested `itemize` environments
+- [ ] Dates appear on the same line as Company via `\hfill`
+- [ ] Role header order is Company → Role → Dates
+- [ ] Contact info is a single line, pipe-separated
+- [ ] No photos, no icon-font glyphs anywhere
+- [ ] No italic styling on any keyword/technology name
+- [ ] All body text is pure black, no text lighter than `#444444`
+- [ ] No `\hrule`/`\rule`/`\hline` used as section dividers
+- [ ] No role is split across pages (verified by viewing the PDF)
+- [ ] `pdftotext` reading-order check passes
 
 ---
 
@@ -657,7 +1036,27 @@ cv_adjuster/
   zed_contributions.md
   zed_prs.md
   job_descriptions/
+    <company>_<role>/
+      jd.md
+      cv_output.tex
+      joao_soares_curriculum_vitae.pdf
+      cover_letter_<company>.tex
+      cover_letter_<company>.pdf
+      coverage.md
 ```
+
+## Per-Application Archive
+
+Every application generates a dedicated folder under `job_descriptions/<company>_<role>/`.
+
+Rules:
+- Folder name uses lowercase, underscores: `acme_backend_engineer`
+- Save the raw JD as `jd.md`
+- Save the tailored `.tex` and final PDF inside the folder
+- Save the keyword coverage matrix as `coverage.md`
+- The root `cv_output.tex` and `joao_soares_curriculum_vitae.pdf` reflect the most recent run, but the archive is the durable record
+
+Reason: without archives, each new application overwrites the prior output and there is no audit trail of what was sent to which company.
 
 ---
 
@@ -665,7 +1064,7 @@ cv_adjuster/
 
 ## Output Filename
 
-The final compiled PDF MUST always be:
+The final compiled CV PDF MUST always be:
 
 ```bash
 joao_soares_curriculum_vitae.pdf
@@ -675,6 +1074,21 @@ Never deliver:
 - `cv_output.pdf`
 - `resume.pdf`
 - Any other filename
+
+## Cover Letter Filename
+
+Cover letters MUST be named per company:
+
+```bash
+cover_letter_<company>.pdf
+cover_letter_<company>.tex
+```
+
+Examples:
+- `cover_letter_acme.pdf`
+- `cover_letter_altius_labs.pdf`
+
+A generic `cover_letter.pdf` may exist at the repo root as the most recent run, but the archived copy inside `job_descriptions/<company>_<role>/` must use the per-company name.
 
 ---
 
@@ -695,13 +1109,16 @@ When starting a new session:
 1. Request the job description
 2. Request additional target skills
 3. Read `cv_base.tex`
-4. Analyze requirements and keywords
+4. Analyze requirements and keywords (Must-Have vs Nice-to-Have, location/visa, seniority)
 5. Generate tailored `cv_output.tex`
 6. Explain major optimization decisions
-7. Run humanizer pass
-8. Compile PDF
-9. Validate ATS readability
-10. Deliver final files
+7. Build keyword coverage matrix, fix any Must-Have gaps
+8. Run humanizer pass (zero em dashes)
+9. Run scaffolding grep
+10. Compile PDF
+11. Run pdftotext extraction validation
+12. Create `job_descriptions/<company>_<role>/` and save jd.md, .tex, .pdf, coverage.md
+13. Deliver final files
 
 ---
 

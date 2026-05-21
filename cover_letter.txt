@@ -1,26 +1,17 @@
 João Roberto Lawall Soares
-Lajeado, RS, Brazil
-blsoaresdev@gmail.com
-+55 51 991363373
+blsoaresdev@gmail.com | linkedin.com/in/blsoaresdev | github.com/Dnreikronos
+Brazil (UTC-3), Remote with US/EU overlap
 
-May 7, 2026
 
-Hiring Team
-Mirantis
+Hi HyroTrader team,
 
-Dear Hiring Team,
+Real-time crypto trading infrastructure sits right where I have spent the last few years working. Your description of order routing, exchange integrations, and Kafka-driven event flows reads like a tighter, lower-latency version of the production stack I work with daily, plus the on-chain side I have been building on Ethereum and Solana on my own time.
 
-I'm applying for the Senior Software Engineer (Backend) position on the MSR4 product team. I've spent 6+ years building backend systems in Go on Linux, and container infrastructure is where I do my best work. A registry at the center of a secure software supply chain is the kind of problem I want to be working on.
+On the backend, I am a Senior Golang Engineer at Platform Builders, working on a Kafka-driven invoicing pipeline that processes 140M+ monthly transactions for RD Saúde. I tracked down a race condition that was breaking fiscal compliance and fixed it with mutex-based synchronization. I then hardened the Kafka consumers with lock-based deduplication, reaching 99.99% idempotency. After that I refactored goroutine lifecycle and pool management across 60+ Go microservices, which cut request latency by 40% under production load. The stack is Go, Kafka, PostgreSQL, Docker, and Kubernetes on OCI, with Datadog for tracing.
 
-At Platform Builders (contracted to RD Saúde), I work on a Go platform that handles 140M+ monthly transactions across distributed microservices. I tracked down a concurrency bug in the invoicing pipeline -- a race condition in our Kafka consumers that was causing fiscal compliance failures. Mutex-based synchronization, deployed with zero downtime. I also led the database migration from Oracle to PostgreSQL, rewriting execution plans and adding indexes that cut the slowest queries by over a minute. All of it runs in Docker containers on Linux, with CI/CD pipelines handling the testing and builds.
+On the crypto side, I have shipped projects that sit close to what HyroTrader is building. DarkPool-Exchange is a ZK dark pool DEX with batch auctions: orders are encrypted to the operator and clear every 5 seconds at a single price, cutting front-running and MEV exposure. givemoney.fun is a Go/Gin backend with real-time WebSocket alerts and Solidity plus Anchor contracts for ETH and Solana donations. Pattpay is a Solana payment gateway with ~400ms finality and recurring subscription charges via a delegate-authority PDA. I also contribute to the Zed editor in Rust (70k+ stars, 30 PRs merged), mostly debugging concurrency and rendering edge cases.
 
-At Docile Alimentos before that, I broke apart a Java monolith into containerized Spring Boot microservices and built Go services that pushed throughput up 50%. Spent a lot of time tuning PostgreSQL and MongoDB queries, and wrote automated tests alongside QA to keep regressions out.
+Happy to dig into how you handle order state and exchange WebSocket fanout under load.
 
-I also contribute to the Zed code editor, a Rust project with 70k+ GitHub stars. 19 merged PRs across 15+ subsystems -- rendering framework, terminal handling, LSP integration. I review other contributors' patches and join design discussions when I can. One of the more satisfying bugs I've fixed was a multi-process deadlock in the GPUI framework that had been freezing the UI on macOS. Working on a codebase that size, written by people much better at Rust than me, taught me how to read unfamiliar code fast and ship fixes that don't break things downstream.
-
-I don't have direct Harbor experience, but the ecosystem is familiar -- Docker, Kubernetes, container registries, CI/CD, Linux. The Zed work is probably the best proof that I can get productive in a new codebase quickly. I'd like to do that with MSR.
-
-Based in Brazil (GMT-3), available for a call whenever works for you.
-
-Best,
-João Roberto Lawall Soares
+Thanks,
+João

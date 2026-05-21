@@ -1,0 +1,21 @@
+Hi Mirantis team,
+
+I'm João Soares, a backend engineer in Brazil writing Go on Kubernetes day-to-day. Saw the MSR opening and wanted to apply directly.
+
+Quick on the overlap. I've spent the last year at RD Saúde (Brazil's largest pharmaceutical retailer) shipping Go services on Kubernetes with ArgoCD for a fiscal invoicing pipeline that handles 140M+ monthly transactions. The bug I'm proudest of fixing there was a race condition in a Kafka consumer that was breaking compliance under load. Tracking it down took the usual mix of pprof, log archaeology, and reading more goroutine dumps than I'd like to admit. It's the kind of multi-process, orchestrated debugging the JD calls out, and it's the work I actually want more of.
+
+Other points worth mentioning:
+
+- 6+ years of Go, all on Linux. Currently maintaining 60+ microservices at 98%+ test coverage, plus the Datadog tracing rollout across all of them.
+- Kubernetes, Docker, ArgoCD GitOps in production. No direct Harbor experience, but I'm comfortable with container registries and OCI image workflows and would ramp fast.
+- Python and shell for the team automation that keeps Finance and Accounting off spreadsheets.
+- 56 PRs to Zed (Rust, 70k+ stars), 30 merged across GPUI, the DAP debugger, terminal, and platform code on macOS and Linux. I also push through features on the OCaml extension as a maintainer-side contributor, which is the part of OSS I want to do more of. That matches what "active maintainer of Mirantis projects" reads like to me.
+- Mentored 5 devs on Go concurrency last quarter at RD; happy to keep doing that on a Mirantis team.
+
+I'm in UTC-3, fully remote, comfortable overlapping US and EU hours.
+
+PRs and code at github.com/Dnreikronos. Happy to walk through any of this.
+
+Thanks,
+João Soares
+blsoaresdev@gmail.com
