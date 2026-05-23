@@ -1,0 +1,11 @@
+# PlanetScale Application Answer, João Soares
+
+## Please tell us a little about your background and why you're interested in this role
+
+I'm a backend engineer with 6+ years in production Go on Kubernetes, and I've spent the last couple of years deep in PostgreSQL operations at meaningful scale. Most recently at Platform Builders (RD Saúde, Brazil's largest pharmacy retailer), I led the database side of moving an invoicing platform from Java/Oracle to Go/PostgreSQL while it was processing 140M+ transactions a month. The work was mostly the unglamorous side of running Postgres in anger: rewriting execution plans, redesigning indexes, untangling a race condition that bypassed transaction boundaries, and getting Datadog distributed tracing into 60+ Go microservices so on-call could actually see what the database was doing under load. We cut the slowest aggregations by over a minute and dropped the Oracle bill along the way.
+
+Before that, I owned PostgreSQL query optimization for a five-year stretch at Docile, a B2C food manufacturer, where I rewrote indexes across 20+ heavy queries for an average 45% speedup and ran the database performance review process for the team. I've also done the fault-tolerant delivery side of distributed systems, mostly hardening Kafka consumers to 99.99% idempotency under partition rebalances. And I keep my low-level instincts sharp contributing Rust to the Zed editor (30 merged PRs across 15+ subsystems).
+
+What pulls me to this role specifically is the control-plane angle. I've operated Postgres at scale inside a single product. PlanetScale is building the platform underneath that kind of work, and that's the problem I want to spend the next chunk of years on. The job description reads like a sharper version of what I already do every day: hard distributed systems work (provisioning, scaling, failover with no customer-visible downtime), with PostgreSQL operations taken seriously as the actual engineering surface.
+
+I haven't built a DBaaS before, and I'd say that plainly in any interview. What I do bring is large-scale Postgres in production, distributed systems under real failure, and Go on Kubernetes as the daily toolchain. I'm based in Brazil with full Americas timezone overlap and work best in async-first remote teams, which is part of why PlanetScale's setup caught my eye too.

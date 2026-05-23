@@ -1,0 +1,46 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[margin=0.9in]{geometry}
+\usepackage{parskip}
+\usepackage{xcolor}
+\usepackage{hyperref}
+
+\definecolor{accentcolor}{RGB}{0, 51, 102}
+\hypersetup{colorlinks=true, linkcolor=accentcolor, urlcolor=accentcolor}
+
+\pagestyle{empty}
+
+\begin{document}
+
+\noindent
+\textbf{João Roberto Lawall Soares}\\
+blsoaresdev@gmail.com $\cdot$ \href{https://github.com/Dnreikronos}{github.com/Dnreikronos} $\cdot$ \href{https://www.linkedin.com/in/blsoaresdev/}{linkedin.com/in/blsoaresdev} $\cdot$ Brazil (UTC-3, Americas overlap)
+
+\vspace{1em}
+
+\noindent
+Underdog Hiring Team\\
+Exchange Engineering
+
+\vspace{1.5em}
+
+\noindent Hi,
+
+\vspace{0.5em}
+
+What pulled me toward this role is that Underdog is building a real exchange under the predictions product, rather than a thin booking layer on top of vendor odds. Order matching, clearing, market data syndication, and an API surface that sophisticated clients actually beat on are the parts of backend work I find most interesting, and they are also where I have been spending my own time outside of work.
+
+The closest piece of evidence I can point at is DarkPool-Exchange, a ZK dark-pool DEX I built where orders stay encrypted until settlement and a batch-auction matching engine clears them every five seconds at a single uniform price per round. I wrote the Rust and Web3 stack end to end: halo2/arkworks circuits for order validity, client-side proof generation in Rust (WASM + native CLI), a proof aggregator that batches individual proofs into one on-chain check, and the integration with the Solidity verifier and settlement contract. Pattpay is the second one: a Solana payment exchange (Anchor/Rust, Token-2022) with around 400ms finality and sub-cent fees, where I designed the position-management and clearing flow from authorization through on-chain settlement.
+
+The day-job side maps to the high-throughput, can't-go-down requirements in the JD. At Platform Builders (RD Sa\'{u}de, Brazil's largest pharmacy retailer) I work on a Go invoicing pipeline processing 140M+ transactions a month: I fixed a race condition that was breaking fiscal compliance, hardened the Kafka consumers with lock-based deduplication to 99.99\% idempotency, and cut request latency by 40\% through goroutine lifecycle and worker-pool refactoring. Across 60+ Go microservices on Kubernetes, I rolled out Datadog auto-instrumentation so on-call could actually see where latency was going. Six years of production Go, plus active Rust on the Zed editor (30 merged PRs across editor, GPUI, terminal, and LSP subsystems) keeps my low-level instincts sharp.
+
+I will be honest about the gap: I have not shipped a production FIX gateway. REST and WebSockets I have, exchange-shaped systems I have, and the protocol itself is the part of the role I would be most excited to ramp on. I would love to bring this to the team.
+
+\vspace{0.5em}
+
+\noindent Thanks for considering me,\\
+João Soares
+
+\end{document}

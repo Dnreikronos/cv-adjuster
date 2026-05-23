@@ -1,0 +1,9 @@
+# Conduit Application Answers
+
+## Why Conduit?
+
+I want to work on blockchain infrastructure that production teams actually depend on. I've spent 6+ years building Go backends at scale (current system handles 140M+ monthly transactions), and I ship Solidity contracts on Ethereum and Rust programs on Solana on my own time. Conduit is where those two things meet: production infrastructure engineering applied to the EVM. I've been watching what Paradigm-backed infra teams are doing, and Conduit's focus on node performance, EVM tooling, and making rollup deployment reliable is the kind of work I want to be doing day-to-day. My Rust contributions to Zed (30 merged PRs in a 70k-star codebase) map well to working with Reth and alternative execution clients. Building the layer other crypto teams rely on is more interesting to me than building another app on top of it.
+
+## What experience do you have working with Geth?
+
+I haven't contributed directly to the go-ethereum codebase. My Ethereum experience is at the smart contract and integration layer: writing and deploying Solidity contracts with Foundry and Hardhat, building Go services that interact with on-chain state, and building ZK proof infrastructure that settles on the EVM (DarkPool-Exchange, where I wrote the Solidity verifier contract and Rust proof aggregator). Teaching Solidity to 60+ engineers at Borderless Coding meant explaining EVM execution in concrete terms: gas mechanics, storage layout, how opcodes map to what the contract actually does. On the systems side, I contribute to Zed in Rust (30 merged PRs, 6,800+ lines across 15 subsystems, including a deadlock fix in the rendering framework), so I'm used to debugging and shipping in large Rust and Go codebases. I'd be ramping up on geth internals and node-level execution specifically, but Go proficiency, blockchain domain knowledge, and systems-level Rust work are a solid base for that.

@@ -1,0 +1,46 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[margin=0.9in]{geometry}
+\usepackage{parskip}
+\usepackage{xcolor}
+\usepackage{hyperref}
+
+\definecolor{accentcolor}{RGB}{0, 51, 102}
+\hypersetup{colorlinks=true, linkcolor=accentcolor, urlcolor=accentcolor}
+
+\pagestyle{empty}
+
+\begin{document}
+
+\noindent
+\textbf{João Roberto Lawall Soares}\\
+blsoaresdev@gmail.com $\cdot$ \href{https://github.com/Dnreikronos}{github.com/Dnreikronos} $\cdot$ \href{https://www.linkedin.com/in/blsoaresdev/}{linkedin.com/in/blsoaresdev} $\cdot$ Brazil (UTC-3, Americas overlap)
+
+\vspace{1em}
+
+\noindent
+PlanetScale Hiring Team\\
+Postgres Engineering
+
+\vspace{1.5em}
+
+\noindent Hi,
+
+\vspace{0.5em}
+
+What pulled me toward this role is the specific shape of the work: a control plane that has to provision, scale, and heal Postgres clusters without customers ever seeing the seams. I have spent the last few years living on the operational side of that problem at a smaller scale, and the more I read about how PlanetScale approaches managed Postgres, the more it lines up with the kind of work I want to be doing.
+
+At Platform Builders (RD Sa\'{u}de, Brazil's largest pharmacy retailer), I led the database side of moving an invoicing platform from Java/Oracle to Go/PostgreSQL while it was processing more than 140M transactions a month. That meant rewriting execution plans, redesigning indexes, fixing a race condition that bypassed transaction boundaries, and getting Datadog distributed tracing wired into 60+ Go microservices so on-call engineers could actually see what Postgres was doing under load. We cut the slowest aggregations by over a minute and eliminated Oracle licensing in the process. Before that, at Docile, I owned PostgreSQL query optimization for the engineering team, rewriting indexes across 20+ heavy queries for an average 45\% speedup.
+
+The Go work is what gets me close to your stack. Six years of production Go on Kubernetes, with ArgoCD-driven CI/CD, Kafka idempotency work for fault-tolerant delivery, and concurrency patterns I have written enough times to know where they break. I am also a steady Rust contributor to the Zed editor (30 merged PRs across 15+ subsystems), which is where I keep my low-level instincts sharp.
+
+I do not have direct DBaaS experience yet, and I would be honest about that in any interview. What I do have is the operational pattern that maps to it: large-scale Postgres in production, distributed systems under real failure conditions, and the habit of treating the path to production as a product surface. I would love to bring that to the team you are building.
+
+\vspace{0.5em}
+
+\noindent Thanks for considering me,\\
+João Soares
+
+\end{document}
