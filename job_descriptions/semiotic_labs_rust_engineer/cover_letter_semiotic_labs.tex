@@ -1,0 +1,35 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[margin=0.9in]{geometry}
+\usepackage{hyperref}
+\usepackage{xcolor}
+
+\definecolor{accentcolor}{RGB}{0, 51, 102}
+\hypersetup{colorlinks=true, urlcolor=accentcolor}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+
+\begin{document}
+
+{\large\bfseries Jo\~{a}o Roberto Lawall Soares}\\[4pt]
+{\footnotesize blsoaresdev@gmail.com $\cdot$ \href{https://github.com/Dnreikronos}{github.com/Dnreikronos} $\cdot$ \href{https://www.linkedin.com/in/blsoaresdev/}{linkedin.com/in/blsoaresdev} $\cdot$ Brazil (UTC-3)}\\[16pt]
+
+{\normalsize\bfseries Semiotic Labs, Rust Engineer}\\[12pt]
+
+Hi,\\[8pt]
+
+I'm applying for the Rust Engineer role at Semiotic Labs. GraphTally's approach to stateless, one-way payment channels sits at the intersection of what I've been building toward: production-grade Rust, cryptographic protocol work, and smart contract integration on Ethereum L2s.\\[6pt]
+
+My Rust work spans two areas. On the open-source side, I'm an active contributor to the Zed code editor (70k+ stars), with 30 merged PRs across 15+ subsystems and 6,800+ lines of Rust. I've fixed deadlocks in their GPUI rendering framework, reworked async state management in the picker system, and debugged layout calculation issues in the terminal renderer. On the crypto side, I built DarkPool-Exchange, a ZK dark pool DEX where I wrote halo2/arkworks proof circuits in Rust, a batch proof aggregator, and the settlement contract integration. I also built zkSettle, a Solana compliance layer where an Anchor program verifies Groth16 proofs via \texttt{alt\_bn128} syscalls in under 200K compute units, with an off-chain Rust workspace using axum and tokio.\\[6pt]
+
+Professionally, I've spent 6+ years building distributed backend systems: 60+ async microservices processing 140M+ monthly transactions, Kafka consumers with lock-based deduplication at 99.99\% idempotency, PostgreSQL migrations and query optimization, and production observability across the full fleet. I work with Docker, Kubernetes, REST, and gRPC daily.\\[6pt]
+
+The combination of signature verification optimization, batching for throughput, and trust-minimized payment flows that GraphTally requires maps directly to the ZK batch verification and settlement logic I've already built. I'd welcome the chance to discuss how I can contribute.\\[6pt]
+
+Best,\\
+Jo\~{a}o Soares
+
+\end{document}

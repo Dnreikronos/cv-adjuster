@@ -1,0 +1,48 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[margin=0.9in]{geometry}
+\usepackage{parskip}
+\usepackage{xcolor}
+\usepackage{hyperref}
+
+\definecolor{accentcolor}{RGB}{0, 51, 102}
+\hypersetup{colorlinks=true, linkcolor=accentcolor, urlcolor=accentcolor}
+
+\pagestyle{empty}
+
+\begin{document}
+
+\noindent
+\textbf{Jo\~{a}o Roberto Lawall Soares}\\
+blsoaresdev@gmail.com $\cdot$ \href{https://github.com/Dnreikronos}{github.com/Dnreikronos} $\cdot$ \href{https://www.linkedin.com/in/blsoaresdev/}{linkedin.com/in/blsoaresdev} $\cdot$ Brazil (UTC-3, US/EU overlap)
+
+\vspace{1em}
+
+\noindent
+M0 Hiring Team\\
+Solana Smart Contract Engineer
+
+\vspace{1.5em}
+
+\noindent Hi,
+
+\vspace{0.5em}
+
+M0's approach to stablecoin issuance infrastructure on Solana is what got my attention. Building a shared standard where every stablecoin is interoperable from day one is the kind of problem I want to work on, and the Token-2022 focus maps directly to what I have been building.
+
+My closest work is zkSettle, a compliance layer for Solana stablecoins. I wrote an Anchor program with a Token-2022 Transfer Hook that verifies Groth16 proofs via Solana's \texttt{alt\_bn128} syscalls, optimized to under 200K compute units. The off-chain side is a Rust workspace with an axum API gateway, an OFAC sanctions updater backed by a Sparse Merkle Tree, and a Helius-webhook indexer. With Pattpay, I built another Anchor/Rust program handling recurring subscription payments through a delegate-authority PDA, supporting both SPL Token and Token-2022. I have also written Solidity contracts on Ethereum (Foundry, OpenZeppelin), so reasoning about cross-chain message flows between EVM and Solana is familiar ground.
+
+On the Rust side, I contribute to the Zed code editor (70k+ GitHub stars), where I have 30 merged PRs across 15+ subsystems, including a deadlock fix in the GPUI rendering framework and cross-platform concurrency work. That is roughly 6,800 lines of reviewed, merged Rust in a large production codebase.
+
+Professionally, I have 6+ years of backend engineering. At Platform Builders (RD Sa\'{u}de, 140M+ monthly transactions), I fixed concurrency bugs in financial pipelines, hardened Kafka consumers for idempotent processing, and maintained 98\%+ test coverage across 60+ microservices. The habits I built there (thorough testing, code review discipline, writing for auditability) carry over directly to preparing codebases for third-party security audits.
+
+I would be glad to walk through any of these projects in detail.
+
+\vspace{0.5em}
+
+\noindent Thanks for your time,\\
+Jo\~{a}o Soares
+
+\end{document}

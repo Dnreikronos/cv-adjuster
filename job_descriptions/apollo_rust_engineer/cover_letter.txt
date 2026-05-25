@@ -1,0 +1,19 @@
+João Roberto Lawall Soares
+blsoaresdev@gmail.com | github.com/Dnreikronos | linkedin.com/in/blsoaresdev | Brazil (UTC-3)
+
+Apollo, Rust Engineer (Router Core)
+
+Hi,
+
+I'm applying for the Rust Engineer position on the Router Core team. The Apollo Router sits at the center of every GraphQL request for teams running Federation, so the bar for correctness, performance, and reliability is high. That's the kind of systems work I want to do.
+
+I contribute to the Zed code editor in Rust: 30 merged PRs across 15+ subsystems, 6,800+ lines total. The work ranges from fixing deadlocks in the GPUI rendering framework to reworking async state management in the picker system and debugging floating-point layout issues in the terminal renderer. I'm used to reading and writing idiomatic Rust in a large, actively maintained codebase with strict review standards.
+
+Professionally, I've spent 6+ years building event-driven backend systems. At my current role, I maintain 60+ fault-tolerant microservices processing 140M+ monthly transactions. I rolled out Datadog auto-instrumentation across the full fleet for distributed tracing and observability, fixed concurrency bugs in high-throughput pipelines, and migrated a database layer to PostgreSQL with significant query performance gains. I also mentor a team of 5 on concurrency patterns and architecture, which maps to the mentorship and cross-team collaboration this role asks for.
+
+On the API side, I've worked with GraphQL, REST, and gRPC in production. The combination of runtime performance work in Rust (through Zed) and production API infrastructure experience (through my day job) lines up well with what the Router Core team needs: someone who can write performant, maintainable Rust while thinking about the full system, from request parsing to observability to fault tolerance.
+
+I'd welcome the chance to discuss how I can contribute.
+
+Best,
+João Soares

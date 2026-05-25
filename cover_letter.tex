@@ -3,44 +3,33 @@
 \usepackage[utf8]{inputenc}
 \usepackage{lmodern}
 \usepackage[margin=0.9in]{geometry}
-\usepackage{parskip}
-\usepackage{xcolor}
 \usepackage{hyperref}
+\usepackage{xcolor}
 
 \definecolor{accentcolor}{RGB}{0, 51, 102}
-\hypersetup{colorlinks=true, linkcolor=accentcolor, urlcolor=accentcolor}
+\hypersetup{colorlinks=true, urlcolor=accentcolor}
 
 \pagestyle{empty}
+\setlength{\parindent}{0pt}
 
 \begin{document}
 
-\noindent
-\textbf{João Roberto Lawall Soares}\\
-blsoaresdev@gmail.com $\cdot$ \href{https://github.com/Dnreikronos}{github.com/Dnreikronos} $\cdot$ \href{https://www.linkedin.com/in/blsoaresdev/}{linkedin.com/in/blsoaresdev} $\cdot$ Brazil (UTC-3, Americas overlap)
+{\large\bfseries Jo\~{a}o Roberto Lawall Soares}\\[4pt]
+{\footnotesize blsoaresdev@gmail.com $\cdot$ \href{https://github.com/Dnreikronos}{github.com/Dnreikronos} $\cdot$ \href{https://www.linkedin.com/in/blsoaresdev/}{linkedin.com/in/blsoaresdev} $\cdot$ Brazil (UTC-3)}\\[16pt]
 
-\vspace{1em}
+{\normalsize\bfseries Surt AI, Senior Backend Software Engineer (Rust \& Serverless)}\\[12pt]
 
-\noindent
-PlanetScale Hiring Team\\
-Postgres Engineering
+Hi,\\[8pt]
 
-\vspace{1.5em}
+I'm applying for the Senior Backend Software Engineer role at Surt AI. Building mission-critical, memory-safe Rust services for fraud detection is the kind of high-stakes backend work I want to own.\\[6pt]
 
-\noindent Hi,
+My Rust experience comes from two directions. In open source, I'm an active contributor to the Zed code editor (70k+ stars), with 30 merged PRs across 15+ subsystems and 6,800+ lines of Rust. I've fixed deadlocks in their GPUI rendering framework, reworked async state management, and debugged layout precision issues in the terminal renderer. In personal projects, I've built async Rust services with Tokio and Axum: zkSettle uses an Axum API gateway with Tokio for an off-chain compliance workspace, and DarkPool-Exchange uses Rust for ZK proof generation and batch aggregation with halo2/arkworks.\\[6pt]
 
-\vspace{0.5em}
+Professionally, I've spent 6+ years building backend systems at scale. At my current role, I own concurrency and reliability across 60+ microservices processing 140M+ monthly transactions, hardened event-driven Kafka consumers to 99.99\% idempotency, and maintain 98\%+ unit test coverage across the service fleet. I've mentored 5 engineers on concurrency patterns, code reviews, and architecture, which directly matches the coding standards and mentorship responsibilities in this role.\\[6pt]
 
-What pulled me toward this role is the specific shape of the work: a control plane that has to provision, scale, and heal Postgres clusters without customers ever seeing the seams. I have spent the last few years living on the operational side of that problem at a smaller scale, and the more I read about how PlanetScale approaches managed Postgres, the more it lines up with the kind of work I want to be doing.
+I'm comfortable with AWS serverless (Lambda, SQS, SNS, API Gateway are in my stack), event-driven pipelines, and observability tooling. I'd welcome the chance to discuss how my Rust depth and backend experience fit what you're building at Surt AI.\\[6pt]
 
-At Platform Builders (RD Sa\'{u}de, Brazil's largest pharmacy retailer), I led the database side of moving an invoicing platform from Java/Oracle to Go/PostgreSQL while it was processing more than 140M transactions a month. That meant rewriting execution plans, redesigning indexes, fixing a race condition that bypassed transaction boundaries, and getting Datadog distributed tracing wired into 60+ Go microservices so on-call engineers could actually see what Postgres was doing under load. We cut the slowest aggregations by over a minute and eliminated Oracle licensing in the process. Before that, at Docile, I owned PostgreSQL query optimization for the engineering team, rewriting indexes across 20+ heavy queries for an average 45\% speedup.
-
-The Go work is what gets me close to your stack. Six years of production Go on Kubernetes, with ArgoCD-driven CI/CD, Kafka idempotency work for fault-tolerant delivery, and concurrency patterns I have written enough times to know where they break. I am also a steady Rust contributor to the Zed editor (30 merged PRs across 15+ subsystems), which is where I keep my low-level instincts sharp.
-
-I do not have direct DBaaS experience yet, and I would be honest about that in any interview. What I do have is the operational pattern that maps to it: large-scale Postgres in production, distributed systems under real failure conditions, and the habit of treating the path to production as a product surface. I would love to bring that to the team you are building.
-
-\vspace{0.5em}
-
-\noindent Thanks for considering me,\\
-João Soares
+Best,\\
+Jo\~{a}o Soares
 
 \end{document}

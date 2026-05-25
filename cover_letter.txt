@@ -1,17 +1,24 @@
 João Roberto Lawall Soares
-blsoaresdev@gmail.com | linkedin.com/in/blsoaresdev | github.com/Dnreikronos
-Brazil (UTC-3), Remote with US/EU overlap
+blsoaresdev@gmail.com · github.com/Dnreikronos · linkedin.com/in/blsoaresdev · Brazil (UTC-3)
 
+Surt AI, Senior Backend Software Engineer (Rust & Serverless)
 
-Hi HyroTrader team,
+Hi,
+I’m applying for the Senior Backend Software Engineer role at Surt AI. Building mission-critical,
+memory-safe Rust services for fraud detection is the kind of high-stakes backend work I want to own.
+My Rust experience comes from two directions. In open source, I’m an active contributor to the
+Zed code editor (70k+ stars), with 30 merged PRs across 15+ subsystems and 6,800+ lines of
+Rust. I’ve ﬁxed deadlocks in their GPUI rendering framework, reworked async state management,
+and debugged layout precision issues in the terminal renderer. In personal projects, I’ve built
+async Rust services with Tokio and Axum: zkSettle uses an Axum API gateway with Tokio for an
+oﬀ-chain compliance workspace, and DarkPool-Exchange uses Rust for ZK proof generation and
+batch aggregation with halo2/arkworks.
+Professionally, I’ve spent 6+ years building backend systems at scale. At my current role, I own
+concurrency and reliability across 60+ microservices processing 140M+ monthly transactions, hardened event-driven Kafka consumers to 99.99% idempotency, and maintain 98%+ unit test coverage
+across the service ﬂeet. I’ve mentored 5 engineers on concurrency patterns, code reviews, and architecture, which directly matches the coding standards and mentorship responsibilities in this role.
+I’m comfortable with AWS serverless (Lambda, SQS, SNS, API Gateway are in my stack), eventdriven pipelines, and observability tooling. I’d welcome the chance to discuss how my Rust depth
+and backend experience ﬁt what you’re building at Surt AI.
+Best,
+João Soares
 
-Real-time crypto trading infrastructure sits right where I have spent the last few years working. Your description of order routing, exchange integrations, and Kafka-driven event flows reads like a tighter, lower-latency version of the production stack I work with daily, plus the on-chain side I have been building on Ethereum and Solana on my own time.
-
-On the backend, I am a Senior Golang Engineer at Platform Builders, working on a Kafka-driven invoicing pipeline that processes 140M+ monthly transactions for RD Saúde. I tracked down a race condition that was breaking fiscal compliance and fixed it with mutex-based synchronization. I then hardened the Kafka consumers with lock-based deduplication, reaching 99.99% idempotency. After that I refactored goroutine lifecycle and pool management across 60+ Go microservices, which cut request latency by 40% under production load. The stack is Go, Kafka, PostgreSQL, Docker, and Kubernetes on OCI, with Datadog for tracing.
-
-On the crypto side, I have shipped projects that sit close to what HyroTrader is building. DarkPool-Exchange is a ZK dark pool DEX with batch auctions: orders are encrypted to the operator and clear every 5 seconds at a single price, cutting front-running and MEV exposure. givemoney.fun is a Go/Gin backend with real-time WebSocket alerts and Solidity plus Anchor contracts for ETH and Solana donations. Pattpay is a Solana payment gateway with ~400ms finality and recurring subscription charges via a delegate-authority PDA. I also contribute to the Zed editor in Rust (70k+ stars, 30 PRs merged), mostly debugging concurrency and rendering edge cases.
-
-Happy to dig into how you handle order state and exchange WebSocket fanout under load.
-
-Thanks,
-João
+

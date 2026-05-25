@@ -1,0 +1,9 @@
+# Solana Mobile - Application Answers
+
+## What is your favorite crypto project?
+
+Solana Mobile, honestly. Most crypto projects stop at the protocol or smart contract layer and leave the actual user experience as someone else's problem. Solana Mobile is building the full stack, hardware, wallet, dApp Store, the mobile SDK, so that using digital assets on a phone feels like a normal product and not a workaround. That's the part of crypto I care about: making it usable for people who don't want to think about RPCs or seed phrases. I've built several projects on Solana (a ZK compliance layer for stablecoins, a payment gateway with Token-2022 support, a dark pool DEX) and the thing that kept coming up was how rough the mobile side still is. Seeker and the Solana Mobile Stack are the most serious attempt I've seen to fix that.
+
+## What is your experience working at startups?
+
+Most of my career has been at companies where the engineering team was small enough that you couldn't hide behind process. At Platform Builders, I'm one of a handful of engineers responsible for the entire invoicing backend at RD Saude (140M+ monthly transactions), so ownership is the default, not a talking point. Before that, at Docile, I was the person who built internal platforms from scratch when the business needed them: a campaign management tool for Marketing, automated fiscal document validation for Accounting, RPAs that saved 15+ hours a week across four departments. Nobody assigned those, I saw the problem and built the fix. On the side, I've shipped multiple hackathon projects (two won prizes), contribute to Zed editor in Rust (30 merged PRs across 15+ subsystems), and build Web3 tooling end to end, from Anchor programs to Go backends. I work best in environments where there's real scope, real urgency, and no one between me and the problem.
