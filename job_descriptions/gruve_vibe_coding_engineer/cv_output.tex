@@ -1,0 +1,144 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[margin=0.5in]{geometry}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usepackage{needspace}
+
+\ifdefined\pdfgentounicode
+  \input{glyphtounicode}
+  \pdfgentounicode=1
+\fi
+
+\definecolor{headercolor}{RGB}{0, 0, 0}
+\definecolor{accentcolor}{RGB}{0, 51, 102}
+
+\hypersetup{colorlinks=true, linkcolor=accentcolor, urlcolor=accentcolor}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlist[itemize]{leftmargin=*, nosep, itemsep=1pt, label=\textbullet}
+
+\newcommand{\cvsection}[1]{%
+    \vspace{8pt}%
+    {\large\bfseries\uppercase{#1}}\\[2pt]%
+    \vspace{2pt}%
+}
+
+\newcommand{\rolehead}[4]{%
+    \needspace{4\baselineskip}%
+    \textbf{#1} \hfill #2\\
+    \textit{#3} \hfill #4\\
+}
+
+\begin{document}
+
+\begin{center}
+    {\LARGE\bfseries\color{headercolor} João Roberto Lawall Soares}\\[3pt]
+    {\normalsize Software Engineer | GenAI \& AI-Assisted Development | Full-Stack}\\[4pt]
+    {\footnotesize +55 51 991363373 $\cdot$ blsoaresdev@gmail.com $\cdot$ \href{https://www.linkedin.com/in/blsoaresdev/}{linkedin.com/in/blsoaresdev} $\cdot$ \href{https://github.com/Dnreikronos}{github.com/Dnreikronos} $\cdot$ Brazil (UTC-3) | Remote | US/EU Time Zone Overlap}
+\end{center}
+
+\cvsection{Summary}
+{\footnotesize Software engineer who ships LLM-powered applications and AI-assisted developer tooling. Builds AI agents and Retrieval-Augmented Generation (RAG) workflows integrating Claude (Claude Code), OpenAI Codex, and Google Gemini, with multi-agent orchestration via LangChain and LangGraph. Daily user of Cursor, Claude Code, and GitHub Copilot for rapid prototyping. Full-stack across Python, TypeScript/JavaScript, Go, and Node.js with React and Next.js, REST APIs, and microservices. Contributes to the Zed code editor in Rust (70k+ GitHub stars) and turns ideas into working demos fast.}
+
+\cvsection{Professional Experience}
+
+\rolehead{Platform Builders}{Aug 2025 - Present}{Software Engineer}{Brazil (Remote)}
+{\footnotesize Full-time | RD Sa\'{u}de (Raia Drogasil), Brazil's largest pharmacy chain (\textasciitilde R\$12B annual revenue)}
+\nopagebreak
+\begin{itemize}
+    \item {\footnotesize Helped build the company's first AI feature: a Retrieval-Augmented Generation (RAG) system letting users query business rules and endpoint/screen behavior in natural language. Iterated on prompts and retrieval to improve answer quality.}
+    \item {\footnotesize Prototyped and shipped internal tools with AI-assisted coding (Cursor, Claude Code, GitHub Copilot), cutting the path from idea to working demo down to days.}
+    \item {\footnotesize Built and integrated REST APIs across 60+ Go microservices, the layer other teams and AI workflows query for business data.}
+    \item {\footnotesize Migrated the database layer from Oracle to PostgreSQL, rewriting execution plans and adding targeted indexes, cutting query times by over 1 minute on the slowest queries.}
+    \item {\footnotesize Rolled out Datadog auto-instrumentation across 60+ Go microservices, giving engineers request tracing and runtime visibility in production.}
+    \item {\footnotesize Maintained 98\%+ unit test coverage across 60+ Go microservices, catching regressions before they reached production.}
+    \item {\footnotesize Mentored 5 developers on Go and architecture patterns. Team velocity went up 30\% over the following quarter.}
+    \item {\footnotesize Tech Stack: Go (Golang), Python, RAG, Claude Code, Cursor, GitHub Copilot, PostgreSQL, Docker, Kubernetes, REST API, Microservices, Git/GitHub.}
+\end{itemize}
+
+\rolehead{Borderless Coding}{Sep 2025 - Present}{Technical Mentor \& Ambassador}{USA (Remote)}
+{\footnotesize Part-time}
+\nopagebreak
+\begin{itemize}
+    \item {\footnotesize Ran 20+ live workshops and mentored 60+ engineers on smart contract development and modern tooling. 95\% satisfaction across cohorts.}
+    \item {\footnotesize Built hands-on content and demos quickly to teach concepts, growing the technical community by 200\%.}
+\end{itemize}
+
+\rolehead{Docile Alimentos LTDA}{Jan 2020 - Aug 2025}{Fullstack Engineer}{Brazil (Remote)}
+{\footnotesize Full-time | B2C food manufacturer (\textasciitilde R\$1B annual revenue)}
+\nopagebreak
+\begin{itemize}
+    \item {\footnotesize Built lightweight full-stack applications with React and Go REST APIs, replacing manual spreadsheet workflows for Commercial and Marketing teams.}
+    \item {\footnotesize Migrated a Java/JSF monolith to microservices, cutting new-feature delivery time by \textasciitilde3 days per task and resolving long-standing reliability issues.}
+    \item {\footnotesize Built Python automations adopted by Financial, Commercial, Accounting, and Marketing teams, saving up to a full workday per task and \textasciitilde15 hours/week on imports alone.}
+    \item {\footnotesize Built a MongoDB-backed app for the Accounting team to auto-validate fiscal documents against user-defined rule sets, cutting query times by up to 85\% on the heaviest aggregations.}
+    \item {\footnotesize Collaborated with product and business teams across time zones to turn requirements into shipped tools, working async in a fully remote setup.}
+    \item {\footnotesize Tech Stack: Go (Golang), TypeScript, JavaScript, Node.js, React, Python, NestJS, Express.js, MongoDB, PostgreSQL, Docker, REST API, Microservices.}
+\end{itemize}
+
+\cvsection{Projects}
+
+\noindent\textbf{\footnotesize Auto-Issue, Autonomous GitHub Issue Agent (AI Coding Agents)} {\footnotesize $\cdot$ \href{https://github.com/yuribodo/auto-issue}{github.com/yuribodo/auto-issue}}\\
+{\footnotesize Desktop + Go tool that drives a Kanban of GitHub issues through AI coding agents (Claude Code, OpenAI Codex, Gemini), running each agent locally as a CLI subprocess with PTY streaming. Built the full Go backend: REST + SSE API, per-issue git worktree isolation, multi-agent orchestration with a self-review and human-approval loop (up to 3 feedback rounds), and PostgreSQL-backed state.}
+
+\vspace{4pt}
+\noindent\textbf{\footnotesize Veste AI, AI-Powered Fashion Assistant (GenAI App)} {\footnotesize $\cdot$ \href{https://github.com/Dnreikronos/HB02-2025_braindancers}{github.com/Dnreikronos/HB02-2025\_braindancers}}\\
+{\footnotesize Hackathon project (team of 3): React + Go web app that analyzes user-uploaded outfit photos via the Google Gemini API and returns personalized styling tips. Built the Go REST API powering the image upload and AI analysis pipeline, with prompt iteration on the Gemini calls.}
+
+\vspace{4pt}
+\noindent\textbf{\footnotesize Proof Of Learn, AI Learning Platform (GenAI + Web3)} {\footnotesize $\cdot$ \href{https://github.com/Dnreikronos/proof-of-learn}{github.com/Dnreikronos/proof-of-learn} (NearX \& ZKVerify Hackathon)}\\
+{\footnotesize Generates AI-powered learning roadmaps via Google Gemini, validates knowledge through quizzes, and issues on-chain credentials. Built a Node/Express + TypeScript API and the AI roadmap generation flow, alongside Solidity contracts.}
+
+\vspace{4pt}
+\noindent\textbf{\footnotesize givemoney.fun, Web3 Streaming Donation Platform} {\footnotesize $\cdot$ \href{https://github.com/Dnreikronos/givememoney.fun-backend}{Backend} \& \href{https://github.com/Dnreikronos/givememoney.fun-crypto}{Contracts}}\\
+{\footnotesize Crypto donation platform for Twitch and Kick streamers with real-time OBS alerts via WebSocket. Built the Go/Gin/GORM backend (OAuth, JWT refresh-token rotation, IP-based rate limiting, structured logging) and the on-chain layer on Ethereum and Solana.}
+
+\vspace{4pt}
+\noindent\textbf{\footnotesize Crypto-Tip, Decentralized Tipping Platform} {\footnotesize $\cdot$ \href{https://github.com/Dnreikronos/crypto-tip}{github.com/Dnreikronos/crypto-tip} (35 Stars)}\\
+{\footnotesize Open-source funding platform where developers register projects to receive crypto donations. Go backend and React/TypeScript frontend, with Solidity (Ethereum) and Solana (Rust) contracts and MetaMask/Phantom wallet integration.}
+
+\cvsection{Open Source Contributions}
+
+\noindent\textbf{\footnotesize Zed Editor} {\footnotesize $\cdot$ \href{https://github.com/zed-industries/zed}{github.com/zed-industries/zed} (70k+ Stars), Rust}\\
+{\footnotesize Contributor to Zed, an AI-native code editor written in Rust. 56 PRs submitted (30 merged) across 15+ subsystems, totaling 6,800+ lines:}
+\begin{itemize}
+    \item {\footnotesize Stopped the agent panel from stealing focus away from modals on workspace restore, which was breaking keyboard shortcuts. (\href{https://github.com/zed-industries/zed/pull/50511}{\#50511}, Merged, +116/-62)}
+    \item {\footnotesize Found and fixed a macOS deadlock in the GPUI rendering framework where re-entrant key status changes froze the UI. (\href{https://github.com/zed-industries/zed/pull/51035}{\#51035}, Merged)}
+    \item {\footnotesize Reworked picker selection logic across 11 files so non-selectable entries can no longer confirm unintended actions in the command palette. (\href{https://github.com/zed-industries/zed/pull/50705}{\#50705}, Merged, +185/-51)}
+    \item {\footnotesize Fixed semantic tokens not appearing when opening a buffer from a multibuffer, a core editor feature for accurate syntax highlighting. (\href{https://github.com/zed-industries/zed/pull/53712}{\#53712}, Merged)}
+    \item {\footnotesize Fixed \texttt{formatter: "auto"} so it skips language servers that cannot actually format, instead of failing silently. (\href{https://github.com/zed-industries/zed/pull/50661}{\#50661}, Merged)}
+    \item {\footnotesize Also contributed to GPUI, the DAP debugger, theme selector, markdown rendering, and platform fixes, plus 5 merged PRs to the Zed OCaml extension. (\href{https://github.com/zed-industries/zed/pulls?q=author\%3ADnreikronos}{View all PRs})}
+\end{itemize}
+
+\vspace{4pt}
+\noindent\textbf{\footnotesize Rust Compiler (rustc)} {\footnotesize $\cdot$ \href{https://github.com/rust-lang/rust}{github.com/rust-lang/rust} (103k+ Stars), Rust}\\
+{\footnotesize Contributor to the Rust compiler. 6 PRs across diagnostics and type checking, including a merged fix suppressing garbled suggestions from strict provenance lints in macros. (\href{https://github.com/rust-lang/rust/pull/156861}{\#156861}, Merged, +122/-25)}
+
+\cvsection{Skills}
+
+\noindent{\footnotesize
+\textbf{AI / LLM:} LLMs, Retrieval-Augmented Generation (RAG), Prompt Engineering, AI Agents, Multi-Agent Orchestration, LangChain, LangGraph, AI Coding Agents, Claude (Anthropic), Claude Code, OpenAI Codex / ChatGPT, GitHub Copilot, Cursor, Google Gemini API, MCP (Model Context Protocol), Vector Databases \& Embeddings\\
+\textbf{Languages:} Python, TypeScript, JavaScript, Go (Golang), Node.js, Rust, Solidity, SQL, Bash\\
+\textbf{Frontend:} React, Next.js, TypeScript, JavaScript, HTML5, CSS3\\
+\textbf{Backend:} REST API, Microservices, GraphQL, gRPC, Express.js, NestJS, Node.js, Spring Boot\\
+\textbf{Cloud \& DevOps:} AWS (EC2, S3, RDS, Lambda), Docker, Kubernetes, CI/CD Pipelines, ArgoCD, Datadog, Linux, Git, GitHub\\
+\textbf{Databases:} PostgreSQL, MongoDB, Redis, Elasticsearch, MySQL, Query Optimization\\
+\textbf{Web3:} Solidity, Solana (Rust), Smart Contracts, Ethereum, ZK Proofs\\
+\textbf{Practices:} Rapid Prototyping, Product Experimentation, Async \& Remote Collaboration, Agile/Scrum, TDD, Clean Architecture
+}
+
+\cvsection{Education}
+
+\noindent\textbf{\footnotesize Universidade do Vale do Taquari, Univates} \hfill {\footnotesize 2021 - 2025}\\
+{\footnotesize Bachelor's Degree, Computer Science}
+
+\cvsection{Languages}
+
+\noindent{\footnotesize \textbf{English}, Proficient (Professional Working Proficiency) \quad \textbf{Portuguese}, Native Speaker}
+
+\end{document}
