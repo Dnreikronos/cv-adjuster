@@ -1,0 +1,30 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[margin=1in]{geometry}
+\usepackage{hyperref}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{9pt}
+
+\begin{document}
+
+{\large\textbf{Jo\~{a}o Roberto Lawall Soares}}\\
+blsoaresdev@gmail.com $\cdot$ \href{https://github.com/Dnreikronos}{github.com/Dnreikronos} $\cdot$ Brazil (UTC-3, Remote)\\[14pt]
+
+The Kodex integrations role caught my attention for a specific reason: the work sits at the seam between compliance requirements and real-world systems that were never designed to talk to each other. That gap is exactly the kind of problem I find myself returning to.
+
+My backend work has mostly been in Go, with TypeScript/Node.js (NestJS) for internal APIs and integrations at Docile Alimentos. The reliability patterns on your JD are familiar from production. At Platform Builders I hardened Kafka consumers to 99.99\% idempotency across 140M+ monthly transactions, which required careful lock-based deduplication and audit trail design. Idempotent pipelines for compliance-sensitive data is not new territory.
+
+On the auth side, I have shipped OAuth2 flows in production: Twitch and Kick integrations in givemoney.fun, with JWT refresh-token rotation and IP-based rate limiting. That maps reasonably well to the OIDC and service-to-service auth patterns the role involves.
+
+The AI tooling piece is something I have invested in directly. I built Auto-Issue: a Go REST and SSE API that orchestrates Claude Code, OpenAI Codex, and Gemini as local CLI agents, with per-issue git worktree isolation and a self-review loop. I use these tools daily in my own work. The culture at Kodex of shipping code you can explain, test, and maintain is how I already try to operate.
+
+The compliance-sensitive angle is also familiar context. My zkSettle project built a Solana compliance layer that proves travel-rule and sanctions conformance without putting user PII on-chain. Different domain, but the same operational rigor applies.
+
+Happy to talk through any of these or dig into specific integration patterns the team is working on.
+
+Jo\~{a}o
+
+\end{document}
