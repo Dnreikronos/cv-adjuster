@@ -21,13 +21,15 @@
 
 Hi,\\[8pt]
 
-I'm applying for the Rust Engineer role at Semiotic Labs. GraphTally's approach to stateless, one-way payment channels sits at the intersection of what I've been building toward: production-grade Rust, cryptographic protocol work, and smart contract integration on Ethereum L2s.\\[6pt]
+I'm applying for the Rust Engineer role on GraphTally. Most of my recent work has been in this exact space: Rust systems code, cryptographic protocols, and Web3 infrastructure.\\[6pt]
 
-My Rust work spans two areas. On the open-source side, I'm an active contributor to the Zed code editor (70k+ stars), with 30 merged PRs across 15+ subsystems and 6,800+ lines of Rust. I've fixed deadlocks in their GPUI rendering framework, reworked async state management in the picker system, and debugged layout calculation issues in the terminal renderer. On the crypto side, I built DarkPool-Exchange, a ZK dark pool DEX where I wrote halo2/arkworks proof circuits in Rust, a batch proof aggregator, and the settlement contract integration. I also built zkSettle, a Solana compliance layer where an Anchor program verifies Groth16 proofs via \texttt{alt\_bn128} syscalls in under 200K compute units, with an off-chain Rust workspace using axum and tokio.\\[6pt]
+My strongest Rust signal is probably Zed, the code editor (70k+ GitHub stars). I have 30 merged PRs there (6,800+ lines across 15+ subsystems), including fixing a deadlock in the GPUI rendering framework caused by re-entrant key status changes, async rendering work, and cross-subsystem refactors. Working in a large async Rust codebase is where I got comfortable writing testable, production-grade code.\\[6pt]
 
-Professionally, I've spent 6+ years building distributed backend systems: 60+ async microservices processing 140M+ monthly transactions, Kafka consumers with lock-based deduplication at 99.99\% idempotency, PostgreSQL migrations and query optimization, and production observability across the full fleet. I work with Docker, Kubernetes, REST, and gRPC daily.\\[6pt]
+On the crypto side, I built DarkPool-Exchange, a ZK dark pool DEX. I wrote the halo2/arkworks circuits for order validity proofs, a batch proof aggregator, and the integration with a Solidity settlement contract on Ethereum. I also built the Rust layer for zkSettle, a Solana compliance system that verifies Groth16 proofs on-chain via \texttt{alt\_bn128} syscalls in under 200K compute units, with an async axum/tokio backend for off-chain services. Both projects involved ECDSA, digital signatures, and direct smart contract integration.\\[6pt]
 
-The combination of signature verification optimization, batching for throughput, and trust-minimized payment flows that GraphTally requires maps directly to the ZK batch verification and settlement logic I've already built. I'd welcome the chance to discuss how I can contribute.\\[6pt]
+Professionally, I have 6+ years of backend engineering in Go: distributed systems, microservices, PostgreSQL, Docker, Kubernetes. At my current role I fixed concurrency bugs in systems processing 140M+ monthly transactions and hardened Kafka consumers for idempotent message processing.\\[6pt]
+
+Semiotic being a core Graph protocol developer is a big part of the appeal. Building trust-minimized payment channels at the protocol level is the kind of work I want to be doing. Happy to talk more.\\[6pt]
 
 Best,\\
 Jo\~{a}o Soares
