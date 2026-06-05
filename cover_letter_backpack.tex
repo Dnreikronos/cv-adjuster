@@ -1,0 +1,40 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[margin=1in]{geometry}
+\usepackage{hyperref}
+
+\ifdefined\pdfgentounicode
+  \input{glyphtounicode}
+  \pdfgentounicode=1
+\fi
+
+\hypersetup{colorlinks=true, linkcolor=black, urlcolor=black}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{8pt}
+
+\begin{document}
+
+{\large\bfseries João Roberto Lawall Soares}\\[2pt]
+blsoaresdev@gmail.com $\cdot$ github.com/Dnreikronos $\cdot$ linkedin.com/in/blsoaresdev $\cdot$ Brazil (UTC-3), Remote
+
+\vspace{12pt}
+
+Dear Backpack Team,
+
+I want to own backend infrastructure written in Rust, and most of my Rust has been exactly that: low-level systems work where safety and performance are the whole point. I have spent the last few years contributing to the Rust compiler itself (rustc), to Zed (a high-performance editor written in Rust, 70k+ stars, with 30 of my PRs merged across its rendering, terminal, and language-server subsystems), and to Sway's compiler internals at Fuel. On the production side, I have shipped Solana programs in Anchor/Rust, including a payment gateway with delegate-authority PDAs and a Token-2022 compliance layer that verifies Groth16 proofs on-chain in under 200K compute units.
+
+I should be direct about one thing: my paid day jobs have been heavy on Go, not Rust. What I bring is the systems-programming depth the role actually screens for. At RD Saúde I work on backend services processing 140M+ monthly transactions, where I tracked down a concurrency bottleneck causing fiscal-compliance failures and fixed it with mutex-based synchronization, hardened Kafka consumers to 99.99\% idempotency, and cut request latency 40\% by reworking memory and concurrency handling. Memory management, concurrency, and networking are where I spend my time regardless of the language on top.
+
+What pulls me toward Backpack specifically is that it is a place where backend correctness is not abstract: it moves real value, so safety, performance, and security have teeth. That is the kind of system I want my code to be load-bearing in, and the ownership model you describe is what I am looking for. I would rather be measured on what I ship and how it holds up under load than on a job title.
+
+I would welcome the chance to talk. My code is public at github.com/Dnreikronos if you want to read it before we do.
+
+\vspace{6pt}
+
+Best regards,\\
+João Roberto Lawall Soares
+
+\end{document}
