@@ -1,0 +1,38 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[margin=1in]{geometry}
+\usepackage{xcolor}
+\usepackage{hyperref}
+
+\definecolor{accentcolor}{RGB}{0, 51, 102}
+\hypersetup{colorlinks=true, linkcolor=accentcolor, urlcolor=accentcolor}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{8pt}
+
+\begin{document}
+
+{\large\bfseries João Roberto Lawall Soares}\\[2pt]
+{\footnotesize blsoaresdev@gmail.com $\cdot$ \href{https://github.com/Dnreikronos}{github.com/Dnreikronos} $\cdot$ \href{https://www.linkedin.com/in/blsoaresdev/}{linkedin.com/in/blsoaresdev}}
+
+\vspace{6pt}
+
+Dear Blockchain.com Hiring Team,
+
+I am applying for the Senior Back-End Engineer role on the Trading Platform team. The work you describe, building low-latency trading services in Rust including the OMS, exchange gateways, and risk systems, lines up closely with what I already build for fun and ship in open source.
+
+I write Rust regularly. I contribute to the Rust compiler itself (rustc), to the Zed editor (70k+ stars on GitHub), and to Sway, the smart contract language for Fuel. Most relevant to this role, I built DarkPool-Exchange, a dark pool DEX with a matching engine that clears encrypted orders in periodic batch auctions at a single clearing price per round. I wrote the Rust side end to end: the zero-knowledge circuits proving order validity, client-side proof generation in WASM and native CLI, and a proof aggregator that batches many proofs into one on-chain check. That project is order matching, settlement, and MEV protection, which is the same problem space as an OMS on a crypto exchange.
+
+On the day job I have spent six years on production backends, mostly in Go, where the recurring theme is concurrency and performance. I fixed a race condition in an invoicing pipeline handling 140M+ monthly transactions using mutex-based synchronization, cut request latency 40\% through goroutine and pool tuning, and improved query times via SQL profiling and indexing. I treat testing as part of the work, keeping 98\%+ coverage with integration and failure-recovery cases. Python and SQL are part of my daily toolkit.
+
+So the overlap is direct: I write real Rust, I have built order matching and settlement on a crypto exchange of my own, and I have spent six years shipping concurrent systems that hold up in production. I would welcome the chance to talk it through.
+
+\vspace{6pt}
+
+Best regards,\\
+João Roberto Lawall Soares
+
+\end{document}
