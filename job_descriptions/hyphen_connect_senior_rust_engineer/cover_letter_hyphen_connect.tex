@@ -1,0 +1,41 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[margin=1in]{geometry}
+\usepackage{hyperref}
+\usepackage{xcolor}
+
+\definecolor{accentcolor}{RGB}{0, 51, 102}
+\hypersetup{colorlinks=true, urlcolor=accentcolor}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+
+\begin{document}
+
+{\large\bfseries Jo\~{a}o Roberto Lawall Soares}\\[4pt]
+{\small blsoaresdev@gmail.com $\cdot$ \href{https://github.com/Dnreikronos}{github.com/Dnreikronos} $\cdot$ \href{https://www.linkedin.com/in/blsoaresdev/}{linkedin.com/in/blsoaresdev}}\\[12pt]
+
+\today\\[12pt]
+
+Hiring Team\\
+Hyphen Connect\\[12pt]
+
+Hi,
+
+I'm applying for the Senior Rust Engineer role on the perp DEX. I write Rust at the level you're hiring for, and most of my recent project work lives on Solana, so the stack matches closely with what you're building.
+
+My Solana programs are written in Anchor. On zkSettle I built a Token-2022 Transfer Hook that verifies Groth16 proofs through the \texttt{alt\_bn128} syscalls and stays under 200K compute units, which meant working against the SVM's runtime limits directly. Pattpay runs recurring on-chain charges through a delegate-authority PDA, and givemoney.fun and Crypto-Tip both ship SOL and SPL Token-2022 flows. Building production-grade programs and budgeting compute on the SVM is familiar ground.
+
+The exchange side is the part I'm most drawn to. I built DarkPool-Exchange, a dark-pool DEX in Rust where orders stay encrypted until settlement and a batch-auction engine matches them at a clearing price each round. I wrote the halo2 and arkworks circuits, the client-side proof generation, the proof aggregator, and the integration with the Solidity verifier and settlement contract, with the design aimed at cutting front-running and MEV exposure.
+
+For the Rust itself, I have merged contributions to the Rust compiler, the Sway smart-contract compiler at Fuel Labs, and the Zed editor (56 PRs, 30 merged), including a macOS GPUI deadlock fix. Memory safety, concurrency, and performance optimization are what I work on day to day.
+
+I haven't shipped a perp DEX specifically, so funding rates, margin, and liquidation are where I'd ramp fastest, but the Rust and Solana foundation under them is already there. I'd like to talk it through.
+
+Thanks,
+
+Jo\~{a}o Soares
+
+\end{document}
