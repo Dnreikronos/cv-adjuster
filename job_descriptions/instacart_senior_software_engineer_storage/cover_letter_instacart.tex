@@ -1,0 +1,28 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[margin=1in]{geometry}
+\usepackage{hyperref}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{9pt}
+
+\begin{document}
+
+{\large\textbf{Jo\~{a}o Roberto Lawall Soares}}\\
+blsoaresdev@gmail.com $\cdot$ \href{https://github.com/Dnreikronos}{github.com/Dnreikronos} $\cdot$ Brazil (UTC-3, Remote)\\[14pt]
+
+I work in Go, Python, Rust, and PostgreSQL every week. The Database Storage role is one of the few I have seen that asks for all four at once, on a storage layer running hundreds of clusters and petabytes of data, with the team now moving toward distributed databases. That is the work I want to be doing.
+
+My day job is Go at production scale. At Platform Builders I owned the migration of an invoicing stack off Oracle onto PostgreSQL. I rewrote the execution plans, added targeted indexes to cut the slowest queries by over a minute, and dropped the Oracle license while I was at it. The system runs 140M+ transactions a month, so the harder work was the part that only breaks under load: a concurrency race that was failing fiscal compliance, and Kafka consumers I hardened with lock-based deduplication to reach 99.99\% idempotency. I also rolled out Datadog auto-instrumentation across 60+ services so the team could actually see what production was doing.
+
+On my own time I go deeper into systems internals. I contribute to the Rust compiler and to Zed, a 70k-star editor written in Rust, where my merged work includes a macOS rendering deadlock and a floating-point bug in terminal layout. Tracking those down is close to the kind of debugging a storage and control-plane team lives in, and it is what I enjoy most.
+
+I have also mentored engineers on Go concurrency and architecture in my current role, so scaling a team through code reviews and standards is something I already do.
+
+Happy to walk through the Postgres migration or any of the systems work in more detail.
+
+Jo\~{a}o
+
+\end{document}
