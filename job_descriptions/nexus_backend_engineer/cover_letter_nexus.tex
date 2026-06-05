@@ -1,0 +1,35 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[margin=0.9in]{geometry}
+\usepackage{hyperref}
+\usepackage{xcolor}
+
+\definecolor{accentcolor}{RGB}{0, 51, 102}
+\hypersetup{colorlinks=true, urlcolor=accentcolor}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+
+\begin{document}
+
+{\large\bfseries Jo\~{a}o Roberto Lawall Soares}\\[4pt]
+{\footnotesize blsoaresdev@gmail.com $\cdot$ \href{https://github.com/Dnreikronos}{github.com/Dnreikronos} $\cdot$ \href{https://www.linkedin.com/in/blsoaresdev/}{linkedin.com/in/blsoaresdev} $\cdot$ Brazil (UTC-3)}\\[16pt]
+
+{\normalsize\bfseries Nexus, Backend Engineer}\\[12pt]
+
+Hi,\\[8pt]
+
+I'm applying for the Backend Engineer role at Nexus. Building the infrastructure behind a Layer 1 and its native DEX, specifically the APIs, data pipelines, and on-chain verification services, is exactly the kind of backend work where my experience lines up.\\[6pt]
+
+I write backend services in Node.js, Go, and Rust, and I've built blockchain infrastructure across all three. On the Rust side, I built DarkPool-Exchange, a ZK dark pool DEX with batch auctions where I wrote halo2/arkworks circuits for order validity, client-side proof generation (WASM + native CLI), and the proof aggregator that batches proofs for on-chain verification. I also built zkSettle, a Solana compliance layer where I wrote an Anchor program with a Token-2022 Transfer Hook verifying Groth16 proofs via \texttt{alt\_bn128} syscalls, plus the off-chain Rust workspace (axum API, indexer, sanctions updater). On the Node.js side, I've built production services with NestJS, Express, and Fastify backed by PostgreSQL.\\[6pt]
+
+Professionally, I work on backend systems processing 140M+ monthly transactions. I've migrated databases from Oracle to PostgreSQL with targeted index rewrites, hardened event consumers to 99.99\% idempotency, and maintain 98\%+ test coverage across 60+ containerized services on Docker. I also contribute to Zed, a code editor written in Rust (30 merged PRs, 6,800+ lines across 15+ subsystems).\\[6pt]
+
+I'm based in Brazil (UTC-3), available for Latam remote work, and comfortable collaborating across time zones with teams in San Francisco. Happy to discuss how my backend and blockchain experience fits what Nexus is building.\\[6pt]
+
+Best,\\
+Jo\~{a}o Soares
+
+\end{document}
