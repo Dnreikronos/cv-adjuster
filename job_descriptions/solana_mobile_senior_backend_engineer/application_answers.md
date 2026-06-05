@@ -2,7 +2,7 @@
 
 ## What is your favorite crypto project?
 
-Solana Mobile, honestly. Most crypto projects stop at the protocol or smart contract layer and leave the actual user experience as someone else's problem. Solana Mobile is building the full stack, hardware, wallet, dApp Store, the mobile SDK, so that using digital assets on a phone feels like a normal product and not a workaround. That's the part of crypto I care about: making it usable for people who don't want to think about RPCs or seed phrases. I've built several projects on Solana (a ZK compliance layer for stablecoins, a payment gateway with Token-2022 support, a dark pool DEX) and the thing that kept coming up was how rough the mobile side still is. Seeker and the Solana Mobile Stack are the most serious attempt I've seen to fix that.
+Light Protocol. I used it in zkSettle, my ZK compliance layer for Solana stablecoins, where I needed to store nullifiers on-chain without blowing up account costs. Light's state compression let me keep the compliance proofs verifiable while storing data at a fraction of what regular Solana accounts would cost. What I like about it is that it solves a real infrastructure problem: Solana's account model is powerful but expensive at scale, and Light gives you a way to work within that constraint instead of just accepting it. Most ZK projects on Solana focus on the proof math, Light focuses on making the on-chain side actually affordable. That's the kind of infra work that makes everything else possible, and it's the layer I keep coming back to when I'm designing programs that need to store state efficiently.
 
 ## What is your experience working at startups?
 
