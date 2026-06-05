@@ -1,0 +1,28 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[margin=1in]{geometry}
+\usepackage{hyperref}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{9pt}
+
+\begin{document}
+
+{\large\textbf{Jo\~{a}o Roberto Lawall Soares}}\\
+blsoaresdev@gmail.com $\cdot$ \href{https://github.com/Dnreikronos}{github.com/Dnreikronos} $\cdot$ Brazil (UTC-3, Remote)\\[14pt]
+
+Two things take up most of my work right now: keeping distributed systems correct under concurrency, and building blockchain settlement and custody infrastructure. The Paxos Custody role is one of the few I have seen that sits on both at once, which is why I am writing.
+
+My day job is Go at production scale. At Platform Builders I tracked down a concurrency race condition in an invoicing pipeline that was breaking fiscal compliance across 140M+ monthly transactions, then hardened the Kafka consumers with lock-based deduplication to reach 99.99\% idempotency. Most of the hard part was the part that only shows up under load. The stack the role lists, Kubernetes, Docker, Kafka, and AWS, is what I run services on now.
+
+The custody and cryptography side is where I have gone deeper on my own time. In zkSettle I built a Solana compliance layer for stablecoins: an Anchor program with a Token-2022 transfer hook that verifies Groth16 proofs (BN254) on-chain in under 200K compute units, plus the issuer service and indexer in Rust. In DarkPool-Exchange I wrote halo2 circuits and a proof aggregator for a DEX where orders stay private until settlement. Both come down to moving assets correctly without leaking what should stay private, which is roughly the custody problem in a different shape.
+
+I have also mentored engineers on Go concurrency and smart contract work across both of my current roles, so the technical-guidance part of this position is something I already do.
+
+Happy to walk through any of the custody work or the production concurrency fixes in more detail.
+
+Jo\~{a}o
+
+\end{document}
