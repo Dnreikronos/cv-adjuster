@@ -1,0 +1,166 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[margin=0.5in]{geometry}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usepackage{needspace}
+
+\ifdefined\pdfgentounicode
+  \input{glyphtounicode}
+  \pdfgentounicode=1
+\fi
+
+\definecolor{headercolor}{RGB}{0, 0, 0}
+\definecolor{accentcolor}{RGB}{0, 51, 102}
+
+\hypersetup{colorlinks=true, linkcolor=accentcolor, urlcolor=accentcolor}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlist[itemize]{leftmargin=*, nosep, itemsep=1pt, label=\textbullet}
+
+\newcommand{\cvsection}[1]{%
+    \vspace{8pt}%
+    {\large\bfseries\uppercase{#1}}\\[2pt]%
+    \vspace{2pt}%
+}
+
+\newcommand{\rolehead}[4]{%
+    \needspace{4\baselineskip}%
+    \textbf{#1} \hfill #2\\
+    \textit{#3} \hfill #4\\
+}
+
+\begin{document}
+
+\begin{center}
+    {\LARGE\bfseries\color{headercolor} João Roberto Lawall Soares}\\[3pt]
+    {\normalsize Blockchain Security Engineer | Smart Contract Audits | Rust | Solidity | Solana}\\[4pt]
+    {\footnotesize +55 51 991363373 $\cdot$ blsoaresdev@gmail.com $\cdot$ \href{https://www.linkedin.com/in/blsoaresdev/}{linkedin.com/in/blsoaresdev} $\cdot$ \href{https://github.com/Dnreikronos}{github.com/Dnreikronos} $\cdot$ Brazil (UTC-3) | Remote | US/EU Time Zone Overlap}
+\end{center}
+
+\cvsection{Summary}
+{\footnotesize Blockchain security engineer with 6+ years in backend systems and hands-on experience auditing and reviewing smart contracts across EVM chains and Solana/SVM. Found and fixed vulnerabilities in the Rust compiler (rustc) and the Sway smart contract language (Fuel Labs) through open-source contributions. Built ZK-based compliance and settlement infrastructure using halo2, arkworks, and Groth16 circuits (BN254). Proficient in Rust, Go, Solidity, and Python. CS degree (Computer Science, 2025). Strong background in cryptography through ZK proof systems and on-chain proof verification.}
+
+\cvsection{Professional Experience}
+
+\rolehead{Platform Builders}{Aug 2025 - Present}{Senior Golang Engineer}{Brazil (Remote)}
+{\footnotesize Full-time | RD Sa\'{u}de (Raia Drogasil), Brazil's largest pharmacy chain (\textasciitilde R\$12B annual revenue)}
+\nopagebreak
+\begin{itemize}
+    \item {\footnotesize Fixed a concurrency bug in the invoicing pipeline causing fiscal compliance failures across 140M+ monthly transactions. Identified the race condition through code review and applied mutex-based synchronization.}
+    \item {\footnotesize Hardened Apache Kafka consumers with lock-based deduplication to reach 99.99\% idempotency, stopping duplicate invoice generation.}
+    \item {\footnotesize Migrated the database layer from Oracle to PostgreSQL. Reviewed execution plans and added targeted indexes, cutting query times by over 1 minute on the slowest queries.}
+    \item {\footnotesize Maintained 98\%+ unit test coverage across 60+ Golang microservices, catching regressions before they reached the invoicing pipeline.}
+    \item {\footnotesize Rolled out Datadog Orchestrion auto-instrumentation across 60+ Golang microservices, enabling request tracing and runtime visibility in production.}
+    \item {\footnotesize Tech Stack: Golang, Apache Kafka, PostgreSQL, Docker, Kubernetes, ArgoCD, Datadog, OCI (Oracle Cloud), REST API, Microservices.}
+\end{itemize}
+
+\rolehead{Borderless Coding}{Sep 2025 - Present}{Web3 Technical Mentor \& Ambassador}{USA (Remote)}
+{\footnotesize Part-time}
+\nopagebreak
+\begin{itemize}
+    \item {\footnotesize Taught 60+ engineers Solidity smart contract development and blockchain security concepts including common vulnerability patterns. 95\% satisfaction rate across cohorts.}
+    \item {\footnotesize Ran 20+ live workshops on smart contract development using Foundry, Hardhat, and Remix IDE, covering audit techniques and secure coding practices.}
+    \item {\footnotesize Produced hands-on content covering Ethereum, Solana, and DeFi protocol security.}
+\end{itemize}
+
+\rolehead{Docile Alimentos LTDA}{Jan 2020 - Aug 2025}{Senior Fullstack Engineer}{Brazil (Remote)}
+{\footnotesize Full-time | B2C food manufacturer (\textasciitilde R\$1B annual revenue)}
+\nopagebreak
+\begin{itemize}
+    \item {\footnotesize Built Golang backend services with concurrency patterns that increased throughput by 50\%, supporting distributed data processing workflows.}
+    \item {\footnotesize Built a MongoDB-backed application for Accounting to auto-validate fiscal documents (NF-e) against user-defined rule sets, cutting query times by up to 85\%.}
+    \item {\footnotesize Migrated a Java/JSF monolith to Spring Boot microservices, cutting new-feature delivery time by \textasciitilde3 days per task.}
+    \item {\footnotesize Built Python RPAs for Financial, Commercial, and Accounting teams, saving \textasciitilde15 hours/week on imports alone.}
+    \item {\footnotesize Tech Stack: Golang, Java, Spring Boot, NestJS, Python, React, MongoDB, PostgreSQL, Docker, Linux, REST API, Microservices.}
+\end{itemize}
+
+\cvsection{Open Source Contributions}
+
+\noindent\textbf{\footnotesize Sway (Fuel Labs)} {\footnotesize $\cdot$ \href{https://github.com/FuelLabs/sway}{github.com/FuelLabs/sway} (61k+ Stars), Rust}\\
+{\footnotesize Contributor to Sway, the smart contract language for the Fuel blockchain. Found and fixed compiler vulnerabilities and correctness bugs across 6 PRs:}
+\begin{itemize}
+    \item {\footnotesize Found and fixed an ICE (internal compiler error) triggered when the data section exceeds $2^{12}$ words, caused by an unhandled oversized constant pool. (\href{https://github.com/FuelLabs/sway/pull/7643}{\#7643}, Open, +299/-73)}
+    \item {\footnotesize Fixed ICE and type mismatch with array type aliases and const generics. (\href{https://github.com/FuelLabs/sway/pull/7638}{\#7638}, Open, +73/-1)}
+    \item {\footnotesize Added ref-without-mut parameter checking for methods and associated functions, catching a class of unsound API misuse at compile time. (\href{https://github.com/FuelLabs/sway/pull/7633}{\#7633}, Open, +100/-4)}
+    \item {\footnotesize Added ref mut mutability checking for method call arguments, enforcing correct ownership semantics. (\href{https://github.com/FuelLabs/sway/pull/7630}{\#7630}, Open, +90/-2)}
+    \item {\footnotesize Optimized away zero-length MCP/MCPI instructions in the compiler backend. (\href{https://github.com/FuelLabs/sway/pull/7629}{\#7629}, Open, +36/-4)}
+    \item {\footnotesize Fixed forc-fmt collapsing empty if-body with else onto one line. (\href{https://github.com/FuelLabs/sway/pull/7628}{\#7628}, Open, +77/-14)}
+\end{itemize}
+
+\vspace{4pt}
+\noindent\textbf{\footnotesize Rust Compiler (rustc)} {\footnotesize $\cdot$ \href{https://github.com/rust-lang/rust}{github.com/rust-lang/rust} (103k+ Stars), Rust}\\
+{\footnotesize Contributor to the Rust compiler. Fixed diagnostic correctness and type system bugs across 6 PRs (1 merged):}
+\begin{itemize}
+    \item {\footnotesize Suppressed garbled suggestions from strict provenance lints in macros, fixing incorrect diagnostic output that could mislead developers into unsafe patterns. (\href{https://github.com/rust-lang/rust/pull/156861}{\#156861}, Merged, +122/-25)}
+    \item {\footnotesize Fixed misattributed type inference error span for index expressions, improving accuracy of compiler error reporting. (\href{https://github.com/rust-lang/rust/pull/156885}{\#156885}, Open, +97/-1)}
+    \item {\footnotesize Added suggestion for \texttt{generic\_const\_args} and \texttt{type const} items in const operation diagnostics. (\href{https://github.com/rust-lang/rust/pull/156968}{\#156968}, Open, +215/-28)}
+    \item {\footnotesize Suppressed E0621 perpetual borrow suggestion to reduce misleading diagnostic noise. (\href{https://github.com/rust-lang/rust/pull/156892}{\#156892}, Open, +210/-11)}
+    \item {\footnotesize Added crate root path display in misplaced crate-level attribute diagnostic. (\href{https://github.com/rust-lang/rust/pull/157025}{\#157025}, Open, +44/-1)}
+\end{itemize}
+
+\vspace{4pt}
+\noindent\textbf{\footnotesize Zed Editor} {\footnotesize $\cdot$ \href{https://github.com/zed-industries/zed}{github.com/zed-industries/zed} (70k+ Stars), Rust}\\
+{\footnotesize Contributor to Zed, a code editor written in Rust. 56 PRs (30 merged) across 15+ subsystems, 6,800+ lines:}
+\begin{itemize}
+    \item {\footnotesize Found and fixed a macOS deadlock in the GPUI rendering framework where re-entrant key status changes froze the UI. (\href{https://github.com/zed-industries/zed/pull/51035}{\#51035}, Merged)}
+    \item {\footnotesize Fixed SVG renderer not rendering text when system fonts are unavailable. (\href{https://github.com/zed-industries/zed/pull/51623}{\#51623}, Merged, +120/-7)}
+    \item {\footnotesize Debugged and fixed terminal rendering missing the first line due to floating-point tolerance in the layout calculation. (\href{https://github.com/zed-industries/zed/pull/52111}{\#52111}, Merged)}
+    \item {\footnotesize Fixed deleted files persisting in project search results. (\href{https://github.com/zed-industries/zed/pull/50551}{\#50551}, Merged, +175/-18)}
+    \item {\footnotesize Stopped the agent panel from stealing focus away from modals on workspace restore, breaking keyboard shortcuts. (\href{https://github.com/zed-industries/zed/pull/50511}{\#50511}, Merged, +116/-62)}
+    \item {\footnotesize Also contributed to GPUI (font fallback, drag states), DAP debugger, theme selector, markdown rendering, and platform-specific fixes on macOS and Linux/X11. (\href{https://github.com/zed-industries/zed/pulls?q=author\%3ADnreikronos}{View all PRs})}
+\end{itemize}
+
+\cvsection{Projects}
+
+\noindent\textbf{\footnotesize zkSettle, ZK Compliance Infrastructure for Solana Stablecoins} {\footnotesize $\cdot$ \href{https://github.com/yuribodo/zksettle}{github.com/yuribodo/zksettle}}\\
+{\footnotesize Solana compliance layer for stablecoin fintechs. Built an Anchor program with a Token-2022 Transfer Hook that verifies Groth16 proofs (BN254) via Solana \texttt{alt\_bn128} syscalls in under 200K compute units, nullifier storage on Light Protocol state compression, and an off-chain Rust workspace (OFAC sanctions updater with a Sparse Merkle Tree, axum API gateway). Proof generation via Noir + WASM keeps PII off-chain.}
+
+\vspace{4pt}
+\noindent\textbf{\footnotesize DarkPool-Exchange, ZK Dark Pool DEX with Batch Auctions} {\footnotesize $\cdot$ \href{https://github.com/Dnreikronos/DarkPool-Exchange}{github.com/Dnreikronos/DarkPool-Exchange}}\\
+{\footnotesize DEX with privacy-preserving order matching. Built halo2 / arkworks circuits proving order validity, client-side proof generation in Rust (WASM + native CLI), and a proof aggregator batching individual proofs into one on-chain check. Integrated with Solidity verifier and settlement contracts to cut front-running and MEV exposure.}
+
+\vspace{4pt}
+\noindent\textbf{\footnotesize Pattpay, Web3 Payment Gateway} {\footnotesize $\cdot$ \href{https://github.com/Dnreikronos/pattpay}{github.com/Dnreikronos/pattpay} (26 Stars, Cypherpunk Hackathon)}\\
+{\footnotesize Subscription payment gateway on Solana. Smart contracts in Anchor/Rust use a delegate-authority PDA to charge subscribers automatically. Supports SPL Token and Token-2022, with \textasciitilde400ms finality and <\$0.01 fees.}
+
+\vspace{4pt}
+\noindent\textbf{\footnotesize Crypto-Tip, Decentralized Tipping Platform} {\footnotesize $\cdot$ \href{https://github.com/Dnreikronos/crypto-tip}{github.com/Dnreikronos/crypto-tip} (35 Stars)}\\
+{\footnotesize Open-source funding platform for crypto donations. Wrote Solidity smart contracts (Ethereum) and Solana programs in Rust/Anchor, with a Go backend and React/TypeScript frontend integrating MetaMask and Phantom wallets.}
+
+\vspace{4pt}
+\noindent\textbf{\footnotesize givemoney.fun, Web3 Streaming Donation Platform} {\footnotesize $\cdot$ \href{https://github.com/Dnreikronos/givememoney.fun-backend}{Backend} \& \href{https://github.com/Dnreikronos/givememoney.fun-crypto}{Contracts}}\\
+{\footnotesize Crypto donation platform for Twitch and Kick streamers. Built the Go/Gin/GORM backend and on-chain layer: Solidity StreamerDonations contract (Foundry + OpenZeppelin) and an Anchor program on Solana for SOL/SPL Token-2022 donations with PDA-based authorization.}
+
+\vspace{4pt}
+\noindent\textbf{\footnotesize Proof Of Learn, AI + Web3 Platform} {\footnotesize $\cdot$ \href{https://github.com/Dnreikronos/proof-of-learn}{github.com/Dnreikronos/proof-of-learn} (NearX \& ZKVerify Hackathon)}\\
+{\footnotesize Hackathon submission: issues on-chain NFT credentials backed by Circom ZK circuits for verifiable proof of learning. Built with Solidity smart contracts (Foundry) and a Node/TypeScript API.}
+
+\cvsection{Skills}
+
+\noindent{\footnotesize
+\textbf{Security:} Smart contract audits, vulnerability identification, threat modeling, secure coding review, ZK proof verification, property-based testing\\
+\textbf{Smart Contracts:} Solidity (Foundry, OpenZeppelin, EVM), Solana/SVM (Anchor, Token-2022, Transfer Hooks, PDAs), Sway (Fuel), Circom, halo2, arkworks, Groth16 (BN254), NEAR Protocol\\
+\textbf{Languages:} Rust, Go (Golang), Solidity, Python, TypeScript, JavaScript, Java, SQL, Bash\\
+\textbf{Cryptography:} ZK Proofs, Groth16, BN254, Sparse Merkle Trees, halo2, arkworks, Noir + WASM\\
+\textbf{Blockchain/Web3:} Ethereum (EVM), Solana, DeFi, NFTs, SPL Token, Token-2022, MetaMask, Phantom Wallet\\
+\textbf{Backend:} Axum, Gin, Spring Boot, NestJS, REST API, gRPC, Microservices, Distributed Systems\\
+\textbf{Infrastructure:} Docker, Kubernetes, ArgoCD, CI/CD Pipelines, Linux\\
+\textbf{Databases:} PostgreSQL, MongoDB, Redis, Query Optimization\\
+\textbf{Observability:} Datadog, Grafana, ELK Stack, Prometheus
+}
+
+\cvsection{Education}
+
+\noindent\textbf{\footnotesize Universidade do Vale do Taquari, Univates} \hfill {\footnotesize 2021 - 2025}\\
+{\footnotesize Bachelor's Degree, Computer Science}
+
+\cvsection{Languages}
+
+\noindent{\footnotesize \textbf{English}, Proficient (Professional Working Proficiency) \quad \textbf{Portuguese}, Native Speaker}
+
+\end{document}
