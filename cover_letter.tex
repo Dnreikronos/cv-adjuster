@@ -2,34 +2,27 @@
 \usepackage[T1]{fontenc}
 \usepackage[utf8]{inputenc}
 \usepackage{lmodern}
-\usepackage[margin=0.9in]{geometry}
+\usepackage[margin=1in]{geometry}
 \usepackage{hyperref}
-\usepackage{xcolor}
-
-\definecolor{accentcolor}{RGB}{0, 51, 102}
-\hypersetup{colorlinks=true, urlcolor=accentcolor}
-
 \pagestyle{empty}
 \setlength{\parindent}{0pt}
+\setlength{\parskip}{9pt}
 
 \begin{document}
 
-{\large\bfseries Jo\~{a}o Roberto Lawall Soares}\\[4pt]
-{\footnotesize blsoaresdev@gmail.com $\cdot$ \href{https://github.com/Dnreikronos}{github.com/Dnreikronos} $\cdot$ \href{https://www.linkedin.com/in/blsoaresdev/}{linkedin.com/in/blsoaresdev} $\cdot$ Brazil (UTC-3)}\\[16pt]
+{\large\textbf{Jo\~{a}o Roberto Lawall Soares}}\\
+blsoaresdev@gmail.com $\cdot$ \href{https://github.com/Dnreikronos}{github.com/Dnreikronos} $\cdot$ Brazil (UTC-3, Remote)\\[14pt]
 
-{\normalsize\bfseries Surt AI, Senior Backend Software Engineer (Rust \& Serverless)}\\[12pt]
+The Postgres initiative is what caught my attention. The role spans control-plane services in Go and TypeScript, data-plane agents in Rust, and deep Postgres work, which is the combination I already spend most of my time in. I do my best work when the boundaries are fluid and the language depends on the problem.
 
-Hi,\\[8pt]
+My day job is Go at production scale. At Platform Builders I owned the migration of an invoicing stack off Oracle onto PostgreSQL. I tuned the configuration, rewrote execution plans, and added targeted indexes that cut the slowest queries by over a minute, then dropped the Oracle license in the process. The system runs 140M+ transactions a month, so the harder work was the part that only breaks under load: a concurrency race that was failing fiscal compliance, and Kafka consumers I hardened with lock-based deduplication to reach 99.99\% idempotency. To make any of that debuggable, I rolled out Datadog auto-instrumentation across 60+ services on Kubernetes.
 
-I'm applying for the Senior Backend Software Engineer role at Surt AI. Building mission-critical, memory-safe Rust services for fraud detection is the kind of high-stakes backend work I want to own.\\[6pt]
+On the platform side, I built the Go backend for Auto-Issue, a tool that orchestrates AI agents through git worktree isolation with provisioning, a review loop, and Postgres-backed lifecycle state. Smaller scale than ClickHouse Cloud, but the same orchestration and automation problems.
 
-My Rust experience comes from two directions. In open source, I'm an active contributor to the Zed code editor (70k+ stars), with 30 merged PRs across 15+ subsystems and 6,800+ lines of Rust. I've fixed deadlocks in their GPUI rendering framework, reworked async state management, and debugged layout precision issues in the terminal renderer. In personal projects, I've built async Rust services with Tokio and Axum: zkSettle uses an Axum API gateway with Tokio for an off-chain compliance workspace, and DarkPool-Exchange uses Rust for ZK proof generation and batch aggregation with halo2/arkworks.\\[6pt]
+For the data-plane side, my Rust is the systems kind. I contribute to the Rust compiler and to Zed, a 70k-star editor written in Rust, where my merged fixes include a macOS rendering deadlock and a floating-point bug in terminal layout. That is the level I am comfortable debugging at.
 
-Professionally, I've spent 6+ years building backend systems at scale. At my current role, I own concurrency and reliability across 60+ microservices processing 140M+ monthly transactions, hardened event-driven Kafka consumers to 99.99\% idempotency, and maintain 98\%+ unit test coverage across the service fleet. I've mentored 5 engineers on concurrency patterns, code reviews, and architecture, which directly matches the coding standards and mentorship responsibilities in this role.\\[6pt]
+I have not written Ruby in production, but I have worked across enough languages that picking it up is not a concern. Happy to walk through the Postgres migration or any of the systems work in more detail.
 
-I'm comfortable with AWS serverless (Lambda, SQS, SNS, API Gateway are in my stack), event-driven pipelines, and observability tooling. I'd welcome the chance to discuss how my Rust depth and backend experience fit what you're building at Surt AI.\\[6pt]
-
-Best,\\
-Jo\~{a}o Soares
+Jo\~{a}o
 
 \end{document}

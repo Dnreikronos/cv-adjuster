@@ -1,24 +1,12 @@
 João Roberto Lawall Soares
-blsoaresdev@gmail.com · github.com/Dnreikronos · linkedin.com/in/blsoaresdev · Brazil (UTC-3)
+blsoaresdev@gmail.com | github.com/Dnreikronos | linkedin.com/in/blsoaresdev | Brazil (UTC-3, Remote)
 
-Surt AI, Senior Backend Software Engineer (Rust & Serverless)
+I'm applying for the Senior Rust Engineer role on OleOle's short-form video feed infrastructure, and I want to be upfront about where I'm strong and where I'd be ramping. My salaried work is in Go, but my Rust is real and public: 30 merged PRs to the Zed editor (a high-performance editor written in Rust), contributions to the Rust compiler and to the Sway language, plus Solana programs and client-side WASM I've shipped in my own projects.
 
-Hi,
-I’m applying for the Senior Backend Software Engineer role at Surt AI. Building mission-critical,
-memory-safe Rust services for fraud detection is the kind of high-stakes backend work I want to own.
-My Rust experience comes from two directions. In open source, I’m an active contributor to the
-Zed code editor (70k+ stars), with 30 merged PRs across 15+ subsystems and 6,800+ lines of
-Rust. I’ve ﬁxed deadlocks in their GPUI rendering framework, reworked async state management,
-and debugged layout precision issues in the terminal renderer. In personal projects, I’ve built
-async Rust services with Tokio and Axum: zkSettle uses an Axum API gateway with Tokio for an
-oﬀ-chain compliance workspace, and DarkPool-Exchange uses Rust for ZK proof generation and
-batch aggregation with halo2/arkworks.
-Professionally, I’ve spent 6+ years building backend systems at scale. At my current role, I own
-concurrency and reliability across 60+ microservices processing 140M+ monthly transactions, hardened event-driven Kafka consumers to 99.99% idempotency, and maintain 98%+ unit test coverage
-across the service ﬂeet. I’ve mentored 5 engineers on concurrency patterns, code reviews, and architecture, which directly matches the coding standards and mentorship responsibilities in this role.
-I’m comfortable with AWS serverless (Lambda, SQS, SNS, API Gateway are in my stack), eventdriven pipelines, and observability tooling. I’d welcome the chance to discuss how my Rust depth
-and backend experience ﬁt what you’re building at Surt AI.
-Best,
-João Soares
+The core of this role is concurrency, low-latency services, and high-volume APIs. That's the work I do. I fixed a race condition in an invoicing pipeline handling 140M+ monthly transactions, cut request latency by 40% by reworking goroutine pools, and hardened Kafka consumers to 99.99% idempotency in an event-driven system. On the real-time side, my givemoney.fun project pushes live donation events to streamer overlays over WebSocket with sub-second latency. That's the closest I've come to the kind of low-latency fan-out a video feed needs.
 
-
+I haven't built transcoding pipelines, FFmpeg workflows, or CDN tuning in production, so I'd be learning that fast rather than pretending otherwise. What I'm confident about is the systems layer underneath it and the Rust to write it well. I have a habit of dropping into unfamiliar subsystems and shipping fixes: a macOS deadlock in Zed's GPUI renderer, an internal compiler error in Sway. Video infrastructure is a domain I'd pick up the same way.
+
+The "solutions not problems, build something better" framing matches how I like to work, and I actually follow football. I'd be glad to help build this platform from the ground up.
+
+João
