@@ -1,0 +1,17 @@
+Dear Hiring Team,
+
+I'm applying for the Solana Blockchain Engineer role at Fireblocks. The part of the job description that caught my attention was the bridge between raw on-chain capabilities and wallet features for institutional customers. That's close to what I've been building toward.
+
+At Platform Builders, I work on Go microservices processing 140M+ monthly transactions for Brazil's largest pharmacy chain. I've fixed concurrency bugs in the invoicing pipeline, hardened Kafka consumers to 99.99% idempotency, and rolled out Datadog instrumentation across 60+ services. Production reliability at that scale is something I deal with daily, including on-call and incident response.
+
+On the blockchain side, I've shipped smart contracts on Ethereum and Solana across several projects. I built the Rust/ZK layer for DarkPool-Exchange (halo2/arkworks proof circuits, proof aggregation, Solidity verifier) and zkSettle (Groth16 verification on Solana via alt_bn128 syscalls, Anchor Transfer Hook, Sparse Merkle Tree for sanctions compliance). Pattpay is another one: a Solana payment gateway in Anchor/Rust with SPL Token-2022 support. Working at the protocol level on these gave me a solid handle on cryptographic primitives and the real constraints of on-chain computation.
+
+I also contribute to the Zed code editor in Rust (30 merged PRs across 15+ subsystems), which keeps my Rust sharp in a large codebase. Through Borderless Coding, I mentor 60+ engineers on Solidity, Foundry, and Solana development.
+
+I use AI tools daily (Claude Code, OpenAI Codex, Gemini) and built an AI agent orchestration tool in Go that runs multiple LLM providers as CLI subprocesses.
+
+Happy to go deeper on any of this.
+
+Best regards,
+João Roberto Lawall Soares
+blsoaresdev@gmail.com
