@@ -1,0 +1,38 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[margin=1in]{geometry}
+\usepackage{hyperref}
+\usepackage{xcolor}
+
+\definecolor{accentcolor}{RGB}{0, 51, 102}
+\hypersetup{colorlinks=true, urlcolor=accentcolor}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{10pt}
+
+\begin{document}
+
+{\large\bfseries Jo\~{a}o Roberto Lawall Soares}\\[2pt]
+{\small blsoaresdev@gmail.com $\cdot$ +55 51 991363373 $\cdot$ Brazil (UTC-3) $\cdot$ \href{https://github.com/Dnreikronos}{github.com/Dnreikronos} $\cdot$ \href{https://www.linkedin.com/in/blsoaresdev/}{linkedin.com/in/blsoaresdev}}
+
+\vspace{12pt}
+
+Dear Alpaca Hiring Team,
+
+I'm applying for the Algo Trading Platform Engineer role. Building the infrastructure that powers real-time order execution for millions of users is exactly the kind of problem I want to solve full-time.
+
+My current work at Platform Builders (RD Sa\'{u}de) is high-throughput transaction processing in Go: 140M+ monthly transactions flowing through Kafka-based event pipelines across 60+ microservices. I've fixed concurrency bugs under mutex synchronization, reduced request latency by 40\% through goroutine pool redesign, and rolled out Datadog tracing and continuous profiling across the fleet. The systems constraints (idempotency, ordering guarantees, low-latency response under load) overlap heavily with what I'd expect in a brokerage order pipeline.
+
+On the Rust side, I built the order-matching engine for DarkPool-Exchange: encrypted orders go into periodic batch auctions with a clearing price per round, settled on-chain. The system handles order validation via ZK circuits (halo2/arkworks), proof aggregation, and integration with a Solidity settlement contract. I also contribute to the Zed editor (30 merged PRs) and the Rust compiler, so I'm comfortable working in large, performance-sensitive Rust codebases.
+
+I don't have direct OMS/EMS production experience at a traditional brokerage, but the intersection of my Go transaction processing work and my Rust order-matching project covers the core engineering: concurrency control, message broker pipelines, low-latency optimization, and system design for high availability. I'm a fast learner on domain specifics like FIX protocol and trade lifecycle semantics.
+
+I'd welcome a conversation about the role.
+
+Best regards,\\
+Jo\~{a}o Soares
+
+\end{document}
