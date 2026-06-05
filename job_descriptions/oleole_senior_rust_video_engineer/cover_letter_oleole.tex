@@ -1,0 +1,35 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[margin=1in]{geometry}
+\usepackage{hyperref}
+
+\ifdefined\pdfgentounicode
+  \input{glyphtounicode}
+  \pdfgentounicode=1
+\fi
+
+\hypersetup{colorlinks=true, urlcolor=[RGB]{0,51,102}}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{8pt}
+
+\begin{document}
+
+{\large\bfseries João Roberto Lawall Soares}\\[2pt]
+blsoaresdev@gmail.com | \href{https://github.com/Dnreikronos}{github.com/Dnreikronos} | \href{https://www.linkedin.com/in/blsoaresdev/}{linkedin.com/in/blsoaresdev} | Brazil (UTC-3, Remote)
+
+\vspace{6pt}
+
+I'm applying for the Senior Rust Engineer role on OleOle's short-form video feed infrastructure, and I want to be upfront about where I'm strong and where I'd be ramping. My salaried work is in Go, but my Rust is real and public: 30 merged PRs to the Zed editor (a high-performance editor written in Rust), contributions to the Rust compiler and to the Sway language, plus Solana programs and client-side WASM I've shipped in my own projects.
+
+The core of this role is concurrency, low-latency services, and high-volume APIs. That's the work I do. I fixed a race condition in an invoicing pipeline handling 140M+ monthly transactions, cut request latency by 40\% by reworking goroutine pools, and hardened Kafka consumers to 99.99\% idempotency in an event-driven system. On the real-time side, my givemoney.fun project pushes live donation events to streamer overlays over WebSocket with sub-second latency. That's the closest I've come to the kind of low-latency fan-out a video feed needs.
+
+I haven't built transcoding pipelines, FFmpeg workflows, or CDN tuning in production, so I'd be learning that fast rather than pretending otherwise. What I'm confident about is the systems layer underneath it and the Rust to write it well. I have a habit of dropping into unfamiliar subsystems and shipping fixes: a macOS deadlock in Zed's GPUI renderer, an internal compiler error in Sway. Video infrastructure is a domain I'd pick up the same way.
+
+The ``solutions not problems, build something better'' framing matches how I like to work, and I actually follow football. I'd be glad to help build this platform from the ground up.
+
+\vspace{6pt}
+João
+\end{document}
