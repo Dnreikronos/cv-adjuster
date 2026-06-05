@@ -1,0 +1,28 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[margin=1in]{geometry}
+\usepackage{hyperref}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{9pt}
+
+\begin{document}
+
+{\large\textbf{Jo\~{a}o Roberto Lawall Soares}}\\
+blsoaresdev@gmail.com $\cdot$ \href{https://github.com/Dnreikronos}{github.com/Dnreikronos} $\cdot$ Brazil (UTC-3, Remote)\\[14pt]
+
+The Postgres initiative is what caught my attention. The role spans control-plane services in Go and TypeScript, data-plane agents in Rust, and deep Postgres work, which is the combination I already spend most of my time in. I do my best work when the boundaries are fluid and the language depends on the problem.
+
+My day job is Go at production scale. At Platform Builders I owned the migration of an invoicing stack off Oracle onto PostgreSQL. I tuned the configuration, rewrote execution plans, and added targeted indexes that cut the slowest queries by over a minute, then dropped the Oracle license in the process. The system runs 140M+ transactions a month, so the harder work was the part that only breaks under load: a concurrency race that was failing fiscal compliance, and Kafka consumers I hardened with lock-based deduplication to reach 99.99\% idempotency. To make any of that debuggable, I rolled out Datadog auto-instrumentation across 60+ services on Kubernetes.
+
+On the platform side, I built the Go backend for Auto-Issue, a tool that orchestrates AI agents through git worktree isolation with provisioning, a review loop, and Postgres-backed lifecycle state. Smaller scale than ClickHouse Cloud, but the same orchestration and automation problems.
+
+For the data-plane side, my Rust is the systems kind. I contribute to the Rust compiler and to Zed, a 70k-star editor written in Rust, where my merged fixes include a macOS rendering deadlock and a floating-point bug in terminal layout. That is the level I am comfortable debugging at.
+
+I have not written Ruby in production, but I have worked across enough languages that picking it up is not a concern. Happy to walk through the Postgres migration or any of the systems work in more detail.
+
+Jo\~{a}o
+
+\end{document}
