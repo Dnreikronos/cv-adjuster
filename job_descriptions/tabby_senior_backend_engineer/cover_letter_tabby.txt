@@ -1,0 +1,21 @@
+Joao Roberto Lawall Soares
+blsoaresdev@gmail.com · github.com/Dnreikronos · linkedin.com/in/blsoaresdev · Brazil (UTC-3)
+
+Tabby, Senior Backend Engineer
+
+Hi,
+
+I'm applying for the Senior Backend Engineer role at Tabby. Your stack (Golang, PostgreSQL, Kubernetes, microservices) is almost exactly what I've been working with for the past 6 years.
+
+Right now at Platform Builders, I'm on the invoicing backend for RD Saude, Brazil's largest pharmacy chain. 140M+ monthly transactions across 60+ Golang microservices. I fixed a concurrency bug that was causing fiscal compliance failures, migrated the database layer from Oracle to PostgreSQL (over a minute off the slowest queries), and hardened Kafka consumers to 99.99% idempotency. Rolled out Datadog instrumentation across all services too, so we actually have visibility into what's happening in production.
+
+Before that, at Docile Alimentos, I built Golang platforms from scratch, migrated a Java monolith to Spring Boot microservices, and got 45% faster execution out of 20+ PostgreSQL queries by rewriting indexes.
+
+On the side, I contribute to the Zed code editor in Rust (70k+ GitHub stars, 30 merged PRs). I've also built a few payment-related projects: a Web3 payment gateway on Solana with PostgreSQL-backed subscription processing, and a donation platform with a Go/Gin backend that integrates Twitch and Kick OAuth APIs.
+
+I work remotely from Brazil (UTC-3) with full overlap into European hours. Every role I've had has been remote and distributed.
+
+Happy to talk more about how this maps to what you're building.
+
+Best,
+Joao Soares
