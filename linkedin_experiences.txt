@@ -1,0 +1,58 @@
+Platform Builders:
+Senior Golang Engineer at RD Saúde (Raia Drogasil), Brazil's largest pharmacy chain (~R$12B annual revenue). Working on the invoicing backend, which processes 140M+ monthly transactions across 60+ Go microservices.
+
+Key Contributions:
+
+- Fixed a concurrency bug in the Kafka-based invoicing pipeline that was causing fiscal compliance failures across 40M+ monthly invoices. Built mutex-based synchronization to eliminate the race condition, reaching 99.99% idempotency with no downtime.
+
+- Shipped 15+ backend features in Golang and Angular. Refactored goroutine lifecycle and pool management, which cut request latency by 40%.
+
+- Led the Oracle-to-PostgreSQL migration for the invoicing stack. Rewrote execution plans and added targeted indexes that cut query times by over 1 minute on the heaviest queries. Also eliminated Oracle licensing fees, saving roughly $10k in licensing and compute.
+
+- Mentored 5 engineers on Go concurrency and microservices architecture. Team velocity went up 30% the following quarter, and code review turnaround dropped 25%.
+
+- Rolled out Datadog Orchestrion auto-instrumentation across 60+ microservices, giving the team request tracing and runtime visibility in production.
+
+- Helped build the company's first AI feature: a RAG system that lets users query business rules and endpoint behavior in natural language.
+
+Tech Stack: Golang, Kubernetes, Apache Kafka, PostgreSQL, Docker, OCI, Datadog, Angular, Microservices
+
+---
+
+Borderless Coding:
+Technical Instructor and Community Ambassador at Borderless, teaching Smart Contract development and Blockchain architecture.
+
+Mentored 60+ engineers on Solidity smart contracts and blockchain fundamentals. Ran 20+ live workshops using Foundry, Hardhat, and Remix IDE, with 90% completion rate and 95% satisfaction across cohorts.
+
+Key contributions:
+
+- Ran live workshops covering Solidity development, testing, and deployment patterns
+- Built learning paths for engineers transitioning into Web3
+- Grew the technical community by 200% through hands-on content covering Ethereum, Solana, and DeFi protocols
+
+---
+
+Docile Alimentos:
+Backend engineer at a B2C food manufacturer (~R$1B annual revenue). Spent 5+ years modernizing internal platforms, migrating the main product from a Java/JSF monolith to microservices, and building tools for teams across the company.
+
+Performance and databases:
+
+- Rewrote the MongoDB indexing and aggregation pipelines for the accounting team's fiscal document validation app. Query times dropped by 85%, with the heaviest aggregations running over a minute faster.
+
+- Optimized 20+ PostgreSQL queries with better indexes and execution plans, averaging 45% faster across the board.
+
+- Introduced Go concurrency patterns for data processing, increasing throughput by 50%.
+
+Architecture:
+
+- Migrated the main application from Java/JSF to Spring Boot microservices. New features that used to take ~3 extra days started shipping on schedule.
+
+- Built new internal tools in Golang, NestJS, and React. Owned the Golang platform used by Commercial and Marketing to manage promotional campaigns, replacing manual spreadsheet workflows.
+
+Automation and mentoring:
+
+- Built Python RPAs adopted by Financial, Commercial, Accounting, and Marketing teams. Automated file imports and recurring workflows, saving ~15 hours/week on imports alone.
+
+- Onboarded new engineers on application architecture, database design, SQL query optimization, and production data analysis.
+
+Tech Stack: Golang, Java, Spring Boot, NestJS, Python, React.js, Angular, PostgreSQL, MongoDB, SQL Server, Docker, Linux, RPA, REST API, Microservices
