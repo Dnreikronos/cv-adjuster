@@ -1008,6 +1008,7 @@ Before delivering the final CV:
 - [ ] pdftotext extraction confirms every Must-Have keyword is parseable
 - [ ] Scaffolding grep returns no hits
 - [ ] Per-application archive folder is populated
+- [ ] Application recorded in Applika via `applika applications new` (or skipped with a note if CLI not set up)
 - [ ] Bullet markers are only `•` or `-`, no exotic glyphs
 - [ ] No nested `itemize` environments
 - [ ] Dates appear on the same line as Company via `\hfill`
@@ -1057,6 +1058,48 @@ Rules:
 - The root `cv_output.tex` and `joao_soares_curriculum_vitae.pdf` reflect the most recent run, but the archive is the durable record
 
 Reason: without archives, each new application overwrites the prior output and there is no audit trail of what was sent to which company.
+
+---
+
+# Applika Tracking Integration
+
+Every generated application is also recorded in Applika (https://github.com/ProgramadoresSemPatria/applika), a job-application tracker, via its CLI.
+
+Scope: Applika stores application METADATA only (company, role, platform, date, URLs, salary). It does NOT store or attach the CV/PDF. The tailored PDF remains in `job_descriptions/<company>_<role>/`; Applika holds the tracking entry that points at that application.
+
+## One-Time Setup (per device)
+
+```bash
+uv tool install applika-cli        # or: pipx install applika-cli
+applika login                      # GitHub OAuth, session saved to ~/.config/applika/session.json
+applika whoami                     # confirm the session before relying on it
+```
+
+The session auto-refreshes, so `login` is needed only once per device.
+
+## Recording Step (Step 13 of the workflow)
+
+After the archive folder is populated, create the Applika entry using metadata already extracted from the JD in Step 2:
+
+```bash
+applika applications new \
+  --company "<company from JD>" \
+  --role "<role title from JD>" \
+  --platform "<where the JD was found: LinkedIn, Email, company site, etc.>" \
+  --mode active \
+  --date <today, YYYY-MM-DD> \
+  --job-url "<JD link if known>" \
+  --work-mode <remote|hybrid|on_site, if stated> \
+  --country "<country if stated>" \
+  --experience-level <intern..principal, mapped from JD seniority>
+```
+
+Rules:
+- `--mode active` when the user applied; `--mode passive` when a recruiter reached out first.
+- `--company`, `--role`, `--platform`, `--mode`, `--date` are required. Omit optional flags whose value is not known from the JD rather than guessing.
+- Salary rule: if any salary flag (`--expected-salary`, `--salary-min`, `--salary-max`) is passed, BOTH `--currency` and `--salary-period` become mandatory.
+- Confirm the command with the user before running it (it writes to their remote Applika account, an outward-facing action).
+- If `applika whoami` fails or the CLI is not installed, skip this step and tell the user to run the one-time setup, rather than failing the whole workflow.
 
 ---
 
@@ -1118,7 +1161,8 @@ When starting a new session:
 10. Compile PDF
 11. Run pdftotext extraction validation
 12. Create `job_descriptions/<company>_<role>/` and save jd.md, .tex, .pdf, coverage.md
-13. Deliver final files
+13. Record the application in Applika (see "Applika Tracking Integration")
+14. Deliver final files
 
 ---
 
