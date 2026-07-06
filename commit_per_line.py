@@ -72,3 +72,4 @@ def main():
         # "LF will be replaced by CRLF" notice that core.autocrlf prints once
         # per add -- is captured and dropped. A real failure still prints its
         # message and stops the run.
+        proc = subprocess.run(
