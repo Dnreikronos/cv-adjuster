@@ -14,3 +14,5 @@ and correctness are not optional. The bug I’m most glad I caught there was a d
 ﬁscal-compliance failures; ﬁxing it with proper synchronization stopped them. I also hardened
 the Apache Kafka consumers to 99.99% idempotency and took 40% oﬀ request latency through
 goroutine and pool tuning.
+
+On the DeFi side, I built DarkPool-Exchange, a dark-pool DEX where orders stay private until
