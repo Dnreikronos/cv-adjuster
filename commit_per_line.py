@@ -39,3 +39,4 @@ def main():
     # current directory or Windows backslashes.
     root = subprocess.run(
         ["git", "rev-parse", "--show-toplevel"],
+        capture_output=True, text=True,
