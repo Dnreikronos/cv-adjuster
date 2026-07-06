@@ -69,3 +69,4 @@ def main():
 
     def git(*args):
         # Quiet wrapper. git's routine chatter on add/commit -- notably the
+        # "LF will be replaced by CRLF" notice that core.autocrlf prints once
