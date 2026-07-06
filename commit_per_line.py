@@ -26,3 +26,4 @@ def main():
 
     path = os.path.abspath(sys.argv[1])
     if not os.path.isfile(path):
+        sys.exit(f"Error: '{sys.argv[1]}' is not a file")
