@@ -1,0 +1,43 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[margin=1in]{geometry}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usepackage{parskip}
+
+\ifdefined\pdfgentounicode
+  \input{glyphtounicode}
+  \pdfgentounicode=1
+\fi
+
+\definecolor{accentcolor}{RGB}{0, 51, 102}
+\hypersetup{colorlinks=true, linkcolor=accentcolor, urlcolor=accentcolor}
+\pagestyle{empty}
+
+\begin{document}
+
+\noindent João Roberto Lawall Soares\\
+blsoaresdev@gmail.com $\cdot$ \href{https://github.com/Dnreikronos}{github.com/Dnreikronos} $\cdot$ \href{https://www.linkedin.com/in/blsoaresdev/}{linkedin.com/in/blsoaresdev} $\cdot$ Brazil (UTC-3)
+
+\vspace{12pt}
+\noindent Hiring Team, Renewed Vision
+
+\vspace{12pt}
+
+The core engineering here is what draws me: the parts of an application a user never sees but that make everything work. I spend my open-source time inside exactly that layer. I contribute Rust to the Zed editor (70k stars), where most of my work lands in GPUI, its cross-platform rendering framework, and in the platform code for macOS and Linux/X11.
+
+That work maps closely to what you describe. I found and fixed a macOS threading deadlock in GPUI where re-entrant key events froze the UI, a concurrency bug in a high-performance, multi-threaded rendering library. I fixed the SVG renderer falling back incorrectly when system fonts were missing, and traced a terminal rendering bug down to floating-point tolerance in a layout calculation. In the Rust compiler I reworked closure upvar capture against the borrow model, and in Sway's compiler I added the mutability checks that enforce memory-safe mutation at compile time.
+
+On building libraries that run across platforms: one of my projects compiles a single Rust codebase to both WebAssembly and a native CLI, sharing the same proof-generation core across both targets. Memory safety and concurrency are where I am most careful, and I am comfortable moving between languages and picking up whatever a problem actually needs rather than forcing a favorite.
+
+My day job is backend: scaling 60+ Go microservices that process 140M+ monthly transactions, where I fixed a race that was breaking fiscal compliance and tuned goroutine lifecycle to cut latency by 40\%. That is the production discipline behind the open-source work.
+
+I would be glad to go deeper on any of the above.
+
+\vspace{12pt}
+\noindent Thank you,\\
+João Soares
+
+\end{document}

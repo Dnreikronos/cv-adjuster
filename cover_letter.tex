@@ -2,27 +2,39 @@
 \usepackage[T1]{fontenc}
 \usepackage[utf8]{inputenc}
 \usepackage{lmodern}
-\usepackage[margin=1in]{geometry}
+\usepackage{fontspec}
+\usepackage[margin=0.9in]{geometry}
 \usepackage{hyperref}
+\usepackage{xcolor}
+\setmainfont{Arial}[Ligatures=NoCommon]
+
+\definecolor{accentcolor}{RGB}{0, 51, 102}
+\hypersetup{colorlinks=true, urlcolor=accentcolor}
+
 \pagestyle{empty}
 \setlength{\parindent}{0pt}
-\setlength{\parskip}{9pt}
+\raggedright
 
 \begin{document}
 
-{\large\textbf{Jo\~{a}o Roberto Lawall Soares}}\\
-blsoaresdev@gmail.com $\cdot$ \href{https://github.com/Dnreikronos}{github.com/Dnreikronos} $\cdot$ Brazil (UTC-3, Remote)\\[14pt]
+{\large\bfseries Joao Roberto Lawall Soares}\\[4pt]
+{\footnotesize blsoaresdev@gmail.com | \href{https://github.com/Dnreikronos}{github.com/Dnreikronos} | \href{https://www.linkedin.com/in/blsoaresdev/}{linkedin.com/in/blsoaresdev} | Remote (UTC-8 to UTC+2)}\\[16pt]
 
-The Postgres initiative is what caught my attention. The role spans control-plane services in Go and TypeScript, data-plane agents in Rust, and deep Postgres work, which is the combination I already spend most of my time in. I do my best work when the boundaries are fluid and the language depends on the problem.
+{\normalsize\bfseries Viant Technology, Sr. Software Engineer}\\[12pt]
 
-My day job is Go at production scale. At Platform Builders I owned the migration of an invoicing stack off Oracle onto PostgreSQL. I tuned the configuration, rewrote execution plans, and added targeted indexes that cut the slowest queries by over a minute, then dropped the Oracle license in the process. The system runs 140M+ transactions a month, so the harder work was the part that only breaks under load: a concurrency race that was failing fiscal compliance, and Kafka consumers I hardened with lock-based deduplication to reach 99.99\% idempotency. To make any of that debuggable, I rolled out Datadog auto-instrumentation across 60+ services on Kubernetes.
+Dear Viant hiring team,\\[8pt]
 
-On the platform side, I built the Go backend for Auto-Issue, a tool that orchestrates AI agents through git worktree isolation with provisioning, a review loop, and Postgres-backed lifecycle state. Smaller scale than ClickHouse Cloud, but the same orchestration and automation problems.
+I am applying for the Sr. Software Engineer role because the work maps closely to the systems I have been building: GoLang and Java services, high-volume transaction flows, database-heavy backends, and production debugging where latency and correctness matter. Viant's ad server work, especially bid optimization and fault-tolerant architecture, is the kind of backend problem I like: measurable, operational, and hard to fake.\\[6pt]
 
-For the data-plane side, my Rust is the systems kind. I contribute to the Rust compiler and to Zed, a 70k-star editor written in Rust, where my merged fixes include a macOS rendering deadlock and a floating-point bug in terminal layout. That is the level I am comfortable debugging at.
+At Platform Builders, I work on RD Sa\'{u}de's invoicing platform, a GoLang microservice system handling 140M+ monthly transactions. I fixed a concurrency bug that caused fiscal compliance failures, hardened Apache Kafka consumers to 99.99\% idempotency, and refactored goroutine lifecycle and pool management to reduce request latency by 40\%. The work also includes code reviews, bug triage, Root Cause Analysis, and design discussions for services where failure has real business impact.\\[6pt]
 
-I have not written Ruby in production, but I have worked across enough languages that picking it up is not a concern. Happy to walk through the Postgres migration or any of the systems work in more detail.
+The database and cloud side is familiar too. I migrated a Java/Oracle invoicing stack toward GoLang/PostgreSQL, cut Oracle licensing and JVM costs, and worked across SQL-backed services using PostgreSQL, SQL Server, Oracle, and MySQL patterns. My skills section includes AWS services such as EC2, S3, Lambda, and RDS, and I have used cloud infrastructure alongside Kubernetes, Docker, ArgoCD, and production observability.\\[6pt]
 
-Jo\~{a}o
+At Docile, I wrote detailed design specifications before building campaign management, accounting validation, and recurring data-import workflows. That part of the job sounds close to Viant's expectation of working with product, engineering, technical operations, and program managers from idea through productization. I am comfortable turning messy business requirements into APIs, data models, reviewable specs, and production code.\\[6pt]
+
+I would bring hands-on GoLang, Java, SQL, concurrency, distributed systems, and production troubleshooting experience to the ad server team. The compensation range and telecommuting policy are clear from the posting; my main interest is the engineering work itself.\\[8pt]
+
+Best,\\
+Joao Soares
 
 \end{document}

@@ -1,0 +1,41 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[margin=1in]{geometry}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usepackage{parskip}
+
+\ifdefined\pdfgentounicode
+  \input{glyphtounicode}
+  \pdfgentounicode=1
+\fi
+
+\definecolor{accentcolor}{RGB}{0, 51, 102}
+\hypersetup{colorlinks=true, linkcolor=accentcolor, urlcolor=accentcolor}
+\pagestyle{empty}
+
+\begin{document}
+
+\noindent João Roberto Lawall Soares\\
+blsoaresdev@gmail.com $\cdot$ \href{https://github.com/Dnreikronos}{github.com/Dnreikronos} $\cdot$ \href{https://www.linkedin.com/in/blsoaresdev/}{linkedin.com/in/blsoaresdev} $\cdot$ Brazil (GMT-3)
+
+\vspace{12pt}
+\noindent Hiring Team, MagicBlock
+
+\vspace{12pt}
+
+Building an engine that hides Solana's complexity from developers, on top of the SVM itself, is the part of this role I care about most. Low-level runtime work and onchain applications are where I already spend my Rust time, and being an early engineer who owns a component end to end is the way I like to work.
+
+On the onchain side, I write Solana programs in Anchor. zkSettle verifies Groth16 proofs through Solana \texttt{alt\_bn128} syscalls in under 200K compute units, with nullifier storage on Light Protocol state compression. Pattpay runs recurring subscription payments through a delegate-authority PDA with Token-2022, settling in roughly 400ms for under a cent. Both forced me to budget compute units and account layout carefully, which is the cost-effectiveness and efficiency this role asks for across programs.
+
+Low-level runtimes are where I am most comfortable. I contribute Rust to the compiler itself (rust-lang/rust, 103k stars), to the Zed editor (70k stars), and to Sway, Fuel's smart-contract compiler, where I optimized away zero-length instructions in the IR backend to drop dead codegen. My day job is performance-sensitive backend work: I tune concurrency across 60+ Go services handling 140M+ monthly transactions, cut request latency by 40\%, and hold 98\%+ test coverage, the same test-and-document discipline a validator needs.
+
+I work remotely every day from Brazil (GMT-3) and would be glad to go deeper on any of the work above, or to stress-test the MagicBlock validator with your team.
+
+\vspace{12pt}
+\noindent Thank you,\\
+João Soares
+
+\end{document}

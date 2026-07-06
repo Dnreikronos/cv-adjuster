@@ -1,0 +1,28 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[margin=1in]{geometry}
+\usepackage{hyperref}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{9pt}
+
+\begin{document}
+
+{\large\textbf{Jo\~{a}o Roberto Lawall Soares}}\\
+blsoaresdev@gmail.com $\cdot$ \href{https://github.com/Dnreikronos}{github.com/Dnreikronos} $\cdot$ Remote (UTC-8 to UTC+2)\\[14pt]
+
+Bitwarden's cryptography role caught my attention because it sits in the part of security work I care about most: making hard cryptographic systems usable without hiding the sharp edges.
+
+My strongest overlap is Rust plus applied cryptography. I have built ZK systems where the API boundary matters as much as the proof itself: encrypted order flow for a dark-pool DEX, proof generation in the browser through Rust and WASM, halo2 and arkworks circuits, proof aggregation, and Solidity verifier integration. I also built zkSettle's Rust and Solana layer, including Groth16 verification through \texttt{alt\_bn128} syscalls, nullifier storage, an OFAC sanctions updater, and an axum API gateway. Those projects forced careful choices around what stays local, what gets verified on-chain, and how developers interact with cryptographic primitives.
+
+I also spend a lot of time in large Rust codebases. I have 30 merged PRs to Zed across GPUI, terminal rendering, command-palette behavior, markdown rendering, and platform-specific bugs, plus 11 merged PRs to rustc. The fixes I am proudest of are boring in the right way: a macOS deadlock in GPUI, a terminal layout bug caused by floating-point tolerance, and diagnostic fixes in compiler internals.
+
+At my day job, the scale is production Go rather than Rust. I fixed a race condition in an invoicing pipeline processing 140M+ monthly transactions, hardened Kafka consumers to 99.99\% idempotency, and rolled out observability across 60+ services. That maps well to the operational side of crypto systems: correctness, failure modes, and debugging under pressure.
+
+One note up front: I am remote from Brazil, available across UTC-8 to UTC+2. If that can work for the team, I would be glad to talk through the Rust and cryptography work in more detail.
+
+Jo\~{a}o
+
+\end{document}

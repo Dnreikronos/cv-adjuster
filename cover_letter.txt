@@ -1,12 +1,19 @@
-João Roberto Lawall Soares
-blsoaresdev@gmail.com | github.com/Dnreikronos | linkedin.com/in/blsoaresdev | Brazil (UTC-3, Remote)
+Joao Roberto Lawall Soares
+blsoaresdev@gmail.com | github.com/Dnreikronos | linkedin.com/in/blsoaresdev | Remote (UTC-8 to UTC+2)
 
-I'm applying for the Senior Rust Engineer role on OleOle's short-form video feed infrastructure, and I want to be upfront about where I'm strong and where I'd be ramping. My salaried work is in Go, but my Rust is real and public: 30 merged PRs to the Zed editor (a high-performance editor written in Rust), contributions to the Rust compiler and to the Sway language, plus Solana programs and client-side WASM I've shipped in my own projects.
+Viant Technology, Sr. Software Engineer
 
-The core of this role is concurrency, low-latency services, and high-volume APIs. That's the work I do. I fixed a race condition in an invoicing pipeline handling 140M+ monthly transactions, cut request latency by 40% by reworking goroutine pools, and hardened Kafka consumers to 99.99% idempotency in an event-driven system. On the real-time side, my givemoney.fun project pushes live donation events to streamer overlays over WebSocket with sub-second latency. That's the closest I've come to the kind of low-latency fan-out a video feed needs.
+Dear Viant hiring team,
 
-I haven't built transcoding pipelines, FFmpeg workflows, or CDN tuning in production, so I'd be learning that fast rather than pretending otherwise. What I'm confident about is the systems layer underneath it and the Rust to write it well. I have a habit of dropping into unfamiliar subsystems and shipping fixes: a macOS deadlock in Zed's GPUI renderer, an internal compiler error in Sway. Video infrastructure is a domain I'd pick up the same way.
+I am applying for the Sr. Software Engineer role because the work maps closely to the systems I have been building: GoLang and Java services, high-volume transaction flows, database-heavy backends, and production debugging where latency and correctness matter. Viant's ad server work, especially bid optimization and fault-tolerant architecture, is the kind of backend problem I like: measurable, operational, and hard to fake.
 
-The "solutions not problems, build something better" framing matches how I like to work, and I actually follow football. I'd be glad to help build this platform from the ground up.
+At Platform Builders, I work on RD Saúde's invoicing platform, a GoLang microservice system handling 140M+ monthly transactions. I fixed a concurrency bug that caused fiscal compliance failures, hardened Apache Kafka consumers to 99.99% idempotency, and refactored goroutine lifecycle and pool management to reduce request latency by 40%. The work also includes code reviews, bug triage, Root Cause Analysis, and design discussions for services where failure has real business impact.
 
-João
+The database and cloud side is familiar too. I migrated a Java/Oracle invoicing stack toward GoLang/PostgreSQL, cut Oracle licensing and JVM costs, and worked across SQL-backed services using PostgreSQL, SQL Server, Oracle, and MySQL patterns. My skills section includes AWS services such as EC2, S3, Lambda, and RDS, and I have used cloud infrastructure alongside Kubernetes, Docker, ArgoCD, and production observability.
+
+At Docile, I wrote detailed design specifications before building campaign management, accounting validation, and recurring data-import workflows. That part of the job sounds close to Viant's expectation of working with product, engineering, technical operations, and program managers from idea through productization. I am comfortable turning messy business requirements into APIs, data models, reviewable specs, and production code.
+
+I would bring hands-on GoLang, Java, SQL, concurrency, distributed systems, and production troubleshooting experience to the ad server team. The compensation range and telecommuting policy are clear from the posting; my main interest is the engineering work itself.
+
+Best,
+Joao Soares

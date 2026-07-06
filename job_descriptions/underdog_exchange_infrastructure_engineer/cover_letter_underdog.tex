@@ -1,0 +1,48 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{fontspec}
+\usepackage[margin=0.9in]{geometry}
+\usepackage{parskip}
+\usepackage{xcolor}
+\usepackage{hyperref}
+
+\definecolor{accentcolor}{RGB}{0, 51, 102}
+\hypersetup{colorlinks=true, linkcolor=accentcolor, urlcolor=accentcolor}
+
+\pagestyle{empty}
+\setmainfont{Arial}[Ligatures=NoCommon]
+
+\begin{document}
+
+\noindent
+\textbf{Joao Roberto Lawall Soares}\\
+blsoaresdev@gmail.com | \href{https://github.com/Dnreikronos}{github.com/Dnreikronos} | \href{https://www.linkedin.com/in/blsoaresdev/}{linkedin.com/in/blsoaresdev} | Brazil (UTC-3, US overlap)
+
+\vspace{1em}
+
+\noindent
+Underdog Hiring Team\\
+Exchange Engineering
+
+\vspace{1.5em}
+
+\noindent Hi,
+
+\vspace{0.5em}
+
+I am interested in this role because Underdog is putting real exchange infrastructure under a sports product. Order matching, clearing, market data, and APIs that serious clients depend on are the parts of backend work I keep coming back to.
+
+The closest project is DarkPool-Exchange, a ZK dark-pool DEX where encrypted orders clear every five seconds through a batch-auction matching engine. I built the Rust and Web3 side: halo2 and arkworks circuits for order validity, client-side proof generation in Rust, proof aggregation, Solidity verifier integration, and settlement contract integration. It taught me how quickly exchange design turns into questions about latency, fairness, and failure modes.
+
+My production background is Go backend work on systems that cannot quietly drop work. At Platform Builders, on the RD Saude invoicing stack, I fixed a race condition in a pipeline processing 140M+ monthly transactions, hardened Kafka consumers to 99.99\% idempotency, and reduced request latency by 40\% through goroutine lifecycle and worker-pool changes. I also work across PostgreSQL, Kubernetes, Datadog tracing, and CI/CD on 60+ Go services.
+
+I have not shipped a production FIX gateway, so I would not pretend otherwise. REST and WebSockets are familiar, exchange-shaped systems are familiar, and FIX is the protocol area I would want to ramp on quickly. The mix of sports, market structure, and low-latency backend work is exactly why this role caught my attention.
+
+\vspace{0.5em}
+
+\noindent Thanks for considering me,\\
+Joao Soares
+
+\end{document}

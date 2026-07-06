@@ -1,0 +1,28 @@
+Joao Roberto Lawall Soares
+blsoaresdev@gmail.com | github.com/Dnreikronos | linkedin.com/in/blsoaresdev | Remote (UTC-8 to UTC+2)
+
+Monospace, Senior Backend Software Engineer (Rust)
+
+Dear Monospace hiring team,
+I am applying for the Senior Backend Software Engineer (Rust) role because it matches the work
+I want to keep doing: backend platform engineering, Rust systems work, developer-facing product
+features, and data-heavy services where correctness matters.
+My production backend background is strongest in Go, PostgreSQL, Kafka, Kubernetes, and distributed services. At Platform Builders, I repaired a concurrency bug in an invoicing pipeline
+processing 140M+ monthly transactions, hardened Kafka consumers for idempotent processing,
+and kept 98%+ unit test coverage across 60+ microservices. That work required the same habits
+Monospace describes: clear service boundaries, pragmatic technical plans, careful rollout, and production debugging after release.
+My Rust work is visible in open source and systems projects. I have merged changes into Zed and
+rustc, including repairs in GPUI rendering, editor paths, compiler diagnostics, rustdoc, trait-solver
+behavior, pin projection, and bootstrap parsing. Those contributions gave me practice reading
+large Rust codebases, isolating subtle correctness bugs, reviewing technical choices in public, and
+shipping changes other developers depend on.
+The data platform angle is also familiar. I have migrated Oracle workloads to PostgreSQL, rewritten execution plans and indexes, reduced query times by up to 85%, and built internal platforms
+that replaced spreadsheet-driven processes with API-backed product features. I am used to working from ambiguous user needs toward a usable API shape, then tightening the implementation
+through tests, reviews, and real feedback.
+I would bring Monospace a senior backend engineer who can contribute to Rust product work,
+communicate clearly in a remote team, and stay practical about architecture while still caring
+about correctness and maintainability.
+Best,
+Joao Soares
+
+

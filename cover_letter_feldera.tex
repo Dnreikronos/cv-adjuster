@@ -1,0 +1,32 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage{fontspec}
+\setmainfont{lmroman10-regular.otf}[
+  BoldFont=lmroman10-bold.otf,
+  ItalicFont=lmroman10-italic.otf,
+  BoldItalicFont=lmroman10-bolditalic.otf,
+  Ligatures=NoCommon
+]
+\usepackage[margin=1in]{geometry}
+\usepackage{hyperref}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{9pt}
+
+\begin{document}
+
+{\large\textbf{Jo\~{a}o Roberto Lawall Soares}}\\
+blsoaresdev@gmail.com $\cdot$ \href{https://github.com/Dnreikronos}{github.com/Dnreikronos} $\cdot$ Brazil (UTC-3, Remote)\\[14pt]
+
+The connector ecosystem is the part of Feldera I would want to own. Incremental view maintenance is only as good as the data flowing into it, so the connectors, and the delivery and ordering guarantees they make, are where correctness is won or lost. That is the kind of problem I keep gravitating toward.
+
+My day job is Go at production scale. At Platform Builders I hardened Kafka consumers with lock-based deduplication to reach 99.99\% idempotency, eliminating duplicate invoice generation across a pipeline that runs 140M+ transactions a month. The harder problems there only surfaced under load: a concurrency race that was failing fiscal compliance, and keeping ingestion ordered and idempotent without losing throughput. Turning upstream changes into correct, ordered streams is the same shape of problem your CDC work describes.
+
+I also owned the migration of that invoicing stack off Oracle onto PostgreSQL, rewriting execution plans and indexes that cut the slowest queries by over a minute. Moving data correctly between two database engines, each with its own transactional semantics, was most of the work.
+
+My Rust is the systems kind. I contribute to the Rust compiler and to Zed, a 70k-star editor written in Rust, where my merged fixes include a macOS rendering deadlock and a floating-point bug in terminal layout. So ramping on Rust undersells it; I already write it at that level. In a side project, zkSettle, I built an axum service and a webhook indexer that ingests on-chain events and pins them to storage, which is connector work in everything but name.
+
+I am fully remote with solid US/EU overlap, and I do my best work with the autonomy and direct founder access you describe. Happy to walk through the Kafka, Postgres, or Rust work in more detail.
+
+Jo\~{a}o
+
+\end{document}

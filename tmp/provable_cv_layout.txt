@@ -1,0 +1,121 @@
+                                      João Roberto Lawall Soares
+                         Senior Software Engineer | Rust, ZK & Distributed Systems | Web3 Protocols
+ +55 51 991363373 · blsoaresdev@gmail.com · linkedin.com/in/blsoaresdev · github.com/Dnreikronos · Brazil (UTC-3) | Remote | US/EU
+                                                           Time Zone Overlap
+
+
+SUMMARY
+ Senior software engineer with 6+ years building production systems and 2+ years shipping Rust across compilers, developer tools, Solana
+programs, and zero-knowledge applications. Focused on distributed systems, low-level correctness, observability, blockchain protocols, and
+privacy-preserving products. Rust work includes merged PRs to rustc, Zed, and Sway/Fuel, plus ZK systems using halo2, arkworks, Groth16,
+Noir, WASM, and on-chain veriﬁcation. Comfortable turning protocol ideas into clean APIs and product-facing systems where security,
+developer usability, and uptime matter.
+
+PROFESSIONAL EXPERIENCE
+
+Platform Builders                                                                                                  Aug 2025 - Present
+Senior Golang Engineer                                                                                               Brazil (Remote)
+Full-time | RD Saúde (Raia Drogasil), Brazil’s largest pharmacy chain (~R$12B annual revenue)
+• Maintain 60+ production microservices processing 140M+ monthly ﬁnancial transactions, with ownership across correctness, performance,
+   monitoring, and incident debugging.
+• Fixed a concurrency bug causing ﬁscal compliance failures by adding mutex-based synchronization and hardening the invoicing pipeline
+   against race conditions.
+• Hardened Apache Kafka consumers with lock-based deduplication, reaching 99.99% idempotency and stopping duplicate invoice generation.
+• Rolled out Datadog auto-instrumentation across 60+ services, giving engineers production tracing, runtime visibility, and faster outage
+   debugging.
+• Refactored goroutine lifecycle and pool management across backend services, reducing request latency by 40%.
+• Migrated the database layer from Oracle to PostgreSQL, rewrote execution plans, and added targeted indexes, cutting the slowest queries
+   by more than 1 minute.
+• Maintained 98%+ unit test coverage and added failure-path checks that caught regressions before production.
+• Mentored 5 developers on Go concurrency, service design, and technical tradeoﬀs. Team velocity rose 30% the following quarter.
+• Tech Stack: Golang, Apache Kafka, PostgreSQL, Redis, Docker, Kubernetes, ArgoCD, Datadog, REST API, gRPC, Microservices.
+Borderless Coding                                                                                                  Sep 2025 - Present
+Web3 Technical Mentor & Ambassador                                                                                     USA (Remote)
+Part-time
+• Mentored 60+ engineers on smart contracts, blockchain architecture, DeFi protocols, wallets, public/private keys, and practical Web3
+   security.
+• Ran 20+ live workshops on Ethereum and Solana development using Foundry, Hardhat, Remix IDE, and Anchor. 90% of participants
+   completed the full course.
+• Grew the technical community by 200% with hands-on content covering protocol design, on-chain applications, and developer tooling.
+Docile Alimentos LTDA                                                                                          Jan 2020 - Aug 2025
+Senior Fullstack Engineer                                                                                           Brazil (Remote)
+Full-time | B2C food manufacturer (~R$1B annual revenue)
+• Built Golang backend services for data processing and introduced concurrency patterns that increased throughput by 50%.
+• Designed and built a Golang internal platform used by Commercial and Marketing to manage promotional campaigns, replacing manual
+   spreadsheet workﬂows.
+• Built a MongoDB-backed ﬁscal validation system with user-deﬁned rule sets, owning the database and indexing strategy and cutting query
+   times by up to 85%.
+• Migrated a Java/JSF monolith to Spring Boot microservices, cutting new-feature delivery time by ~3 days per task.
+• Rewrote indexes on 20+ PostgreSQL queries, averaging 45% faster execution, and built Python automation saving ~15 hours/week on
+   imports.
+• Tech Stack: Golang, Java, Spring Boot, NestJS, Python, React, TypeScript, MongoDB, PostgreSQL, SQL Server, Docker, Linux, REST
+   API, Microservices.
+OPEN SOURCE CONTRIBUTIONS
+
+Rust Compiler (rustc) · github.com/rust-lang/rust (103k+ Stars), Rust
+Contributor to the Rust compiler across diagnostics, type checking, traits, rustdoc, pin projection, and bootstrap:
+• Suppressed garbled suggestions from strict provenance lints in macros, ﬁxing incorrect diagnostic output. (#156861, Merged, +122/-25)
+• Fixed a rustdoc internal compiler error on delegated async functions. (#157223, Merged, +79/-12)
+• Fixed a trait-solver issue by allowing escaping self types in existential trait references. (#157280, Merged)
+• Added pin-projection checks requiring #[pin_v2] for explicit pin-projection patterns and rejecting #[repr(packed)] on pin-v2 types.
+   (#157680, #157542, Merged)
+• Reworked closure upvar capture so .use captures by reference in non-move closures. (#157270, Open)
+Sway (Fuel Labs) · github.com/FuelLabs/sway (61k+ Stars), Rust
+Contributor to Sway, the smart contract language for the Fuel blockchain, across compiler internals, the IR backend, and the formatter:
+• Optimized away zero-length MCP/MCPI instructions in the compiler backend. (#7629, Merged, +36/-4)
+• Fixed an internal compiler error when the data section exceeds 212 words by handling oversized constant pools. (#7643, Open, +299/-73)
+• Fixed an internal compiler error and type mismatch with array type aliases and const generics. (#7638, Open, +73/-1)
+• Added ref mut mutability checking for method call arguments and ref-without-mut parameter checks for associated functions. (#7630,
+   #7633, Open)
+Zed Editor · github.com/zed-industries/zed (70k+ Stars), Rust
+Contributor to Zed, a Rust code editor. 56 PRs submitted, 30 merged, across 15+ subsystems and 6,800+ lines:
+• Found and ﬁxed a macOS deadlock in the GPUI rendering framework where re-entrant key status changes froze the UI. (#51035, Merged)
+• Debugged and ﬁxed terminal rendering missing the ﬁrst line due to ﬂoating-point tolerance in layout calculation. (#52111, Merged)
+• Fixed semantic tokens not appearing when opening a buﬀer from a multibuﬀer, a core editor path for accurate syntax highlighting. (#53712,
+   Merged)
+• Also contributed to GPUI font fallback and drag states, DAP debugger behavior, markdown rendering, terminal UX, and platform ﬁxes
+   on macOS and Linux/X11.
+
+PROJECTS
+
+zkSettle, ZK Compliance Infrastructure for Solana Stablecoins · github.com/yuribodo/zksettle
+Solana compliance layer proving travel-rule and sanctions conformance without putting user PII on-chain. Built the Rust and Web3 side:
+an Anchor program with a Token-2022 Transfer Hook verifying Groth16 proofs (BN254) through Solana alt_bn128 syscalls in under 200K
+compute units, nulliﬁer storage on Light Protocol state compression, and an oﬀ-chain Rust workspace with issuer service, OFAC updater,
+Sparse Merkle Tree, indexer, and axum API gateway. Proof generation runs in the user’s browser through Noir + WASM.
+DarkPool-Exchange, ZK Dark Pool DEX with Batch Auctions · github.com/Dnreikronos/DarkPool-Exchange
+DEX where orders stay private until settlement. Traders encrypt orders to the operator and the engine matches them in periodic batch
+auctions with a clearing price per round. Built the Rust and Web3 layer: halo2 / arkworks circuits proving order validity, client-side proof
+generation in Rust (WASM + native CLI), proof aggregation, and integration with the Solidity veriﬁer and settlement contract. Order size
+and price surface only after the round closes, reducing front-running and MEV exposure.
+Pattpay, Web3 Payment Gateway on Solana · github.com/Dnreikronos/pattpay (26 Stars, Cypherpunk Hackathon)
+Payment gateway on Solana for one-time and recurring subscription payments. Anchor/Rust smart contracts use a delegate-authority PDA
+to charge subscribers automatically through a backend scheduler and processor pipeline. Supports SPL Token and Token-2022, with ~400ms
+ﬁnality and <$0.01 fees.
+Auto-Issue, Autonomous GitHub Issue Agent · github.com/yuribodo/auto-issue
+Electron desktop and Go backend tool that drives a Kanban of GitHub issues through AI agents. Built the backend: REST + SSE API,
+per-issue git worktree isolation, multi-provider orchestration, self-review loop, PTY streaming, and PostgreSQL-backed state.
+
+SKILLS
+
+Languages: Rust, Go (Golang), Solidity, TypeScript, JavaScript, Python, Java, SQL, Bash
+Protocols & Web3: Blockchain Protocols, Zero-Knowledge Proofs, Privacy-Preserving Applications, Smart Contracts, Ethereum, Solana,
+Fuel/Sway, DeFi, Wallets, Token-2022
+Rust & Low-Level Systems: rustc, Sway Compiler, GPUI, Anchor, axum, WASM, Compiler Diagnostics, Type Checking, Trait Solver,
+Memory Safety, Concurrency
+ZK & Cryptography: Groth16, BN254, halo2, arkworks, Noir, Circom, Merkle Trees, Nulliﬁers, Public/Private Keys, On-Chain Veriﬁcation
+Distributed Systems: Microservices, Event-Driven Architecture, Apache Kafka, Synchronization Logic, Idempotency, Race-Condition
+Debugging, API Design, gRPC, REST API
+Infrastructure & Observability: Kubernetes, Docker, ArgoCD, Datadog, Prometheus, Grafana, ELK Stack, CI/CD, Linux, Production
+Monitoring, Alerting
+Databases: PostgreSQL, MongoDB, Redis, SQL Server, MySQL, Query Optimization, Indexing
+Testing: Unit Tests, Integration Tests, Failure-Recovery Tests, Performance Testing, TDD
+
+EDUCATION
+Universidade do Vale do Taquari, Univates                                           2021 - 2025
+Bachelor’s Degree, Computer Science
+
+LANGUAGES
+
+English, Proﬁcient (Professional Working Proﬁciency)   Portuguese, Native Speaker
+

@@ -1,0 +1,15 @@
+João Roberto Lawall Soares
+blsoaresdev@gmail.com | github.com/Dnreikronos | linkedin.com/in/blsoaresdev
+
+Dear Chainguard Hiring Team,
+
+I'm applying for the Senior Software Engineer role on GuardedOS. The part that caught my attention is Elastic Build: a Kubernetes-based build pipeline where reliability, developer tooling, observability, and careful automation all matter at the same time.
+
+My strongest match is Go backend and Kubernetes production work. At RD Saúde, I build and operate across 60+ Go microservices processing 140M+ monthly transactions, deployed with Docker, Kubernetes, ArgoCD, and CI/CD release flows. I fixed a production data race in the invoicing pipeline that was causing fiscal compliance failures, then added regression coverage so the same class of bug would not come back. I also rolled out Datadog instrumentation across the service fleet, which gave engineers tracing and runtime visibility during failure analysis.
+
+The build and tooling side is where my open-source work is most relevant. I have merged fixes in the Rust compiler, including bootstrap/build-system configuration parsing, rustdoc failures, diagnostics, and trait-solver issues. I also contribute to Zed and Sway, mostly in unfamiliar code paths where the work starts with reading the system, isolating the failure, and landing a small fix without breaking surrounding behavior. That is close to the shape of hardening a package build tool or improving a build pipeline that other engineers depend on every day.
+
+I have not used Melange, Cloud Run, or Terraform professionally, so I would not pretend otherwise. What I do bring is production Go, Kubernetes operations, incident recovery, observability, CI/CD, Linux, and a track record of contributing to large open-source systems. GuardedOS sounds like the kind of team where that combination would be useful.
+
+Best regards,
+João Roberto Lawall Soares

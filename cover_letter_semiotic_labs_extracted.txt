@@ -1,0 +1,29 @@
+Joao Roberto Lawall Soares
+blsoaresdev@gmail.com | github.com/Dnreikronos | linkedin.com/in/blsoaresdev | Brazil (UTC-3)
+
+Semiotic Labs, Rust Engineer
+
+Hi,
+I am applying for the Rust Engineer role on GraphTally because it sits close to the work I want
+to do: Rust systems code, cryptographic protocols, and Web3 infrastructure where correctness
+matters.
+My strongest Rust proof is open source. I have merged work in Zed, rustc, and Sway, including
+deadlock debugging in the Zed GPUI layer, Rust compiler diagnostics and trait-solver repairs,
+and Sway compiler backend work. Those contributions made me comfortable reading large Rust
+codebases, isolating subtle failures, and shipping changes that other engineers rely on.
+The crypto overlap is also direct. In DarkPool-Exchange, I built halo2 and arkworks circuits for
+private order validation, Rust proof generation, batch proof aggregation, and Solidity settlement
+integration. In zkSettle, I worked on a Solana Anchor program that checks Groth16 proofs through
+alt_bn128 syscalls, plus an async Rust service layer with axum, proof generation, indexing, and
+remote state.
+Professionally, my backend work has mostly been Go, PostgreSQL, Docker, Kubernetes, and distributed services. At Platform Builders, I repaired a concurrency bug in an invoicing pipeline
+handling 140M+ monthly transactions, hardened Kafka consumers for idempotent processing, and
+maintained high test coverage across 60+ microservices.
+I do not want to overstate the match: my paid production work is stronger in Go than Rust. The
+reason I am interested anyway is that the hardest parts of GraphTally, protocol state, signature
+validation, batching, and payment rails, match the Rust and cryptography work I have been doing
+seriously outside my day job.
+Best,
+Joao Soares
+
+

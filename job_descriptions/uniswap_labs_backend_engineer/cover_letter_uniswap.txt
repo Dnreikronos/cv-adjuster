@@ -1,0 +1,35 @@
+João Roberto Lawall Soares
+
+blsoaresdev@gmail.com | github.com/Dnreikronos | linkedin.com/in/blsoaresdev
+
+Dear Uniswap Labs Hiring Team,
+
+I’m applying for the Backend Engineer role on the platform team. Two things line up well: six
+years building Go backend infrastructure, and a fair amount of my own time spent building DEX
+internals in Rust.
+
+The shared-services framing is close to my current work. At RD Saúde I maintain the backend
+behind a shared invoicing pipeline that processes 140M+ monthly transactions, where availability
+and correctness are not optional. The bug I’m most glad I caught there was a data race causing
+ﬁscal-compliance failures; ﬁxing it with proper synchronization stopped them. I also hardened
+the Apache Kafka consumers to 99.99% idempotency and took 40% oﬀ request latency through
+goroutine and pool tuning.
+
+On the DeFi side, I built DarkPool-Exchange, a dark-pool DEX where orders stay private until
+settlement. Traders encrypt their orders and a uniform-price matching algorithm clears them in
+periodic batch auctions, with halo2/arkworks proofs aggregated into a single on-chain check against
+a Solidity veriﬁer and settlement contract. It is a far smaller system than Unichain, but it is the
+same problem space: order matching and settlement with front-running and MEV resistance built
+in.
+
+The Rust requirement is covered by more than side projects. I have merged PRs into the Rust
+compiler and the Zed editor (30 merged across 15+ subsystems), so ﬁnding my way around large
+codebases I didn’t write and working async across time zones is already how I operate. I have also
+built systems 0 to 1, including my company’s ﬁrst RAG feature and a Go platform that replaced
+manual workﬂows for two departments.
+
+I’d be glad to talk through how this maps to what the platform team is building.
+
+Best regards,
+João Roberto Lawall Soares
+

@@ -1,0 +1,3 @@
+# Feldera - "Why you're interested" note
+
+What pulled me toward Feldera is the connector layer. Incremental view maintenance is only as good as the data feeding it, so the connectors are where correctness and ordering actually get decided, and that is the kind of work I keep gravitating toward. My day job is Go at production scale. I hardened Kafka consumers to 99.99% idempotency on a pipeline running 140M+ transactions a month, and moved an invoicing stack off Oracle onto Postgres. My Rust is not the weekend kind either: I contribute to the Rust compiler and to Zed. So this role reads less like a stretch and more like what I already spend my time on.

@@ -1,0 +1,46 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[top=0.75in,bottom=0.75in,left=0.9in,right=0.9in]{geometry}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usepackage{parskip}
+\setlength{\parskip}{5pt}
+
+\ifdefined\pdfgentounicode
+  \input{glyphtounicode}
+  \pdfgentounicode=1
+\fi
+
+\definecolor{accentcolor}{RGB}{0, 51, 102}
+\hypersetup{colorlinks=true, linkcolor=accentcolor, urlcolor=accentcolor}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+
+\begin{document}
+
+{\large\bfseries João Roberto Lawall Soares}\\[2pt]
+blsoaresdev@gmail.com | \href{https://github.com/Dnreikronos}{github.com/Dnreikronos} | \href{https://www.linkedin.com/in/blsoaresdev/}{linkedin.com/in/blsoaresdev}
+
+\vspace{14pt}
+
+Dear Chainguard Hiring Team,
+
+\vspace{6pt}
+
+I'm applying for the Senior Software Engineer role on the Platform team. The overlap is close: Go backend services and public APIs, microservices on Kubernetes, and the authentication and notification work your team owns.
+
+Go has been my main language for six years. At RD Sa\'{u}de I build and ship across 60+ Go microservices, deployed as Docker containers on Kubernetes through ArgoCD, exposing REST APIs that other teams build on. I carried backend APIs through an Oracle to PostgreSQL migration without breaking downstream consumers, and rolled out Datadog tracing so the services are observable in production. One bug I'm glad I caught was a data race in an invoicing pipeline handling 140M+ monthly transactions; fixing it stopped recurring fiscal-compliance failures. Goroutine and pool tuning took another 40\% off request latency, and I keep test coverage above 98\% across the fleet.
+
+The Platform team's areas line up with things I've built directly. On my own projects I've done authentication end to end (Twitch and Kick OAuth, JWT with refresh-token rotation, rate limiting) and real-time delivery over WebSocket and Server-Sent Events, which is close to the notification system you describe.
+
+Open source is most of how I work. I have 30 merged PRs to the Zed editor and several fixes merged into the Rust compiler, all in codebases I didn't write. For a company whose job is making open source safe to depend on, that's work I care about, and it has left me comfortable ramping into unfamiliar systems and working async across time zones.
+
+I'd be glad to talk through how this fits what you're building on the Platform team.
+
+Best regards,\\
+João Roberto Lawall Soares
+
+\end{document}

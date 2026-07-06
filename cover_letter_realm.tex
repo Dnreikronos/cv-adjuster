@@ -1,0 +1,41 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[margin=1in]{geometry}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usepackage{parskip}
+
+\ifdefined\pdfgentounicode
+  \input{glyphtounicode}
+  \pdfgentounicode=1
+\fi
+
+\definecolor{accentcolor}{RGB}{0, 51, 102}
+\hypersetup{colorlinks=true, linkcolor=accentcolor, urlcolor=accentcolor}
+\pagestyle{empty}
+
+\begin{document}
+
+\noindent João Roberto Lawall Soares\\
+blsoaresdev@gmail.com $\cdot$ \href{https://github.com/Dnreikronos}{github.com/Dnreikronos} $\cdot$ \href{https://www.linkedin.com/in/blsoaresdev/}{linkedin.com/in/blsoaresdev} $\cdot$ Brazil (GMT-3)
+
+\vspace{12pt}
+\noindent Hiring Team, Realm
+
+\vspace{12pt}
+
+Infrastructure From Code is the part of this role I care about most. I spend my open-source time inside exactly the systems Realm builds on: I contribute Rust to the compiler itself (rust-lang/rust, 103k stars), to the Zed editor (70k stars), and to Sway's compiler backend. That work means triaging issues, reading other people's async code, and shipping fixes that land in tools other engineers depend on, which is the open-source engagement this role asks for.
+
+The async Rust stack is where I am most at home. In Zed I tracked down a macOS deadlock caused by re-entrant key events in the GPUI framework, and a terminal rendering bug coming from floating-point tolerance in layout. In rustc I reworked closure upvar capture so \texttt{.use} captures by reference in non-move closures, which is borrow-model work on the ownership rules directly. My side projects compile Rust to WebAssembly for client-side proof generation, with an axum gateway on the service side.
+
+On the backend, my day job is scaling 60+ microservices on Kubernetes that process 140M+ monthly transactions. I fixed a concurrency race in the invoicing pipeline that was breaking fiscal compliance at that volume, hardened Kafka consumers to 99.99\% idempotency, and tuned goroutine lifecycle to cut latency by 40\%. That is the performance-sensitive, microservice backend experience behind the orchestration and AWS work you are hiring for.
+
+I am in Brazil at GMT-3, fully inside your GMT \textpm 3 window, and I work remotely every day. I would be glad to go deeper on any of the contributions above.
+
+\vspace{12pt}
+\noindent Thank you,\\
+João Soares
+
+\end{document}

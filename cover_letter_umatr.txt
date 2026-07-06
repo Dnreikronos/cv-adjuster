@@ -1,0 +1,10 @@
+João Roberto Lawall Soares blsoaresdev@gmail.com · github.com/Dnreikronos · Brazil (UTC-3), Remote
+Dear Hiring Team,
+A Senior Rust role centered on distributed systems and real AI integration, on a small team shipping a developer platform from first principles, is the exact intersection I have been building toward. Most engineers come at this from one side. I have been working both: production distributed systems by day, and Rust internals plus LLM product integration in the open.
+My Rust is not theoretical. I have 30+ merged PRs to the Zed editor, a real-time collaborative editor written in Rust, including a macOS deadlock fix in the GPUI rendering framework and a multibuffer semantic-tokens fix in core editor code. I also have merged fixes to the Rust compiler across diagnostics and the trait solver. These are the kinds of hard, low-level concurrency and correctness bugs this role calls for.
+On AI, I work past surface-level features. I helped ship a Retrieval-Augmented Generation system into a backend handling 140M+ monthly transactions, and I built Auto-Issue, a tool that drives GitHub issues through Claude, Codex, and Gemini agents with tools wired in through MCP, git worktree isolation, and a self-review loop. That is deep integration of LLMs and MCP into a real product workflow.
+Day to day I own distributed Go systems: a Kafka concurrency fix protecting fiscal compliance at scale, a 40% latency reduction from goroutine lifecycle work, and 98%+ test coverage across 60+ services. I am comfortable owning systems end to end, shipping fast, and working async across time zones.
+I would value the chance to go deeper on the architecture you are building.
+Best regards, João Roberto Lawall Soares
+
+

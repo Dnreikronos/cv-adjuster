@@ -1,0 +1,46 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[top=0.75in,bottom=0.75in,left=0.9in,right=0.9in]{geometry}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usepackage{parskip}
+\setlength{\parskip}{5pt}
+
+\ifdefined\pdfgentounicode
+  \input{glyphtounicode}
+  \pdfgentounicode=1
+\fi
+
+\definecolor{accentcolor}{RGB}{0, 51, 102}
+\hypersetup{colorlinks=true, linkcolor=accentcolor, urlcolor=accentcolor}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+
+\begin{document}
+
+{\large\bfseries João Roberto Lawall Soares}\\[2pt]
+blsoaresdev@gmail.com | \href{https://github.com/Dnreikronos}{github.com/Dnreikronos} | \href{https://www.linkedin.com/in/blsoaresdev/}{linkedin.com/in/blsoaresdev}
+
+\vspace{14pt}
+
+Dear Hiring Team,
+
+A platform that traces illicit activity at scale and turns it into real cases is the kind of mission where API reliability is not abstract: a slow query or a dropped event is a lead that goes cold. That is the work I want to do, and it lines up closely with what I have been building.
+
+For the last six years I have built and maintained scalable APIs and services in Go, Python, and TypeScript. At my current role I own backend services across 60+ Go microservices that serve internal business units, the same shared-engineering pattern your API product suite supports. I fixed a concurrency bug in an invoicing pipeline that was causing fiscal failures across 140M+ monthly transactions, and I led a full relational database migration to PostgreSQL, rewriting execution plans and indexing for performance.
+
+Data modeling for performance is where I spend a lot of my time. On an earlier fiscal-validation system I owned the schema and indexing strategy and cut query times by up to 85\% on the heaviest aggregations. I also build React and TypeScript frontends over Node.js and Go APIs, so I work comfortably across the full request path, and I have shipped in fast-paced teams where requirements arrive ambiguous and get resolved by talking to the people who feel the pain.
+
+Outside work I contribute to large Rust codebases, including the Zed editor and the Rust compiler, which keeps me sharp on reading unfamiliar systems and shipping changes others depend on.
+
+I would welcome the chance to talk about how I can help build out the core API product.
+
+\vspace{10pt}
+
+Best regards,\\
+João Roberto Lawall Soares
+
+\end{document}

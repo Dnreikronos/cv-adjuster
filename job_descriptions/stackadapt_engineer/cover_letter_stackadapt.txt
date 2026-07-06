@@ -1,0 +1,19 @@
+Joao Roberto Lawall Soares
+blsoaresdev@gmail.com | github.com/Dnreikronos | linkedin.com/in/blsoaresdev | Remote (UTC-8 to UTC+2)
+
+StackAdapt, Engineer
+
+Dear StackAdapt hiring team,
+
+I am applying for the Engineer role because it matches the production work I know best: GoLang backend systems, Kafka pipelines, Kubernetes services, and data-heavy product workflows where correctness affects the business. The Core Services Integrations Solutions team sits between backend infrastructure and business-facing data products, which is a mix I know well.
+
+At Platform Builders, I work on RD Saúde's invoicing platform, a GoLang microservice system handling 140M+ monthly transactions. I fixed a concurrency bug causing fiscal compliance failures, hardened Apache Kafka consumers to 99.99% idempotency, and maintained 98%+ unit test coverage across 60+ services. The system runs on Kubernetes with ArgoCD and Datadog tracing, so the daily work is practical: finding bottlenecks, reviewing service changes carefully, and keeping releases predictable.
+
+The data and product side is also familiar. At Docile, I built a MongoDB-backed rule engine for fiscal document validation and cut heavy query paths by up to 85%. I also shipped a GoLang internal platform used by Commercial and Marketing to manage promotional campaigns, replacing spreadsheet workflows with API-backed features.
+
+I also use AI tooling in real engineering workflows. I helped build a Retrieval-Augmented Generation system for querying business rules and endpoint behavior, and I built a Go backend for Auto-Issue, a local agent orchestration tool that runs Claude Code, OpenAI Codex, or Gemini against GitHub issues with human review. AI is useful when it helps unpack complexity, but the engineer still owns the design, tests, and review.
+
+I can contribute quickly in GoLang, Kafka, Kubernetes, and data systems, while staying honest about trade-offs and clear in remote collaboration.
+
+Best,
+Joao Soares
