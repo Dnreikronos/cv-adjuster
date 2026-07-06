@@ -101,3 +101,4 @@ def main():
                 write(cur)
                 commit()
                 count += 1
+        # 'replace' and 'insert' both add new lines.
