@@ -116,3 +116,4 @@ def main():
         print(f"Created {count} commit(s) for changed lines in {rel}")
 
 
+if __name__ == "__main__":
