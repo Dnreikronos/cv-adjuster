@@ -83,3 +83,4 @@ def main():
 
     def commit():
         git("add", "--", rel)
+        git("commit", "-m", "1", "--", rel)
