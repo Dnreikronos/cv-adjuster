@@ -24,3 +24,4 @@ def main():
     if len(sys.argv) != 2:
         sys.exit(f"Usage: {os.path.basename(sys.argv[0])} <file>")
 
+    path = os.path.abspath(sys.argv[1])
