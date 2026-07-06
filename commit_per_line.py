@@ -67,3 +67,4 @@ def main():
         with open(path, "w", encoding="utf-8", newline="") as fh:
             fh.write(text)
 
+    def git(*args):
