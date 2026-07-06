@@ -80,3 +80,4 @@ def main():
         if proc.returncode != 0:
             sys.stderr.write(proc.stderr.decode("utf-8", "replace"))
             sys.exit(proc.returncode)
+
