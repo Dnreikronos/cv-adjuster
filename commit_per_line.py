@@ -29,3 +29,4 @@ def main():
         sys.exit(f"Error: '{sys.argv[1]}' is not a file")
 
     inside = subprocess.run(
+        ["git", "rev-parse", "--is-inside-work-tree"],
