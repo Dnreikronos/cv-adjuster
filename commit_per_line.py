@@ -75,3 +75,4 @@ def main():
         proc = subprocess.run(
             ["git", *args],
             stdout=subprocess.DEVNULL,
+            stderr=subprocess.PIPE,
