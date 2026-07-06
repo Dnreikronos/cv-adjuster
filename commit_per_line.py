@@ -56,3 +56,4 @@ def main():
     head_proc = subprocess.run(["git", "show", f"HEAD:{rel}"], capture_output=True)
     head = (
         head_proc.stdout.decode("utf-8").splitlines()
+        if head_proc.returncode == 0
