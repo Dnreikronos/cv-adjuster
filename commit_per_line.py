@@ -74,3 +74,4 @@ def main():
         # message and stops the run.
         proc = subprocess.run(
             ["git", *args],
+            stdout=subprocess.DEVNULL,
