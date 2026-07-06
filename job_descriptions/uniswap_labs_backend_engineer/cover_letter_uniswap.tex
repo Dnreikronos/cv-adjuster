@@ -1,0 +1,46 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[top=0.75in,bottom=0.75in,left=0.9in,right=0.9in]{geometry}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usepackage{parskip}
+\setlength{\parskip}{5pt}
+
+\ifdefined\pdfgentounicode
+  \input{glyphtounicode}
+  \pdfgentounicode=1
+\fi
+
+\definecolor{accentcolor}{RGB}{0, 51, 102}
+\hypersetup{colorlinks=true, linkcolor=accentcolor, urlcolor=accentcolor}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+
+\begin{document}
+
+{\large\bfseries João Roberto Lawall Soares}\\[2pt]
+blsoaresdev@gmail.com | \href{https://github.com/Dnreikronos}{github.com/Dnreikronos} | \href{https://www.linkedin.com/in/blsoaresdev/}{linkedin.com/in/blsoaresdev}
+
+\vspace{14pt}
+
+Dear Uniswap Labs Hiring Team,
+
+\vspace{6pt}
+
+I'm applying for the Backend Engineer role on the platform team. Two things line up well: six years building Go backend infrastructure, and a fair amount of my own time spent building DEX internals in Rust.
+
+The shared-services framing is close to my current work. At RD Sa\'{u}de I maintain the backend behind a shared invoicing pipeline that processes 140M+ monthly transactions, where availability and correctness are not optional. The bug I'm most glad I caught there was a data race causing fiscal-compliance failures; fixing it with proper synchronization stopped them. I also hardened the Apache Kafka consumers to 99.99\% idempotency and took 40\% off request latency through goroutine and pool tuning.
+
+On the DeFi side, I built DarkPool-Exchange, a dark-pool DEX where orders stay private until settlement. Traders encrypt their orders and a uniform-price matching algorithm clears them in periodic batch auctions, with halo2/arkworks proofs aggregated into a single on-chain check against a Solidity verifier and settlement contract. It is a far smaller system than Unichain, but it is the same problem space: order matching and settlement with front-running and MEV resistance built in.
+
+The Rust requirement is covered by more than side projects. I have merged PRs into the Rust compiler and the Zed editor (30 merged across 15+ subsystems), so finding my way around large codebases I didn't write and working async across time zones is already how I operate. I have also built systems 0 to 1, including my company's first RAG feature and a Go platform that replaced manual workflows for two departments.
+
+I'd be glad to talk through how this maps to what the platform team is building.
+
+Best regards,\\
+João Roberto Lawall Soares
+
+\end{document}

@@ -1,0 +1,143 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[margin=0.5in]{geometry}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usepackage{needspace}
+
+\ifdefined\pdfgentounicode
+  \input{glyphtounicode}
+  \pdfgentounicode=1
+\fi
+
+\definecolor{headercolor}{RGB}{0, 0, 0}
+\definecolor{accentcolor}{RGB}{0, 51, 102}
+
+\hypersetup{colorlinks=true, linkcolor=accentcolor, urlcolor=accentcolor}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlist[itemize]{leftmargin=*, nosep, itemsep=1pt, label=\textbullet}
+
+\newcommand{\cvsection}[1]{%
+    \vspace{8pt}%
+    {\large\bfseries\uppercase{#1}}\\[2pt]%
+    \vspace{2pt}%
+}
+
+\newcommand{\rolehead}[4]{%
+    \needspace{4\baselineskip}%
+    \textbf{#1} \hfill #2\\
+    \textit{#3} \hfill #4\\
+}
+
+\begin{document}
+
+\begin{center}
+    {\LARGE\bfseries\color{headercolor} Jo\~{a}o Roberto Lawall Soares}\\[3pt]
+    {\normalsize Backend Engineer | Data-Intensive Systems | Go, PostgreSQL, Kafka}\\[4pt]
+    {\footnotesize +55 51 991363373 | blsoaresdev@gmail.com | \href{https://www.linkedin.com/in/blsoaresdev/}{linkedin.com/in/blsoaresdev} | \href{https://github.com/Dnreikronos}{github.com/Dnreikronos} | Brazil (UTC-3) | Remote, US overlap}
+\end{center}
+
+\cvsection{Summary}
+{\footnotesize Backend engineer with 6+ years building production Go, Java, TypeScript, and Rust systems, with hands-on ownership of data-intensive services, OLTP storage, ingestion, and serving paths. Work includes hardening Kafka pipelines processing 140M+ monthly transactions, migrating Oracle-backed storage to PostgreSQL, cutting heavy query latency by up to 85\%, and operating Kubernetes-based microservices with Datadog observability. Builds platform APIs and internal products close to business users, including campaign systems, fiscal automation, and the company's first Retrieval-Augmented Generation (RAG) feature.}
+
+\cvsection{Professional Experience}
+
+\rolehead{Platform Builders}{Aug 2025 - Present}{Senior Golang Engineer}{Brazil (Remote)}
+{\footnotesize Full-time | RD Sa\'{u}de, Brazil's largest pharmacy chain (\textasciitilde R\$12B annual revenue)}
+\nopagebreak
+\begin{itemize}
+    \item {\footnotesize Hardened Apache Kafka consumers in an invoicing ingestion pipeline handling 140M+ monthly transactions, adding lock-based deduplication that reached 99.99\% idempotency and stopped duplicate invoice generation.}
+    \item {\footnotesize Migrated the storage layer from Oracle to PostgreSQL, rewrote execution plans, and added targeted indexes, cutting over 1 minute from the slowest transactional queries.}
+    \item {\footnotesize Fixed a concurrency race that caused fiscal compliance failures across the OLTP invoicing path, using mutex-based synchronization around shared state and transaction boundaries.}
+    \item {\footnotesize Operate 60+ Go microservices on Kubernetes with Docker, ArgoCD, and CI/CD pipelines, supporting reliable deployments without a dedicated service-specific SRE layer.}
+    \item {\footnotesize Refactored goroutine lifecycle and pool management across backend services, reducing request latency by 40\% under production traffic.}
+    \item {\footnotesize Rolled out Datadog Orchestrion auto-instrumentation across the Go fleet, giving engineers distributed tracing, runtime telemetry, and query-level visibility during incidents.}
+    \item {\footnotesize Helped build the company's first Retrieval-Augmented Generation (RAG) feature, serving business rules and endpoint behavior through natural-language queries.}
+    \item {\footnotesize Maintained 98\%+ unit test coverage across the Go service fleet and mentored 5 engineers on Go concurrency, PostgreSQL query optimization, and service architecture.}
+    \item {\footnotesize Tech Stack: Go, Apache Kafka, PostgreSQL, Docker, Kubernetes, ArgoCD, Datadog, Oracle Cloud Infrastructure (OCI), REST APIs, Linux, microservices.}
+\end{itemize}
+
+\rolehead{Docile Alimentos LTDA}{Jan 2020 - Aug 2025}{Senior Fullstack Engineer}{Brazil (Remote)}
+{\footnotesize Full-time | B2C food manufacturer (\textasciitilde R\$1B annual revenue)}
+\nopagebreak
+\begin{itemize}
+    \item {\footnotesize Built a MongoDB-backed fiscal document validator for Accounting, owning the data model and indexing strategy for user-defined rule checks and cutting query times by up to 85\%.}
+    \item {\footnotesize Designed and built a Go internal platform for Commercial and Marketing teams to manage promotional campaigns, replacing spreadsheet workflows with auditable API-backed state.}
+    \item {\footnotesize Built Go backend services for data processing and introduced concurrency patterns that increased throughput by 50\%.}
+    \item {\footnotesize Rewrote indexes and query plans across 20+ PostgreSQL queries, averaging 45\% faster execution for production reporting and operational workflows.}
+    \item {\footnotesize Migrated a Java/JSF monolith to Spring Boot microservices on Linux containers, cutting new-feature delivery time by \textasciitilde3 days per task and improving reliability.}
+    \item {\footnotesize Built Python RPAs adopted by Finance, Commercial, Accounting, and Marketing, automating recurring imports and saving \textasciitilde15 hours/week on imports alone.}
+    \item {\footnotesize Onboarded engineers on application architecture, database design, SQL query optimization, production data analysis, and engineering environment setup.}
+    \item {\footnotesize Tech Stack: Go, Java, Spring Boot, TypeScript, NestJS, Python, React, Angular, PostgreSQL, MongoDB, SQL Server, Docker, Linux, REST APIs.}
+\end{itemize}
+
+\rolehead{Borderless Coding}{Sep 2025 - Present}{Web3 Technical Mentor \& Ambassador}{USA (Remote)}
+{\footnotesize Part-time}
+\nopagebreak
+\begin{itemize}
+    \item {\footnotesize Mentor 60+ engineers on smart contract development and distributed system tradeoffs across remote cohorts, with a 95\% satisfaction rate.}
+    \item {\footnotesize Run live technical workshops using Foundry, Hardhat, Remix, Ethereum, and Solana tooling, with 90\% of participants completing the full course.}
+\end{itemize}
+
+\cvsection{Skills}
+
+\noindent{\footnotesize
+\textbf{Backend \& Data Systems:} Go, PostgreSQL, Apache Kafka, Java, TypeScript, Rust, Node.js, REST APIs, gRPC, service ownership, OLTP systems, data processing\\
+\textbf{Storage \& Databases:} PostgreSQL, MongoDB, SQL Server, MySQL, Redis, Elasticsearch, indexing strategy, query optimization, execution plans, transactional systems\\
+\textbf{Infrastructure:} Kubernetes, Docker, ArgoCD, CI/CD pipelines, Linux, AWS (EC2, S3, RDS, Lambda), Oracle Cloud Infrastructure (OCI), infrastructure-as-code concepts\\
+\textbf{Reliability \& Observability:} Datadog, distributed tracing, Prometheus, Grafana, ELK Stack, application performance monitoring, idempotency, deployment automation\\
+\textbf{Streaming \& Messaging:} Apache Kafka, RabbitMQ, Amazon SQS, event-driven architecture, stream processing concepts, high-throughput ingestion\\
+\textbf{Architecture:} Distributed systems design, microservices, platform APIs, SDK design, clean architecture, DDD, TDD, concurrency, zero-downtime migration patterns\\
+\textbf{AI/LLM:} Retrieval-Augmented Generation (RAG), LLM application development, AI-assisted development, AI agents, Claude Code, OpenAI Codex, Google Gemini\\
+\textbf{Web3:} Solidity, Solana (Rust/Anchor), Ethereum, smart contracts, ZK proofs (halo2, Groth16, Noir)
+}
+
+\cvsection{Open Source Contributions}
+
+\noindent\textbf{\footnotesize Zed Editor} {\footnotesize $\cdot$ \href{https://github.com/zed-industries/zed}{github.com/zed-industries/zed} (70k+ Stars), Rust}\\
+{\footnotesize Contributor to Zed, a Rust code editor. 56 PRs submitted (30 merged) across 15+ subsystems, totaling 6,800+ lines:}
+\begin{itemize}
+    \item {\footnotesize Found and fixed a macOS deadlock in the GPUI rendering framework where re-entrant key status changes froze the UI. (\href{https://github.com/zed-industries/zed/pull/51035}{\#51035}, Merged)}
+    \item {\footnotesize Reworked picker selection logic across 11 files so non-selectable entries can no longer confirm unintended actions in the command palette. (\href{https://github.com/zed-industries/zed/pull/50705}{\#50705}, Merged, +185/-51)}
+    \item {\footnotesize Fixed \texttt{formatter: "auto"} so it skips language servers that cannot format instead of failing silently. (\href{https://github.com/zed-industries/zed/pull/50661}{\#50661}, Merged)}
+    \item {\footnotesize Fixed semantic tokens not appearing when opening a buffer from a multibuffer, improving a core editor path for syntax highlighting. (\href{https://github.com/zed-industries/zed/pull/53712}{\#53712}, Merged)}
+    \item {\footnotesize Debugged and fixed terminal rendering missing the first line due to floating-point tolerance in layout calculation. (\href{https://github.com/zed-industries/zed/pull/52111}{\#52111}, Merged)}
+    \item {\footnotesize Also contributed to GPUI font fallback, drag states, DAP debugger behavior, theme selector, markdown rendering, and macOS/Linux platform fixes. (\href{https://github.com/zed-industries/zed/pulls?q=author\%3ADnreikronos}{View all PRs})}
+\end{itemize}
+
+\vspace{4pt}
+\noindent\textbf{\footnotesize Rust Compiler (rustc)} {\footnotesize $\cdot$ \href{https://github.com/rust-lang/rust}{github.com/rust-lang/rust} (103k+ Stars), Rust}\\
+{\footnotesize Contributor to the Rust compiler across diagnostics, type checking, traits, rustdoc, pin projection, and bootstrap:}
+\begin{itemize}
+    \item {\footnotesize Fixed rustdoc and compiler ICEs, strict-provenance diagnostic noise, crate-level attribute diagnostics, and trait-solver behavior.}
+    \item {\footnotesize Added pin-projection checks and improved bootstrap parsing for dotted table keys in \texttt{bootstrap.toml}. (\href{https://github.com/rust-lang/rust/pulls?q=author\%3ADnreikronos}{View all PRs})}
+\end{itemize}
+
+\cvsection{Projects}
+
+\noindent\textbf{\footnotesize Auto-Issue, Autonomous GitHub Issue Agent} {\footnotesize $\cdot$ \href{https://github.com/yuribodo/auto-issue}{github.com/yuribodo/auto-issue}}\\
+{\footnotesize Electron desktop plus Go backend that moves GitHub issues through AI coding agents (Claude Code, OpenAI Codex, Gemini) as local CLI subprocesses with PTY streaming. Built the Go backend: REST plus SSE API, per-issue git worktree isolation, multi-provider orchestration, self-review loop, human approval flow, and PostgreSQL-backed state.}
+
+\vspace{4pt}
+\noindent\textbf{\footnotesize givemoney.fun, Web3 Streaming Donation Platform} {\footnotesize $\cdot$ \href{https://github.com/Dnreikronos/givememoney.fun-backend}{Backend} \& \href{https://github.com/Dnreikronos/givememoney.fun-crypto}{Contracts}}\\
+{\footnotesize Real-time donation platform with OBS alerts over WebSocket. Built the Go/Gin/GORM backend with Twitch and Kick OAuth, JWT refresh-token rotation, IP-based rate limiting, Zap logging, ELK observability, and PostgreSQL-backed persistence.}
+
+\vspace{4pt}
+\noindent\textbf{\footnotesize Pattpay, Web3 Payment Gateway} {\footnotesize $\cdot$ \href{https://github.com/Dnreikronos/pattpay}{github.com/Dnreikronos/pattpay} (26 Stars)}\\
+{\footnotesize Solana payment gateway for one-time and recurring subscriptions. Built a backend scheduler/processor pipeline with Fastify, Prisma, and PostgreSQL, plus Anchor/Rust contracts for automated SPL Token and Token-2022 payments.}
+
+\cvsection{Education}
+
+\noindent\textbf{\footnotesize Universidade do Vale do Taquari, Univates, 2021 - 2025}\\
+{\footnotesize Bachelor's Degree, Computer Science}
+
+\cvsection{Languages}
+
+\noindent{\footnotesize \textbf{English}, Professional Working Proficiency \quad \textbf{Portuguese}, Native Speaker}
+
+\end{document}

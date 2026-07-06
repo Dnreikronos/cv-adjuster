@@ -1,0 +1,7 @@
+I'm a software engineer with about six years building production backends, and most of my time outside work goes into Rust. My day job is senior backend at Brazil's largest pharmacy chain, where I spend a lot of time chasing concurrency bugs in an invoicing pipeline that handles over 140 million transactions a month. One of those was a race condition causing fiscal compliance failures. It came down to a missing synchronization boundary, and finding it meant reasoning carefully about what the goroutines were actually sharing.
+
+The Rust work is where I learn the most. I have merged PRs into the Rust compiler, including a rustdoc ICE fix on delegated async functions and some borrow and lifetime capture work in closures. I also fixed a macOS deadlock in Zed's GPUI rendering framework and contributed to the Sway compiler. I'm drawn to the low-level problems, the ones where you have to actually understand the type system and what the borrow checker is keeping you from doing to yourself.
+
+On the async side I work with tokio, futures, and streams, usually on axum services and Solana off-chain workers. I'm comfortable down at the networking layer too, HTTP and TCP/IP, and with both poll and push models: WebSocket, SSE, webhook indexers. A good chunk of my project work is blockchain, mostly Solana with Anchor and Token-2022, plus some ZK circuits with Groth16 and halo2.
+
+Serokell interests me because of the engineering depth and the functional programming roots. That is the kind of place I want to be writing Rust.

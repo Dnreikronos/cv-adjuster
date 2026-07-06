@@ -1,0 +1,12 @@
+João Roberto Lawall Soares
+blsoaresdev@gmail.com · github.com/Dnreikronos · Brazil (UTC-3, Remote)
+
+Swish framing oddsmaking as an engineering and math problem instead of intuition is what got my attention. A Rust-first shop building low-latency products to verify results for live in-game play is close to the work I already do, and the real-time data side is the part I find most interesting.
+
+My Rust is the systems kind. I contribute to the Rust compiler and to Zed, a 70k-star editor written in Rust, where my merged fixes include a macOS rendering deadlock and a floating-point bug in terminal layout. On the side I built DarkPool, a low-latency batch-auction matching engine: halo2 and arkworks circuits in Rust, client-side proving compiled to WASM, and an aggregator that batches individual proofs into one on-chain check. Orders clear every few seconds at a single price, so correctness and latency both have to hold under load.
+
+The production-systems requirement is my day job. At Platform Builders I work on a Go invoicing stack running 140M+ transactions a month, where the hard parts only show up under load: a concurrency race that was failing fiscal compliance, and Kafka consumers I hardened with lock-based deduplication to reach 99.99% idempotency. The Python and SQL side is familiar too. I have built Python pipelines for data extraction and wrangling, and cut SQL query times by up to 85% through execution-plan and index work, including tracing the origins of data discrepancies in production.
+
+I do not have a sports-analytics background, but these are systems problems I have solved before, and the domain is one I would enjoy learning. Happy to walk through the matching engine or any of the production work in more detail.
+
+João

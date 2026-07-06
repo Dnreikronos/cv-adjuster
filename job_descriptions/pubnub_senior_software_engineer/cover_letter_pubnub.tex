@@ -1,0 +1,26 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[margin=1in]{geometry}
+\usepackage{hyperref}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{9pt}
+
+\begin{document}
+
+{\large\textbf{Jo\~{a}o Roberto Lawall Soares}}\\
+blsoaresdev@gmail.com $\cdot$ \href{https://github.com/Dnreikronos}{github.com/Dnreikronos} $\cdot$ Brazil (UTC-3, Remote)\\[14pt]
+
+The Core team's mandate is what pulled me in: building and operating the distributed systems behind messaging, eventing, and fanout, in Rust, at a scale where reliability is the whole job. Fault tolerance, concurrency, and observability under real load are the problems I already spend most of my time on.
+
+My day job is Go at production scale. At Platform Builders I work on an invoicing platform running 140M+ transactions a month, where the hard parts only surface under load. I tracked down a concurrency race that was failing fiscal compliance and cleared it with mutex-based synchronization, then hardened the Apache Kafka consumers with lock-based deduplication to reach 99.99\% idempotency. Duplicate money is worse than slow money, and at that volume the difference is constant vigilance. To keep production debuggable, I rolled out Datadog auto-instrumentation across 60+ services on Kubernetes.
+
+My Rust is the systems kind. I have 30+ merged pull requests to Zed, a 70k-star editor written in Rust, among them a macOS GPUI rendering deadlock and a floating-point bug that dropped the terminal's first line, plus five merged fixes to the Rust compiler across diagnostics and trait solving. I have also shipped Rust on my own: a ZK dark-pool DEX with halo2/arkworks proofs, and Solana programs in Anchor.
+
+One thing I will be straight about: my salaried work has been Go, so the Rust depth comes from open source and projects rather than a production job. It is real and reviewable, and moving it into a production Rust role is the step I am looking for. Happy to walk through the concurrency and Kafka work, or any of the Rust contributions, in more detail.
+
+Jo\~{a}o
+
+\end{document}

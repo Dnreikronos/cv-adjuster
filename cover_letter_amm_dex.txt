@@ -1,0 +1,9 @@
+João Roberto Lawall Soares
+blsoaresdev@gmail.com · github.com/Dnreikronos · Brazil (UTC-3, Remote)
+What pulled me to this role is that it sits across both halves of the work I already do: smart contracts and DeFi on one side, production backend and distributed systems on the other. Most DEX roles ask for one. This one asks for the combination, and that is where I am most useful.
+The closest thing I have built is DarkPool-Exchange, a dark pool DEX where orders stay private until settlement and a matching engine clears them in batch auctions at one price per round. I wrote the Rust and on-chain layer: halo2 and arkworks circuits proving order validity, client-side proof generation, a proof aggregator that batches individual proofs into a single onchain verification, and the integration with the Solidity verifier and settlement contract. The whole point was cutting front-running and MEV exposure, so protocol-level risk was the design constraint, not an afterthought. Alongside that I ship Solidity on Ethereum and Anchor/Rust programs on Solana, and contribute to Sway, Fuel's smart contract compiler, where one merged change trimmed emitted bytecode and gas cost.
+The backend half is my day job. I write Go for a system running 140M+ transactions a month, where I fixed a concurrency race that was breaking fiscal compliance, hardened Kafka consumers to 99.99% idempotency, and rolled out tracing and monitoring across 60+ services on Kubernetes. That is the indexing, analytics, and reliability work a live protocol needs.
+I understand AMM design from building DEX internals and teaching DeFi protocols, and I would be glad to go deeper on any of it.
+João
+
+

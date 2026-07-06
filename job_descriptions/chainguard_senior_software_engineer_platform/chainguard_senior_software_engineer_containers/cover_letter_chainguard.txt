@@ -1,0 +1,15 @@
+Dear Chainguard Hiring Team,
+
+I'm applying for the Senior Software Engineer (Containers) role on Chainguard Images. The overlap is close: Go services and tools, containers on Kubernetes, and real compiler and build-system work, which is most of what an image build system needs as it grows.
+
+Go has been my main language for six years. At RD Saúde I build and ship across 60+ Go microservices, packaged as Docker containers and rolled out on Kubernetes through ArgoCD GitOps, with the manifests and deployment config kept under version control. One of the bugs I'm most glad I caught was a data race in an invoicing pipeline handling 140M+ monthly transactions; fixing it stopped recurring fiscal-compliance failures. Separately, goroutine and pool tuning took 40% off request latency.
+
+Your requirements list compilers, Makefiles, and toolchains, and that is where my open-source work carries the weight. I have merged PRs to the Rust compiler, including a fix in the bootstrap build system, plus work on the Sway compiler backend (codegen, IR, type checking) and 30 merged PRs to the Zed editor across 15+ subsystems. This is hands-on compiler internals, not passing familiarity.
+
+The open-source nice-to-have is most of how I work. Contributing across three projects with 60k+ stars each has made me comfortable finding my way around large codebases I didn't write and working asynchronously across time zones, which is the mode this role runs in.
+
+I'd be glad to talk through how this fits what you're building on Chainguard Images.
+
+Best regards,
+João Roberto Lawall Soares
+blsoaresdev@gmail.com | github.com/Dnreikronos | linkedin.com/in/blsoaresdev

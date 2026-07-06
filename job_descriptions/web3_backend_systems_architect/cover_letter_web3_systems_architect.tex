@@ -1,0 +1,32 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage{fontspec}
+\setmainfont{lmroman10-regular.otf}[
+  BoldFont=lmroman10-bold.otf,
+  ItalicFont=lmroman10-italic.otf,
+  BoldItalicFont=lmroman10-bolditalic.otf,
+  Ligatures=NoCommon
+]
+\usepackage[margin=1in]{geometry}
+\usepackage{hyperref}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{9pt}
+
+\begin{document}
+
+{\large\textbf{Jo\~{a}o Roberto Lawall Soares}}\\
+blsoaresdev@gmail.com $\cdot$ \href{https://github.com/Dnreikronos}{github.com/Dnreikronos} $\cdot$ Brazil (UTC-3, Remote)\\[14pt]
+
+The role is backend systems architecture for a Web3 platform that has to stay correct under heavy concurrent load. That is the work I already do: Go at production scale, distributed systems, and shipping on-chain.
+
+My day job is Go at Platform Builders, on an invoicing stack that runs 140M+ transactions a month. The hard parts only surface under load. I fixed a concurrency race that was failing fiscal compliance, using mutex-based synchronization to protect data integrity, and hardened the Kafka consumers with lock-based deduplication to reach 99.99\% idempotency. I reworked goroutine lifecycle and pool management to cut request latency by 40\% and flatten the spikes. To keep all of it debuggable, I rolled out Datadog auto-instrumentation across 60+ Go microservices on Kubernetes.
+
+On data design, I owned the schema, aggregation, and indexing strategy for a MongoDB validation service that cut query times by up to 85\% on the heaviest aggregations, and separately moved an invoicing layer from Oracle to PostgreSQL, rewriting execution plans and indexes to drop over a minute off the slowest queries.
+
+The Web3 side is real, not a side hobby. I have shipped a ZK dark-pool DEX with batch-auction settlement, a Solana compliance layer that verifies Groth16 proofs in under 200K compute units, and a Solana payment gateway with \textasciitilde400ms finality and sub-cent fees. I also mentor 60+ engineers on Solidity and Solana.
+
+I work remotely from Brazil (UTC-3) with solid US and EU overlap. Happy to walk through any of the concurrency, Kafka, or on-chain work in detail.
+
+Jo\~{a}o
+
+\end{document}

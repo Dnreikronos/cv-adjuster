@@ -1,0 +1,15 @@
+Dear Hiring Manager,
+
+I'm writing about your Senior Rust Software Engineer role. The detail that this is a production-grade Rust position, not a team experimenting with the language, is exactly what I look for. Most of my Rust work lives in systems where correctness is not optional: the Zed code editor (70k+ stars) and the Rust compiler itself.
+
+In Zed I have 30 merged PRs across 15+ subsystems, including a macOS deadlock in the GPUI rendering framework caused by re-entrant key-status changes, and a fix to semantic-token rendering on a core editor path. In rustc I have merged changes to diagnostics and rustdoc, and open work in the trait solver and closure upvar capture (the ergonomic_clones .use semantics). This is safe, efficient Rust in real, complex codebases, which is the bar your post sets.
+
+My systems and backend depth comes from six years in Go. I fixed a concurrency bug in an invoicing pipeline handling 140M+ monthly transactions by eliminating a data race with mutex-based synchronization, and cut request latency by 40% through goroutine lifecycle and memory-pool tuning. That is the same concurrency, memory, and performance work your role centers on, applied to high-throughput production infrastructure.
+
+On the nice-to-haves: I work in Go daily, I'm comfortable reading C/C++, and I've built distributed, event-driven systems on Kafka and cloud infrastructure on AWS and Kubernetes. My Rust side projects push on performance directly, halo2/arkworks proof generation with native and WASM targets, and Solana Anchor programs verifying Groth16 proofs under a 200K compute-unit budget.
+
+I'd welcome the chance to talk about how this maps to what you're building.
+
+Best regards,
+João Roberto Lawall Soares
+blsoaresdev@gmail.com | github.com/Dnreikronos | linkedin.com/in/blsoaresdev

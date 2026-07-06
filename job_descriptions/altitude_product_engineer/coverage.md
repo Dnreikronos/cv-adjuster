@@ -1,6 +1,6 @@
 # Keyword Coverage Matrix - Altitude Product Engineer
 
-Counts verified via `pdftotext joao_soares_curriculum_vitae.pdf`.
+Counts verified by extracting `joao_soares_curriculum_vitae.pdf` with pdfminer.six (`pdftotext`/poppler is not installed on this machine).
 
 | Keyword                | Required | Summary | Skills | Experience | Projects | Count |
 |------------------------|----------|---------|--------|------------|----------|-------|
@@ -35,3 +35,13 @@ Counts verified via `pdftotext joao_soares_curriculum_vitae.pdf`.
 Summary → Experience → **Projects** → Open Source → Skills → Education → Languages.
 
 The JD is a product-engineering role that explicitly asks candidates to "point to products you are proud of," and its bonus stack (Solana, stablecoins, payments) lives in the candidate's project portfolio. Projects therefore lead the artifact block as the domain bullseye (zkSettle stablecoin compliance, Pattpay payment gateway, Crypto-Tip / givemoney.fun customer-facing full-stack payment apps). Open Source (Zed, Rust) follows as the craft / careful-systems-code signal the JD calls "care for craft in the details nobody asked about." Skills sits below the artifacts, used as the ATS keyword surface.
+
+## Version note (regenerated 2026-06-11)
+
+New version generated at the candidate's request. Prior version preserved in git history (commit `59b6881`). Changes:
+
+- Corrected stale Open Source counts to match the current base CV: rustc now 12 PRs / 5 merged (was 6 / 1), Sway now 7 PRs / 1 merged (was 6 / 0). PR statuses updated (e.g. #156892 is merged, not open) and the merged Sway PR #7629 is now surfaced. Zed unchanged (56 / 30).
+- Header tagline now leads "Fintech & Payments" (was "Web3 & Payments") so the bonus keyword "fintech" extracts cleanly from the PDF. Solana / Web3 remains covered 10x in the body.
+- Docile promo-campaign platform bullet keeps its "React/TypeScript frontend" framing: candidate confirmed they built that frontend, so the claim is truthful and strengthens React + TypeScript coverage in Experience.
+
+Note: lowercase `fi`/`fl`/`ff` ligatures (e.g. "fiscal", "financial", body "fintechs") extract as ligature glyphs because tectonic uses the XeTeX engine, where the `\pdfgentounicode` ligature-to-ASCII guard is skipped. No Must-Have keyword is affected. A clean fix needs a font swap (fontspec could not locate Latin Modern in this environment); deferred to avoid a template-wide visual change.

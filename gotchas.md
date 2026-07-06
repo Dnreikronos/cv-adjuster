@@ -24,3 +24,8 @@
 - `\textbf{University} \hfill 2021 - 2025` in Education section causes pdftotext to push the date to the very end of the extracted text (after Languages section).
 - The `\role` macro in Experience does not have this problem because the role+date block has more surrounding content.
 - Fix: for Education, use inline pipe separator: `\textbf{University} | 2021 - 2025`.
+
+## Application answers live INSIDE the package folder
+- The per-opportunity `application_answers_<company>.md` belongs in `job_descriptions/<company>_<role>/`, next to jd.md, coverage.md, cv_output.tex, and the PDF. NOT loose in the repo root.
+- Reason: the answers are specific to that opportunity; the package folder is the self-contained, durable record for the application.
+- Root-level `application_answers_*.md` from older runs are legacy. New ones go in the package.

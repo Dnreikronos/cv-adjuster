@@ -1,0 +1,17 @@
+Joao Roberto Lawall Soares
+blsoaresdev@gmail.com | github.com/Dnreikronos | linkedin.com/in/blsoaresdev
+
+Dear Limitless Hiring Team,
+
+I am applying for the Senior Software Engineer role on the Platform Team. The role maps closely to the work I have been doing around production Go services, Kubernetes, observability, performance bottlenecks, and Web3 systems where reliability matters under real load.
+
+At RD Saude, I work across 60+ Golang microservices supporting an invoicing platform that processes 140M+ monthly transactions. I fixed a production concurrency bug that caused tax compliance failures, hardened Kafka consumers with lock-based deduplication, and refactored goroutine lifecycle and pool management to reduce request latency by 40%. I also rolled out Datadog Orchestrion instrumentation across the service fleet, giving engineers production tracing and better runtime visibility during debugging.
+
+The platform and internal tooling side is a strong fit too. At Docile, I built Golang backend services and internal tools for operational teams, improved PostgreSQL query performance by 45% on average, and cut heavy MongoDB aggregations by up to 85%. I have also worked with Docker, Kubernetes, ArgoCD, CI/CD pipelines, Linux, Redis, PostgreSQL, NestJS, and TypeScript across production and project work.
+
+Limitless also stands out because the stack crosses backend infrastructure and crypto. My Web3 work includes Solidity, EVM, Foundry, Hardhat, OpenZeppelin, Go backends, real-time WebSocket donation alerts, ZK exchange infrastructure, and smart contract mentoring for 60+ engineers. I have not owned production Google Cloud Platform infrastructure directly, so I would be straightforward about that. The closest overlap is Google Gemini API integration plus production cloud work on OCI and AWS, alongside Kubernetes-based service operations.
+
+What I would bring is hands-on backend engineering, production debugging, observability, and a habit of staying close to the systems I ship. That seems aligned with the kind of platform engineer Limitless is looking for.
+
+Best regards,
+Joao Roberto Lawall Soares

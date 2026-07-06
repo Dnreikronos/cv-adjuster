@@ -1,0 +1,28 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[margin=1in]{geometry}
+\usepackage{hyperref}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{9pt}
+
+\begin{document}
+
+{\large\textbf{Jo\~{a}o Roberto Lawall Soares}}\\
+blsoaresdev@gmail.com $\cdot$ \href{https://github.com/Dnreikronos}{github.com/Dnreikronos} $\cdot$ Brazil (UTC-3, Remote)\\[14pt]
+
+Stylus is what caught my attention. Compiling Rust and C/C++ to WASM to run alongside the EVM sits right where I already spend my time: Rust at the systems level, WebAssembly, and smart contracts. Nitro being the node software underneath it makes the surrounding work on execution and state management exactly the kind of problem I want to be solving.
+
+My Rust is the systems kind. I contribute to the Rust compiler itself, with merged fixes across diagnostics, the trait solver, and rustdoc, and to Zed, a 70k-star editor written in Rust, where my merged work includes a macOS rendering deadlock and a floating-point bug in terminal layout. I also contribute to Sway, Fuel's smart contract compiler, on the IR backend and oversized constant-pool handling. That last one is the closest analog to Stylus: lowering a language down to a VM and caring about exactly what the codegen emits.
+
+On WASM specifically, I built the proof layer for a ZK dark-pool DEX, halo2/arkworks circuits with client-side proof generation in Rust compiled to WASM plus a native CLI. For a Solana compliance project I got Groth16 verification down under 200K compute units, where performance and the privacy guarantees were the whole point.
+
+I should be straight about one thing: my production day job is Go, not Rust. At Platform Builders I run distributed services at 140M+ transactions a month, where I fixed a concurrency race that was failing fiscal compliance and hardened Kafka consumers to 99.99\% idempotency. The Rust depth is open-source and personal projects, but it is real systems work, not weekend tutorials.
+
+Happy to walk through any of the compiler or WASM work in more detail.
+
+Jo\~{a}o
+
+\end{document}

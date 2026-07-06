@@ -14,24 +14,24 @@
 
 \begin{document}
 
-{\large\bfseries Jo\~{a}o Roberto Lawall Soares}\\[4pt]
-{\footnotesize blsoaresdev@gmail.com $\cdot$ \href{https://github.com/Dnreikronos}{github.com/Dnreikronos} $\cdot$ \href{https://www.linkedin.com/in/blsoaresdev/}{linkedin.com/in/blsoaresdev} $\cdot$ Brazil (UTC-3)}\\[16pt]
+{\large\bfseries Joao Roberto Lawall Soares}\\[4pt]
+{\footnotesize blsoaresdev@gmail.com | \href{https://github.com/Dnreikronos}{github.com/Dnreikronos} | \href{https://www.linkedin.com/in/blsoaresdev/}{linkedin.com/in/blsoaresdev} | Brazil (UTC-3)}\\[16pt]
 
 {\normalsize\bfseries Semiotic Labs, Rust Engineer}\\[12pt]
 
 Hi,\\[8pt]
 
-I'm applying for the Rust Engineer role on GraphTally. Most of my recent work has been in this exact space: Rust systems code, cryptographic protocols, and Web3 infrastructure.\\[6pt]
+I am applying for the Rust Engineer role on GraphTally because it sits close to the work I want to do: Rust systems code, cryptographic protocols, and Web3 infrastructure where correctness matters.\\[6pt]
 
-My strongest Rust signal is probably Zed, the code editor (70k+ GitHub stars). I have 30 merged PRs there (6,800+ lines across 15+ subsystems), including fixing a deadlock in the GPUI rendering framework caused by re-entrant key status changes, async rendering work, and cross-subsystem refactors. Working in a large async Rust codebase is where I got comfortable writing testable, production-grade code.\\[6pt]
+My strongest Rust proof is open source. I have merged work in Zed, rustc, and Sway, including deadlock debugging in the Zed GPUI layer, Rust compiler diagnostics and trait-solver repairs, and Sway compiler backend work. Those contributions made me comfortable reading large Rust codebases, isolating subtle failures, and shipping changes that other engineers rely on.\\[6pt]
 
-On the crypto side, I built DarkPool-Exchange, a ZK dark pool DEX. I wrote the halo2/arkworks circuits for order validity proofs, a batch proof aggregator, and the integration with a Solidity settlement contract on Ethereum. I also built the Rust layer for zkSettle, a Solana compliance system that verifies Groth16 proofs on-chain via \texttt{alt\_bn128} syscalls in under 200K compute units, with an async axum/tokio backend for off-chain services. Both projects involved ECDSA, digital signatures, and direct smart contract integration.\\[6pt]
+The crypto overlap is also direct. In DarkPool-Exchange, I built halo2 and arkworks circuits for private order validation, Rust proof generation, batch proof aggregation, and Solidity settlement integration. In zkSettle, I worked on a Solana Anchor program that checks Groth16 proofs through \texttt{alt\_bn128} syscalls, plus an async Rust service layer with axum, proof generation, indexing, and remote state.\\[6pt]
 
-Professionally, I have 6+ years of backend engineering in Go: distributed systems, microservices, PostgreSQL, Docker, Kubernetes. At my current role I fixed concurrency bugs in systems processing 140M+ monthly transactions and hardened Kafka consumers for idempotent message processing.\\[6pt]
+Professionally, my backend work has mostly been Go, PostgreSQL, Docker, Kubernetes, and distributed services. At Platform Builders, I repaired a concurrency bug in an invoicing pipeline handling 140M+ monthly transactions, hardened Kafka consumers for idempotent processing, and maintained high test coverage across 60+ microservices.\\[6pt]
 
-Semiotic being a core Graph protocol developer is a big part of the appeal. Building trust-minimized payment channels at the protocol level is the kind of work I want to be doing. Happy to talk more.\\[6pt]
+I do not want to overstate the match: my paid production work is stronger in Go than Rust. The reason I am interested anyway is that the hardest parts of GraphTally, protocol state, signature validation, batching, and payment rails, match the Rust and cryptography work I have been doing seriously outside my day job.\\[6pt]
 
 Best,\\
-Jo\~{a}o Soares
+Joao Soares
 
 \end{document}

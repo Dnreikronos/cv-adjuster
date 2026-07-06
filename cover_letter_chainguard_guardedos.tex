@@ -1,0 +1,45 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{fontspec}
+\setmainfont{Arial}[Ligatures=NoCommon]
+\usepackage[top=0.75in,bottom=0.75in,left=0.9in,right=0.9in]{geometry}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usepackage{parskip}
+\setlength{\parskip}{5pt}
+
+\ifdefined\pdfgentounicode
+  \input{glyphtounicode}
+  \pdfgentounicode=1
+\fi
+
+\definecolor{accentcolor}{RGB}{0, 51, 102}
+\hypersetup{colorlinks=true, linkcolor=accentcolor, urlcolor=accentcolor}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+
+\begin{document}
+
+{\large\bfseries Jo\~{a}o Roberto Lawall Soares}\\[2pt]
+blsoaresdev@gmail.com | \href{https://github.com/Dnreikronos}{github.com/Dnreikronos} | \href{https://www.linkedin.com/in/blsoaresdev/}{linkedin.com/in/blsoaresdev}
+
+\vspace{14pt}
+
+Dear Chainguard Hiring Team,
+
+\vspace{6pt}
+
+I'm applying for the Senior Software Engineer role on GuardedOS. The part that caught my attention is Elastic Build: a Kubernetes-based build pipeline where reliability, developer tooling, observability, and careful automation all matter at the same time.
+
+My strongest match is Go backend and Kubernetes production work. At RD Sa\'{u}de, I build and operate across 60+ Go microservices processing 140M+ monthly transactions, deployed with Docker, Kubernetes, ArgoCD, and CI/CD release flows. I fixed a production data race in the invoicing pipeline that was causing fiscal compliance failures, then added regression coverage so the same class of bug would not come back. I also rolled out Datadog instrumentation across the service fleet, which gave engineers tracing and runtime visibility during failure analysis.
+
+The build and tooling side is where my open-source work is most relevant. I have merged fixes in the Rust compiler, including bootstrap/build-system configuration parsing, rustdoc failures, diagnostics, and trait-solver issues. I also contribute to Zed and Sway, mostly in unfamiliar code paths where the work starts with reading the system, isolating the failure, and landing a small fix without breaking surrounding behavior. That is close to the shape of hardening a package build tool or improving a build pipeline that other engineers depend on every day.
+
+I have not used Melange, Cloud Run, or Terraform professionally, so I would not pretend otherwise. What I do bring is production Go, Kubernetes operations, incident recovery, observability, CI/CD, Linux, and a track record of contributing to large open-source systems. GuardedOS sounds like the kind of team where that combination would be useful.
+
+Best regards,\\
+Jo\~{a}o Roberto Lawall Soares
+
+\end{document}

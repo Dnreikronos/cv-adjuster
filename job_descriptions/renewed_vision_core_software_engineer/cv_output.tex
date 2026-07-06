@@ -1,0 +1,157 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[margin=0.5in]{geometry}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usepackage{needspace}
+
+\ifdefined\pdfgentounicode
+  \input{glyphtounicode}
+  \pdfgentounicode=1
+\fi
+
+\definecolor{headercolor}{RGB}{0, 0, 0}
+\definecolor{accentcolor}{RGB}{0, 51, 102}
+
+\hypersetup{colorlinks=true, linkcolor=accentcolor, urlcolor=accentcolor}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlist[itemize]{leftmargin=*, nosep, itemsep=1pt, label=\textbullet}
+
+\newcommand{\cvsection}[1]{%
+    \vspace{8pt}%
+    {\large\bfseries\uppercase{#1}}\\[2pt]%
+    \vspace{2pt}%
+}
+
+\newcommand{\rolehead}[4]{%
+    \needspace{4\baselineskip}%
+    \textbf{#1} \hfill #2\\
+    \textit{#3} \hfill #4\\
+}
+
+\begin{document}
+
+\begin{center}
+    {\LARGE\bfseries\color{headercolor} João Roberto Lawall Soares}\\[3pt]
+    {\normalsize Software Engineer | Rust Systems \& Cross-Platform Libraries | Low-Level Rendering}\\[4pt]
+    {\footnotesize +55 51 991363373 $\cdot$ blsoaresdev@gmail.com $\cdot$ \href{https://www.linkedin.com/in/blsoaresdev/}{linkedin.com/in/blsoaresdev} $\cdot$ \href{https://github.com/Dnreikronos}{github.com/Dnreikronos} $\cdot$ Brazil (UTC-3) | Remote}
+\end{center}
+
+\cvsection{Summary}
+{\footnotesize Software engineer with 6+ years building production backend systems and deep open-source work in Rust systems programming. Contributes Rust to the Zed editor's GPUI rendering framework (70k+ GitHub stars): fixed a macOS threading deadlock and cross-platform rendering bugs across macOS and Linux/X11, plus work on the Rust compiler (rustc) and the Sway compiler. Strong in memory-safe concurrency, async/await, message-driven design, and low-level rendering, comfortable picking the language best suited to the job.}
+
+\cvsection{Professional Experience}
+
+\rolehead{Platform Builders}{Aug 2025 - Present}{Senior Golang Engineer}{Brazil (Remote)}
+{\footnotesize Full-time | RD Sa\'{u}de (Raia Drogasil), Brazil's largest pharmacy chain (\textasciitilde R\$12B annual revenue)}
+\nopagebreak
+\begin{itemize}
+    \item {\footnotesize Fixed a concurrency race in the invoicing pipeline that broke fiscal compliance across 140M+ monthly transactions, using mutex-based synchronization to eliminate the data race.}
+    \item {\footnotesize Refactored goroutine lifecycle and pool management across backend services, reducing request latency by 40\%.}
+    \item {\footnotesize Hardened Apache Kafka consumers with lock-based deduplication to 99.99\% idempotency, stopping duplicate invoice generation in a message-driven pipeline.}
+    \item {\footnotesize Maintained 98\%+ unit test coverage across 60+ Golang microservices, catching regressions before they reached the invoicing pipeline.}
+    \item {\footnotesize Migrated the database layer from Oracle to PostgreSQL, rewriting execution plans and adding targeted indexes to cut over a minute off the slowest queries.}
+    \item {\footnotesize Eliminated Oracle licensing fees and cut JVM memory footprint by migrating the invoicing stack from Java/Oracle to Golang/PostgreSQL, saving roughly \$10k in licensing and compute.}
+    \item {\footnotesize Helped build the company's first AI feature: a Retrieval-Augmented Generation (RAG) system letting users query business rules in natural language.}
+    \item {\footnotesize Mentored 5 developers on Go concurrency patterns and architecture; team velocity rose 30\% the following quarter.}
+    \item {\footnotesize Tech Stack: Golang, Apache Kafka, PostgreSQL, Docker, Kubernetes, ArgoCD, Datadog, REST API, Microservices.}
+\end{itemize}
+
+\rolehead{Docile Alimentos LTDA}{Jan 2020 - Aug 2025}{Senior Fullstack Engineer}{Brazil (Remote)}
+{\footnotesize Full-time | B2C food manufacturer (\textasciitilde R\$1B annual revenue)}
+\nopagebreak
+\begin{itemize}
+    \item {\footnotesize Built Golang backend services for data processing, introducing concurrency patterns that increased throughput by 50\%.}
+    \item {\footnotesize Migrated a Java/JSF monolith to Spring Boot microservices, cutting new-feature delivery time by \textasciitilde3 days per task and resolving long-standing reliability issues from the legacy system.}
+    \item {\footnotesize Built a MongoDB-backed application for Accounting to auto-validate fiscal documents (NF-e) against user-defined rule sets. Owned the database and indexing strategy, cutting query times by up to 85\%.}
+    \item {\footnotesize Designed and built a Golang internal platform used by Commercial and Marketing to manage promotional campaigns, replacing manual spreadsheet workflows.}
+    \item {\footnotesize Rewrote indexes on 20+ PostgreSQL queries, averaging 45\% faster execution times.}
+    \item {\footnotesize Tech Stack: Golang, Java, Spring Boot, NestJS, Python, React, MongoDB, PostgreSQL, SQL Server, Docker, Linux, REST API, Microservices.}
+\end{itemize}
+
+\rolehead{Borderless Coding}{Sep 2025 - Present}{Web3 Technical Mentor \& Ambassador}{USA (Remote)}
+{\footnotesize Part-time}
+\nopagebreak
+\begin{itemize}
+    \item {\footnotesize Mentored 60+ engineers on Rust/Solidity smart contracts and blockchain architecture, with a 95\% satisfaction rate across cohorts.}
+    \item {\footnotesize Ran 20+ live workshops on smart contract development, communicating low-level concepts to mixed-experience audiences; 90\% of participants completed the full course.}
+\end{itemize}
+
+\cvsection{Open Source Contributions}
+
+\noindent\textbf{\footnotesize Zed Editor} {\footnotesize $\cdot$ \href{https://github.com/zed-industries/zed}{github.com/zed-industries/zed} (70k+ Stars), Rust}\\
+{\footnotesize Contributor to Zed, a cross-platform code editor written in Rust. 56 PRs submitted (30 merged) across 15+ subsystems, 6,800+ lines, concentrated in the GPUI rendering framework and platform layers for macOS and Linux/X11:}
+\begin{itemize}
+    \item {\footnotesize Found and fixed a macOS threading deadlock in the GPUI rendering framework where re-entrant key-status changes froze the UI, a concurrency bug in a high-performance, multi-threaded rendering library. (\href{https://github.com/zed-industries/zed/pull/51035}{\#51035}, Merged)}
+    \item {\footnotesize Fixed the SVG renderer not rendering text when system fonts are unavailable in GPUI, restoring low-level glyph fallback. (\href{https://github.com/zed-industries/zed/pull/51623}{\#51623}, Merged, +120/-7)}
+    \item {\footnotesize Debugged and fixed terminal rendering missing the first line due to floating-point tolerance in the layout calculation. (\href{https://github.com/zed-industries/zed/pull/52111}{\#52111}, Merged)}
+    \item {\footnotesize Improved code folding to include the closing delimiter on the same line, a rendering correctness fix in the editor. (\href{https://github.com/zed-industries/zed/pull/50090}{\#50090}, Merged, +234/-26)}
+    \item {\footnotesize Reworked picker selection logic across 11 files so non-selectable entries can no longer confirm unintended actions in the command palette. (\href{https://github.com/zed-industries/zed/pull/50705}{\#50705}, Merged, +185/-51)}
+    \item {\footnotesize Also contributed to GPUI (font fallback, drag states), the DAP debugger, markdown rendering, and platform-specific fixes on macOS and Linux/X11. (\href{https://github.com/zed-industries/zed/pulls?q=author\%3ADnreikronos}{View all PRs})}
+    \item {\footnotesize 5 PRs (all merged) to the OCaml extension: Dune package management, MLX file support, LSP argument forwarding, and project root detection. (\href{https://github.com/zed-extensions/ocaml/pulls?q=author\%3ADnreikronos}{View all PRs})}
+\end{itemize}
+
+\vspace{4pt}
+\noindent\textbf{\footnotesize Rust Compiler (rustc)} {\footnotesize $\cdot$ \href{https://github.com/rust-lang/rust}{github.com/rust-lang/rust} (103k+ Stars), Rust}\\
+{\footnotesize Contributor to the Rust compiler. 12 PRs submitted (5 merged) across the trait solver, type checking, diagnostics, async, and bootstrap:}
+\begin{itemize}
+    \item {\footnotesize Reworked closure upvar capture so \texttt{.use} captures by reference in non-move closures (ergonomic\_clones), working directly on the ownership and borrow model. (\href{https://github.com/rust-lang/rust/pull/157270}{\#157270}, Open, +187/-2)}
+    \item {\footnotesize Used a placeholder self type for escaping dyn principals during well-formedness checking in the trait solver. (\href{https://github.com/rust-lang/rust/pull/157280}{\#157280}, Open, +78/-6)}
+    \item {\footnotesize Fixed a rustdoc ICE on delegated async functions. (\href{https://github.com/rust-lang/rust/pull/157223}{\#157223}, Merged, +79/-12)}
+    \item {\footnotesize Suppressed garbled suggestions from strict provenance lints in macros, fixing incorrect diagnostic output. (\href{https://github.com/rust-lang/rust/pull/156861}{\#156861}, Merged, +122/-25)}
+    \item {\footnotesize Handled dotted table keys when parsing \texttt{bootstrap.toml} in the build system. (\href{https://github.com/rust-lang/rust/pull/157335}{\#157335}, Open, +104/-5)}
+    \item {\footnotesize Full list of contributions. (\href{https://github.com/rust-lang/rust/pulls?q=author\%3ADnreikronos}{View all PRs})}
+\end{itemize}
+
+\vspace{4pt}
+\noindent\textbf{\footnotesize Sway (Fuel Labs)} {\footnotesize $\cdot$ \href{https://github.com/FuelLabs/sway}{github.com/FuelLabs/sway} (61k+ Stars), Rust}\\
+{\footnotesize Contributor to Sway, the Rust compiler for the Fuel blockchain smart-contract language. 7 PRs across compiler internals, the IR backend, and the formatter:}
+\begin{itemize}
+    \item {\footnotesize Added ref mut mutability checking for method call arguments, enforcing memory-safe mutation rules at compile time. (\href{https://github.com/FuelLabs/sway/pull/7630}{\#7630}, Open, +125/-37)}
+    \item {\footnotesize Added ref-without-mut parameter checking for methods and associated functions. (\href{https://github.com/FuelLabs/sway/pull/7633}{\#7633}, Open, +97/-4)}
+    \item {\footnotesize Optimized away zero-length MCP/MCPI instructions in the compiler backend. (\href{https://github.com/FuelLabs/sway/pull/7629}{\#7629}, Merged, +36/-4)}
+    \item {\footnotesize Fixed an ICE when the data section exceeds $2^{12}$ words by handling oversized constant pools. (\href{https://github.com/FuelLabs/sway/pull/7643}{\#7643}, Open, +299/-73)}
+\end{itemize}
+
+\cvsection{Projects}
+
+\noindent\textbf{\footnotesize DarkPool-Exchange, ZK Dark Pool DEX with Batch Auctions} {\footnotesize $\cdot$ \href{https://github.com/Dnreikronos/DarkPool-Exchange}{github.com/Dnreikronos/DarkPool-Exchange}}\\
+{\footnotesize Built the Rust core: halo2 / arkworks circuits proving order validity, client-side proof generation compiled to both WebAssembly and a native CLI from one cross-platform Rust codebase, and a proof aggregator that batches individual proofs into a single on-chain check. A matching engine clears orders in periodic batch auctions, cutting front-running and MEV exposure.}
+
+\vspace{4pt}
+\noindent\textbf{\footnotesize zkSettle, ZK Compliance Infrastructure for Solana Stablecoins} {\footnotesize $\cdot$ \href{https://github.com/yuribodo/zksettle}{github.com/yuribodo/zksettle}}\\
+{\footnotesize Built the Rust side: an Anchor program verifying Groth16 proofs (BN254) in under 200K compute units, plus an off-chain Rust workspace (issuer service, OFAC sanctions updater backed by a Sparse Merkle Tree, webhook indexer, and an async axum API gateway). Proof generation runs in the browser via Noir + WASM, so no PII leaves the device.}
+
+\vspace{4pt}
+\noindent\textbf{\footnotesize Auto-Issue, Autonomous GitHub Issue Agent} {\footnotesize $\cdot$ \href{https://github.com/yuribodo/auto-issue}{github.com/yuribodo/auto-issue}}\\
+{\footnotesize Electron desktop + Go backend tool that drives a Kanban of GitHub issues through an AI agent, running each agent locally as a CLI subprocess with PTY streaming. Built the entire Go backend: REST + SSE API, per-issue git worktree isolation, multi-provider agent orchestration with a self-review and human-approval loop, and PostgreSQL-backed state, a decoupled, message-driven, non-blocking design.}
+
+\cvsection{Skills}
+
+\noindent{\footnotesize
+\textbf{Languages:} Rust, Go (Golang), TypeScript, Java, JavaScript, Solidity, SQL, Bash\\
+\textbf{Systems \& Concurrency:} Memory-Safe Concurrency, Multi-threading, async/await, Goroutines, Mutex \& Lock-Based Synchronization, Message-Passing Concurrency, Non-Blocking I/O\\
+\textbf{Rendering \& Cross-Platform:} GPUI, Low-Level Rendering, Cross-Platform Libraries (macOS, Linux/X11), WebAssembly (WASM), Native CLI Builds\\
+\textbf{Backend:} REST API, gRPC, GraphQL, Microservices, Spring Boot, NestJS, Express.js\\
+\textbf{Cloud \& DevOps:} Docker, Kubernetes, ArgoCD, CI/CD Pipelines, Datadog, Grafana, Prometheus, Linux\\
+\textbf{Databases:} PostgreSQL, MongoDB, Redis, Elasticsearch, MySQL, SQL Server, Query Optimization\\
+\textbf{Messaging:} Apache Kafka, RabbitMQ, Amazon SQS, Event-Driven Architecture\\
+\textbf{Web3:} Solana (Rust), Solidity, Smart Contracts, Ethereum, ZK Proofs\\
+\textbf{Tools:} Git, GitHub, GitLab, Jira, Agile/Scrum, Claude Code, OpenAI Codex
+}
+
+\cvsection{Education}
+
+\noindent\textbf{\footnotesize Universidade do Vale do Taquari, Univates} \hfill {\footnotesize 2021 - 2025}\\
+{\footnotesize Bachelor's Degree, Computer Science}
+
+\cvsection{Languages}
+
+\noindent{\footnotesize \textbf{English}, Proficient (Professional Working Proficiency) \quad \textbf{Portuguese}, Native Speaker}
+
+\end{document}
