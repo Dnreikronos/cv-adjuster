@@ -31,3 +31,4 @@ def main():
     inside = subprocess.run(
         ["git", "rev-parse", "--is-inside-work-tree"],
         capture_output=True,
+    )
