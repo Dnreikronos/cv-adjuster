@@ -64,3 +64,4 @@ def main():
         text = nl.join(lines)
         if lines and work_trailing_nl:
             text += nl
+        with open(path, "w", encoding="utf-8", newline="") as fh:
