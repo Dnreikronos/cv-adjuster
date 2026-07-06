@@ -25,3 +25,4 @@ def main():
         sys.exit(f"Usage: {os.path.basename(sys.argv[0])} <file>")
 
     path = os.path.abspath(sys.argv[1])
+    if not os.path.isfile(path):
