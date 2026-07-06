@@ -29,3 +29,5 @@ built systems 0 to 1, including my company’s ﬁrst RAG feature and a Go platf
 manual workﬂows for two departments.
 
 I’d be glad to talk through how this maps to what the platform team is building.
+
+Best regards,
