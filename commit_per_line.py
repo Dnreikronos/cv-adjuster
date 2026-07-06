@@ -95,3 +95,4 @@ def main():
             p += i2 - i1
             continue
         # 'replace' and 'delete' both remove old lines first.
+        if tag in ("delete", "replace"):
