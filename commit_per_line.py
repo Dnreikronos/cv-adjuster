@@ -115,3 +115,4 @@ def main():
     else:
         print(f"Created {count} commit(s) for changed lines in {rel}")
 
+
