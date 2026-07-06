@@ -40,3 +40,4 @@ def main():
     root = subprocess.run(
         ["git", "rev-parse", "--show-toplevel"],
         capture_output=True, text=True,
+    ).stdout.strip()
