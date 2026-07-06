@@ -26,3 +26,4 @@ The Rust requirement is covered by more than side projects. I have merged PRs in
 compiler and the Zed editor (30 merged across 15+ subsystems), so ﬁnding my way around large
 codebases I didn’t write and working async across time zones is already how I operate. I have also
 built systems 0 to 1, including my company’s ﬁrst RAG feature and a Go platform that replaced
+manual workﬂows for two departments.
