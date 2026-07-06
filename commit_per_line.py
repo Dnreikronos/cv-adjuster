@@ -76,3 +76,4 @@ def main():
             ["git", *args],
             stdout=subprocess.DEVNULL,
             stderr=subprocess.PIPE,
+        )
