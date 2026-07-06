@@ -68,3 +68,4 @@ def main():
             fh.write(text)
 
     def git(*args):
+        # Quiet wrapper. git's routine chatter on add/commit -- notably the
