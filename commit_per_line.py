@@ -87,3 +87,4 @@ def main():
 
     # Replay HEAD -> working one line at a time, committing after each single
     # insertion or deletion.
+    cur = list(head)
