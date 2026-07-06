@@ -78,3 +78,4 @@ def main():
             stderr=subprocess.PIPE,
         )
         if proc.returncode != 0:
+            sys.stderr.write(proc.stderr.decode("utf-8", "replace"))
