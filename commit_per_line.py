@@ -44,3 +44,4 @@ def main():
     rel = os.path.relpath(path, root).replace(os.sep, "/")
 
     # Working-copy bytes -> lines, remembering the trailing newline and the
+    # file's line-ending style so the final committed state matches the working
