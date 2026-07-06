@@ -107,3 +107,4 @@ def main():
                 cur.insert(p, work[j])
                 p += 1
                 write(cur)
+                commit()
