@@ -94,3 +94,4 @@ def main():
         if tag == "equal":
             p += i2 - i1
             continue
+        # 'replace' and 'delete' both remove old lines first.
