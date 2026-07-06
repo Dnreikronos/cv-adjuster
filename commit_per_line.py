@@ -89,3 +89,4 @@ def main():
     # insertion or deletion.
     cur = list(head)
     p = 0  # position in `cur` aligned with the already-reconciled prefix
+    count = 0
