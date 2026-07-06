@@ -105,3 +105,4 @@ def main():
         if tag in ("insert", "replace"):
             for j in range(j1, j2):
                 cur.insert(p, work[j])
+                p += 1
