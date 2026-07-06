@@ -73,3 +73,4 @@ def main():
         # per add -- is captured and dropped. A real failure still prints its
         # message and stops the run.
         proc = subprocess.run(
+            ["git", *args],
