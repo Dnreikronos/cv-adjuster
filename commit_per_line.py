@@ -47,3 +47,4 @@ def main():
     # file's line-ending style so the final committed state matches the working
     # copy byte for byte.
     with open(path, "rb") as fh:
+        raw = fh.read()
