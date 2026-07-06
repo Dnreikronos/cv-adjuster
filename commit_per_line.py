@@ -41,3 +41,4 @@ def main():
         ["git", "rev-parse", "--show-toplevel"],
         capture_output=True, text=True,
     ).stdout.strip()
+    rel = os.path.relpath(path, root).replace(os.sep, "/")
