@@ -112,3 +112,4 @@ def main():
 
     if count == 0:
         print("Nothing to commit: working copy matches HEAD")
+    else:
