@@ -81,3 +81,4 @@ def main():
             sys.stderr.write(proc.stderr.decode("utf-8", "replace"))
             sys.exit(proc.returncode)
 
+    def commit():
