@@ -58,3 +58,4 @@ def main():
         head_proc.stdout.decode("utf-8").splitlines()
         if head_proc.returncode == 0
         else []
+    )
