@@ -109,3 +109,4 @@ def main():
                 write(cur)
                 commit()
                 count += 1
+
