@@ -20,3 +20,4 @@ settlement. Traders encrypt their orders and a uniform-price matching algorithm 
 periodic batch auctions, with halo2/arkworks proofs aggregated into a single on-chain check against
 a Solidity veriﬁer and settlement contract. It is a far smaller system than Unichain, but it is the
 same problem space: order matching and settlement with front-running and MEV resistance built
+in.
