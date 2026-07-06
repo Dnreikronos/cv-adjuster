@@ -114,3 +114,4 @@ def main():
         print("Nothing to commit: working copy matches HEAD")
     else:
         print(f"Created {count} commit(s) for changed lines in {rel}")
+
