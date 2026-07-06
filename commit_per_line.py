@@ -14,3 +14,4 @@ line = one removal commit + one addition commit. Changes anywhere in the file
 work - beginning, middle, or end. After the run, HEAD matches the working copy.
 Re-running after more edits picks up only what isn't committed yet.
 """
+import difflib
