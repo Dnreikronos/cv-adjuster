@@ -63,3 +63,4 @@ def main():
     def write(lines):
         text = nl.join(lines)
         if lines and work_trailing_nl:
+            text += nl
