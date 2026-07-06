@@ -33,3 +33,4 @@ def main():
         capture_output=True,
     )
     if inside.returncode != 0:
+        sys.exit("Error: not inside a git repository")
