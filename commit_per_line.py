@@ -96,3 +96,4 @@ def main():
             continue
         # 'replace' and 'delete' both remove old lines first.
         if tag in ("delete", "replace"):
+            for _ in range(i2 - i1):
