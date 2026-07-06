@@ -24,3 +24,4 @@ in.
 
 The Rust requirement is covered by more than side projects. I have merged PRs into the Rust
 compiler and the Zed editor (30 merged across 15+ subsystems), so ﬁnding my way around large
+codebases I didn’t write and working async across time zones is already how I operate. I have also
