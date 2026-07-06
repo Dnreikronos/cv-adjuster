@@ -77,3 +77,4 @@ def main():
             stdout=subprocess.DEVNULL,
             stderr=subprocess.PIPE,
         )
+        if proc.returncode != 0:
