@@ -54,3 +54,4 @@ def main():
 
     # Committed (HEAD) version of the file; empty list if it is new at HEAD.
     head_proc = subprocess.run(["git", "show", f"HEAD:{rel}"], capture_output=True)
+    head = (
