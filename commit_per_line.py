@@ -32,3 +32,4 @@ def main():
         ["git", "rev-parse", "--is-inside-work-tree"],
         capture_output=True,
     )
+    if inside.returncode != 0:
