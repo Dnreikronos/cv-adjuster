@@ -23,3 +23,4 @@ same problem space: order matching and settlement with front-running and MEV res
 in.
 
 The Rust requirement is covered by more than side projects. I have merged PRs into the Rust
+compiler and the Zed editor (30 merged across 15+ subsystems), so ﬁnding my way around large
