@@ -106,3 +106,4 @@ def main():
             for j in range(j1, j2):
                 cur.insert(p, work[j])
                 p += 1
+                write(cur)
