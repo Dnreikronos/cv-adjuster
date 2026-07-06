@@ -61,3 +61,4 @@ def main():
     )
 
     def write(lines):
+        text = nl.join(lines)
