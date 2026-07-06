@@ -49,3 +49,4 @@ def main():
     with open(path, "rb") as fh:
         raw = fh.read()
     work_trailing_nl = raw.endswith(b"\n") or raw == b""
+    nl = "\r\n" if b"\r\n" in raw else "\n"
