@@ -60,3 +60,4 @@ def main():
         else []
     )
 
+    def write(lines):
