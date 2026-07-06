@@ -7,3 +7,5 @@ Dear Uniswap Labs Hiring Team,
 I’m applying for the Backend Engineer role on the platform team. Two things line up well: six
 years building Go backend infrastructure, and a fair amount of my own time spent building DEX
 internals in Rust.
+
+The shared-services framing is close to my current work. At RD Saúde I maintain the backend
