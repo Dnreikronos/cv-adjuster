@@ -85,3 +85,4 @@ def main():
         git("add", "--", rel)
         git("commit", "-m", "1", "--", rel)
 
+    # Replay HEAD -> working one line at a time, committing after each single
