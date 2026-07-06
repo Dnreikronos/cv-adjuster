@@ -102,3 +102,4 @@ def main():
                 commit()
                 count += 1
         # 'replace' and 'insert' both add new lines.
+        if tag in ("insert", "replace"):
