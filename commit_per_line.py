@@ -90,3 +90,4 @@ def main():
     cur = list(head)
     p = 0  # position in `cur` aligned with the already-reconciled prefix
     count = 0
+    for tag, i1, i2, j1, j2 in difflib.SequenceMatcher(a=head, b=work).get_opcodes():
