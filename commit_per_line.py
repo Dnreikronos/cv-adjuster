@@ -35,3 +35,4 @@ def main():
     if inside.returncode != 0:
         sys.exit("Error: not inside a git repository")
 
+    # Repo-root-relative POSIX path so git pathspecs work regardless of the
