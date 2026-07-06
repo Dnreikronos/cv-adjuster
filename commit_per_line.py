@@ -17,3 +17,4 @@ Re-running after more edits picks up only what isn't committed yet.
 import difflib
 import os
 import subprocess
+import sys
