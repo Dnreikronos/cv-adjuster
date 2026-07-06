@@ -88,3 +88,4 @@ def main():
     # Replay HEAD -> working one line at a time, committing after each single
     # insertion or deletion.
     cur = list(head)
+    p = 0  # position in `cur` aligned with the already-reconciled prefix
