@@ -93,3 +93,4 @@ def main():
     for tag, i1, i2, j1, j2 in difflib.SequenceMatcher(a=head, b=work).get_opcodes():
         if tag == "equal":
             p += i2 - i1
+            continue
