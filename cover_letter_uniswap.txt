@@ -21,3 +21,5 @@ periodic batch auctions, with halo2/arkworks proofs aggregated into a single on-
 a Solidity veriﬁer and settlement contract. It is a far smaller system than Unichain, but it is the
 same problem space: order matching and settlement with front-running and MEV resistance built
 in.
+
+The Rust requirement is covered by more than side projects. I have merged PRs into the Rust
