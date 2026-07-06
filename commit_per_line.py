@@ -99,3 +99,4 @@ def main():
             for _ in range(i2 - i1):
                 del cur[p]
                 write(cur)
+                commit()
