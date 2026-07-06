@@ -52,3 +52,4 @@ def main():
     nl = "\r\n" if b"\r\n" in raw else "\n"
     work = raw.decode("utf-8").splitlines()
 
+    # Committed (HEAD) version of the file; empty list if it is new at HEAD.
