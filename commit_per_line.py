@@ -7,3 +7,4 @@ Usage:
     python  commit_per_line.py <file>      (Windows)
     python3 commit_per_line.py <file>      (Linux / macOS)
 
+Cross-platform: needs only Python 3 and git on PATH. The file's committed state
