@@ -45,3 +45,4 @@ def main():
 
     # Working-copy bytes -> lines, remembering the trailing newline and the
     # file's line-ending style so the final committed state matches the working
+    # copy byte for byte.
