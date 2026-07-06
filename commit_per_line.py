@@ -108,3 +108,4 @@ def main():
                 p += 1
                 write(cur)
                 commit()
+                count += 1
