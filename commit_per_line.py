@@ -110,3 +110,4 @@ def main():
                 commit()
                 count += 1
 
+    if count == 0:
