@@ -16,3 +16,4 @@ the Apache Kafka consumers to 99.99% idempotency and took 40% oﬀ request laten
 goroutine and pool tuning.
 
 On the DeFi side, I built DarkPool-Exchange, a dark-pool DEX where orders stay private until
+settlement. Traders encrypt their orders and a uniform-price matching algorithm clears them in
