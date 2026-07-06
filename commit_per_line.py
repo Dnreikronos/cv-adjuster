@@ -50,3 +50,4 @@ def main():
         raw = fh.read()
     work_trailing_nl = raw.endswith(b"\n") or raw == b""
     nl = "\r\n" if b"\r\n" in raw else "\n"
+    work = raw.decode("utf-8").splitlines()
