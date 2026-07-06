@@ -36,3 +36,4 @@ def main():
         sys.exit("Error: not inside a git repository")
 
     # Repo-root-relative POSIX path so git pathspecs work regardless of the
+    # current directory or Windows backslashes.
