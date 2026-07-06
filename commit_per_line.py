@@ -100,3 +100,4 @@ def main():
                 del cur[p]
                 write(cur)
                 commit()
+                count += 1
