@@ -43,3 +43,4 @@ def main():
     ).stdout.strip()
     rel = os.path.relpath(path, root).replace(os.sep, "/")
 
+    # Working-copy bytes -> lines, remembering the trailing newline and the
