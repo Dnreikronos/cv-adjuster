@@ -13,3 +13,4 @@ behind a shared invoicing pipeline that processes 140M+ monthly transactions, wh
 and correctness are not optional. The bug I’m most glad I caught there was a data race causing
 ﬁscal-compliance failures; ﬁxing it with proper synchronization stopped them. I also hardened
 the Apache Kafka consumers to 99.99% idempotency and took 40% oﬀ request latency through
+goroutine and pool tuning.
