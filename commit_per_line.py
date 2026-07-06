@@ -82,3 +82,4 @@ def main():
             sys.exit(proc.returncode)
 
     def commit():
+        git("add", "--", rel)
