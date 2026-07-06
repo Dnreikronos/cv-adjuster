@@ -48,3 +48,4 @@ def main():
     # copy byte for byte.
     with open(path, "rb") as fh:
         raw = fh.read()
+    work_trailing_nl = raw.endswith(b"\n") or raw == b""
