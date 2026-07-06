@@ -37,3 +37,4 @@ def main():
 
     # Repo-root-relative POSIX path so git pathspecs work regardless of the
     # current directory or Windows backslashes.
+    root = subprocess.run(
