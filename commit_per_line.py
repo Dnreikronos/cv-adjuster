@@ -8,3 +8,4 @@ Usage:
     python3 commit_per_line.py <file>      (Linux / macOS)
 
 Cross-platform: needs only Python 3 and git on PATH. The file's committed state
+(at HEAD) is compared to the working copy and the diff is replayed one line at a
