@@ -23,3 +23,4 @@
 | #157280 | traits: Allow escaping self types in ExistentialTraitRef::with_self_ty | 4 | +61/-7 | 2026-06-11 |
 | #157335 | bootstrap: Handle dotted table keys when parsing bootstrap.toml | 2 | +104/-5 | 2026-06-10 |
 | #157542 | Reject `#[repr(packed)]` on `#[pin_v2]` types | 4 | +106/-0 | 2026-06-09 |
+| #157264 | diagnostics: Fix ICE building a trait ref in method suggestions | 3 | +107/-1 | 2026-06-07 |
