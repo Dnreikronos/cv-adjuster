@@ -26,7 +26,6 @@ I'm Joao, a senior backend engineer (6+ years in Go) who spends the rest of his 
 
 ---
 
-Driven by Claude Code per `CLAUDE.md`. High level:
 
 1. Provide the job description and any extra target skills.
 2. The base CV (`cv_base.tex`) is read as the content source of truth.
