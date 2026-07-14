@@ -41,7 +41,6 @@ Web3 Technical Mentor and Ambassador at **Borderless Coding** (USA). Mentored 60
 - [#51623](https://github.com/zed-industries/zed/pull/51623): SVG renderer was failing to render text when system fonts were unavailable.
 - [#53712](https://github.com/zed-industries/zed/pull/53712): semantic tokens weren't appearing when opening a buffer from a multibuffer.
 
-[Applika](https://github.com/ProgramadoresSemPatria/applika) is a job-application tracker. Every generated application is also logged there via its CLI.
 
 **Scope:** Applika stores application *metadata only* (company, role, platform, date, URLs, salary). It does **not** store or attach the CV/PDF. The tailored PDF stays in the local archive; Applika holds the tracking entry.
 
