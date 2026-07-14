@@ -36,3 +36,4 @@
 |---|-------|--------------|-----|--------|
 | #159242 | resolve: Inherit eager invocation parents | 3 | +59/-2 | 2026-07-13 |
 | #159229 | ast_lowering: Reject invalid direct_const_arg owners | 5 | +74/-16 | 2026-07-13 |
+| #159194 | rustdoc: Fix auto trait normalization env | 3 | +44/-28 | 2026-07-12 |
