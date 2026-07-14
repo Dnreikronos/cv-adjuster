@@ -47,3 +47,4 @@
 | #157513 | Reject non-constructor self types in const-arg tuple-call lowering | 3 | +144/-4 | 2026-06-05 |
 | #157270 | ergonomic_clones_dotuse_capture_by_ref: Capture upvar by ref for `.use` in non-move closures | 2 | +80/-1 | 2026-06-01 |
 
+## Closed Contributions (2)
