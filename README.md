@@ -30,7 +30,6 @@ I'm Joao, a senior backend engineer (6+ years in Go) who spends the rest of his 
 
 Web3 Technical Mentor and Ambassador at **Borderless Coding** (USA). Mentored 60+ engineers on Solidity smart contracts and blockchain architecture, ran 20+ live workshops with Foundry, Hardhat, and Remix, and helped grow the technical community by 200%.
 
-   pdftotext joao_soares_curriculum_vitae.pdf - > /tmp/cv_extracted.txt
    ```
 
 8. Archive under `job_descriptions/<company>_<role>/`.
