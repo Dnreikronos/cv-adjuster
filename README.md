@@ -76,7 +76,6 @@ Current open rustc work covers eager invocation parent handling, invalid direct 
 
 **Infra:** Docker, Kubernetes, ArgoCD, Datadog, AWS, OCI
 
-### Other Applika commands
 
 ```bash
 applika applications list
