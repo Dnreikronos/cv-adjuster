@@ -78,7 +78,6 @@ Current open rustc work covers eager invocation parent handling, invalid direct 
 
 ---
 
-applika applications list
 applika applications edit [ID]
 applika applications steps list [ID]
 applika applications steps add [ID] --step <step> --date <YYYY-MM-DD>
