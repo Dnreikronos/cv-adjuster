@@ -41,3 +41,4 @@
 | #158738 | next_trait_solver: Recover from GCE const exprs | 5 | +50/-37 | 2026-07-03 |
 | #158588 | trait_selection: fix assumptions-on-binders diagnostics | 10 | +45/-26 | 2026-06-29 |
 | #158404 | trait_solver: normalize next-gen region constraints | 2 | +44/-2 | 2026-06-25 |
+| #158362 | trait solver: limit eager placeholder handling | 4 | +58/-2 | 2026-06-24 |
