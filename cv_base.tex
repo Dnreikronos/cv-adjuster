@@ -113,6 +113,7 @@
 \begin{itemize}
     \item {\footnotesize Improved generic const operation diagnostics across 73 files, adding \texttt{generic\_const\_args} and \texttt{type const} suggestions for a broad compiler-facing error path. (\href{https://github.com/rust-lang/rust/pull/156968}{\#156968}, Merged, +219/-30)}
     \item {\footnotesize Fixed a high-blast-radius type inference span issue for index expressions, correcting where rustc reports errors in a common language construct. (\href{https://github.com/rust-lang/rust/pull/156885}{\#156885}, Merged, +266/-2)}
+    \item {\footnotesize Added pin-projection validation for explicit \texttt{\#[pin\_v2]} patterns and rejected unsound packed pin-v2 types, covering language feature correctness and safety diagnostics. (\href{https://github.com/rust-lang/rust/pull/157680}{\#157680}, \href{https://github.com/rust-lang/rust/pull/157542}{\#157542}, Merged, +342/-15)}
     \item {\footnotesize Full list of contributions. (\href{https://github.com/rust-lang/rust/pulls?q=author\%3ADnreikronos}{View all PRs})}
 \end{itemize}
 
