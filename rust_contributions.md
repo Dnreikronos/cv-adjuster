@@ -21,3 +21,4 @@
 | #157680 | Require `#[pin_v2]` for explicit pin-projection patterns | 7 | +236/-15 | 2026-06-12 |
 | #157725 | Keep generic suggestion for macro-expanded missing-type items | 3 | +14/-2 | 2026-06-12 |
 | #157280 | traits: Allow escaping self types in ExistentialTraitRef::with_self_ty | 4 | +61/-7 | 2026-06-11 |
+| #157335 | bootstrap: Handle dotted table keys when parsing bootstrap.toml | 2 | +104/-5 | 2026-06-10 |
