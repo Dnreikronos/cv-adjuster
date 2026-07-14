@@ -25,3 +25,4 @@
 | #157542 | Reject `#[repr(packed)]` on `#[pin_v2]` types | 4 | +106/-0 | 2026-06-09 |
 | #157264 | diagnostics: Fix ICE building a trait ref in method suggestions | 3 | +107/-1 | 2026-06-07 |
 | #156892 | Suppress E0621 perpetual borrow suggestion | 7 | +108/-4 | 2026-06-05 |
+| #157223 | rustdoc: Fix ICE on delegated async functions | 2 | +79/-12 | 2026-06-01 |
