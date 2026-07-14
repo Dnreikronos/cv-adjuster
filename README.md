@@ -72,7 +72,6 @@ Current open rustc work covers eager invocation parent handling, invalid direct 
 
 **Languages:** Rust, Go, TypeScript, Solidity, Java, Python, SQL, Bash
 
-Rules:
 
 - Required: `--company`, `--role`, `--platform`, `--mode`, `--date`.
 - `--mode active` when you applied; `--mode passive` when a recruiter reached out first.
