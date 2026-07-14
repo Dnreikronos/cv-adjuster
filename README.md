@@ -32,7 +32,6 @@ Web3 Technical Mentor and Ambassador at **Borderless Coding** (USA). Mentored 60
 
 ---
 
-8. Archive under `job_descriptions/<company>_<role>/`.
 9. Record the application in Applika (see next section).
 
 The hard rules (accuracy, ATS formatting, truthfulness) are non-negotiable and documented in `CLAUDE.md`.
