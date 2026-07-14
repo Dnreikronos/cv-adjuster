@@ -18,3 +18,4 @@
 | #157807 | don't ice on non-lifetime binders under `-Zassumptions-on-binders` | 3 | +61/-7 | 2026-06-25 |
 | #158222 | format: ignore println newline in foreign format hints | 5 | +37/-15 | 2026-06-25 |
 | #157921 | trait solver: Resolve region vars in max universe | 3 | +57/-6 | 2026-06-25 |
+| #157680 | Require `#[pin_v2]` for explicit pin-projection patterns | 7 | +236/-15 | 2026-06-12 |
