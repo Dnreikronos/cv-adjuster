@@ -74,7 +74,6 @@ Current open rustc work covers eager invocation parent handling, invalid direct 
 
 **Backend (day-job stack):** Go, Spring Boot, NestJS, REST, gRPC, GraphQL, microservices, Kafka, PostgreSQL, MongoDB, Redis
 
-- Required: `--company`, `--role`, `--platform`, `--mode`, `--date`.
 - `--mode active` when you applied; `--mode passive` when a recruiter reached out first.
 - Salary rule: if any salary flag (`--expected-salary`, `--salary-min`, `--salary-max`) is passed, both `--currency` and `--salary-period` become mandatory.
 - Omit optional flags whose value is unknown rather than guessing.
