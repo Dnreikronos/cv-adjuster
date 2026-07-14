@@ -73,3 +73,4 @@
 - **Type-system debugging**: binder regions, escaping self types, universes, auto-trait orphan rules, next-generation trait solver behavior
 - **Diagnostic quality**: reducing misleading suggestions, fixing spans, preventing duplicate notes, improving compiler guidance
 - **ICE prevention**: rustdoc delegated async functions, method suggestions, assumptions-on-binders edge cases
+- **Language feature support**: generic const args, pin projection, const argument lowering, ergonomic clones capture behavior
