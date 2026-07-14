@@ -64,7 +64,6 @@ Current open rustc work covers eager invocation parent handling, invalid direct 
 
 ---
 
-> Note: on Windows the CLI throws a harmless `UnicodeEncodeError` when printing its success arrow (`→`) under the cp1252 console. The copy completes before the crash; verify the directory exists rather than trusting the exit code.
 
 ### Recording an application
 
