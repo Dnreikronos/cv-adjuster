@@ -65,3 +65,4 @@
 - **Rustdoc**: delegated async function ICE, auto-trait normalization environment (2 PRs)
 - **Proc macros**: file-module span preservation for inner attributes (1 PR)
 - **Pin projection**: explicit `#[pin_v2]` validation and packed representation rejection (2 PRs)
+- **Bootstrap/build system**: dotted table key handling in `bootstrap.toml` (1 PR)
