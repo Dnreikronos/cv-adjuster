@@ -48,3 +48,4 @@
 | #157270 | ergonomic_clones_dotuse_capture_by_ref: Capture upvar by ref for `.use` in non-move closures | 2 | +80/-1 | 2026-06-01 |
 
 ## Closed Contributions (2)
+
