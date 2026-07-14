@@ -60,6 +60,7 @@ Current open rustc work covers eager invocation parent handling, invalid direct 
 
 - [#7629](https://github.com/FuelLabs/sway/pull/7629): optimized away zero-length MCP/MCPI instructions in the compiler backend.
 
+[All my Sway PRs](https://github.com/FuelLabs/sway/pulls?q=author%3ADnreikronos).
 
 ```bash
 applika skill --dir "C:\Users\<user>\.claude\skills"
