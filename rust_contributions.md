@@ -45,3 +45,4 @@
 | #158046 | proc_macro: preserve file module spans for inner attrs | 8 | +142/-16 | 2026-06-17 |
 | #157984 | trait solver: Capture binder region constraints while relating | 7 | +281/-8 | 2026-06-16 |
 | #157513 | Reject non-constructor self types in const-arg tuple-call lowering | 3 | +144/-4 | 2026-06-05 |
+| #157270 | ergonomic_clones_dotuse_capture_by_ref: Capture upvar by ref for `.use` in non-move closures | 2 | +80/-1 | 2026-06-01 |
