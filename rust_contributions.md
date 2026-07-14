@@ -52,3 +52,4 @@
 | # | Title | Files Changed | +/- | Opened |
 |---|-------|--------------|-----|--------|
 | #158827 | cranelift: fix backend limit diagnostics | 8 | +65/-14 | 2026-07-05 |
+| #156944 | Reject literal const args with mismatched types early in lowering | 86 | +1219/-868 | 2026-05-25 |
