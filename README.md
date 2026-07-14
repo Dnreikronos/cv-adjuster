@@ -78,7 +78,6 @@ Current open rustc work covers eager invocation parent handling, invalid direct 
 
 ---
 
-```
 
 ## Output rules (non-negotiable)
 
