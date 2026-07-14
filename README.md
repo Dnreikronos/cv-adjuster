@@ -98,3 +98,4 @@ The full backend history lives on my LinkedIn.
 
 ## Contact
 
+- Brazil (UTC-3), remote, comfortable with US and EU overlap
