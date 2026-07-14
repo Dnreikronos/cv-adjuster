@@ -96,3 +96,4 @@ The full backend history lives on my LinkedIn.
 
 ---
 
+## Contact
