@@ -68,6 +68,7 @@ Current open rustc work covers eager invocation parent handling, invalid direct 
 
 **Web3:** Solidity, Rust (Solana / Anchor), Foundry, Hardhat, Remix, Token-2022, PDAs, ERC-20
 
+**ZK:** halo2, arkworks, Groth16 (BN254), Circom, Noir, WASM proof generation, Sparse Merkle Trees
 
 ```bash
 applika applications new \
