@@ -30,3 +30,4 @@
 | #157025 | Show crate root path in misplaced crate-level attribute diagnostic | 5 | +44/-1 | 2026-05-28 |
 | #156861 | Suppress garbled suggestions from strict provenance lints in macros | 4 | +122/-25 | 2026-05-25 |
 
+## Open Contributions (12 - in review)
