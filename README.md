@@ -2,7 +2,6 @@
 
 I'm Joao, a senior backend engineer (6+ years in Go) who spends the rest of his time on zero-knowledge cryptography and on-chain code. The day job pays the bills; ZK circuits and smart contracts on Ethereum and Solana are the part I actually care about.
 
-The full ruleset lives in [`CLAUDE.md`](CLAUDE.md). This README is the operational quick reference.
 
 ## What this repo does
 
