@@ -78,6 +78,7 @@ Current open rustc work covers eager invocation parent handling, invalid direct 
 
 ---
 
+## Backend, briefly
 
 ## Output rules (non-negotiable)
 
