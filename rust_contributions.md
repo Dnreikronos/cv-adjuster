@@ -44,3 +44,4 @@
 | #158362 | trait solver: limit eager placeholder handling | 4 | +58/-2 | 2026-06-24 |
 | #158046 | proc_macro: preserve file module spans for inner attrs | 8 | +142/-16 | 2026-06-17 |
 | #157984 | trait solver: Capture binder region constraints while relating | 7 | +281/-8 | 2026-06-16 |
+| #157513 | Reject non-constructor self types in const-arg tuple-call lowering | 3 | +144/-4 | 2026-06-05 |
