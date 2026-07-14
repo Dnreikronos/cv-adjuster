@@ -34,3 +34,4 @@
 
 | # | Title | Files Changed | +/- | Opened |
 |---|-------|--------------|-----|--------|
+| #159242 | resolve: Inherit eager invocation parents | 3 | +59/-2 | 2026-07-13 |
