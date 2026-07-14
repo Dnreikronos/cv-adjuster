@@ -62,7 +62,6 @@ Current open rustc work covers eager invocation parent handling, invalid direct 
 
 [All my Sway PRs](https://github.com/FuelLabs/sway/pulls?q=author%3ADnreikronos).
 
-```bash
 applika skill --dir "C:\Users\<user>\.claude\skills"
 ```
 
