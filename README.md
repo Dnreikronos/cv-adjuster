@@ -74,7 +74,6 @@ Current open rustc work covers eager invocation parent handling, invalid direct 
 
 **Backend (day-job stack):** Go, Spring Boot, NestJS, REST, gRPC, GraphQL, microservices, Kafka, PostgreSQL, MongoDB, Redis
 
-- Salary rule: if any salary flag (`--expected-salary`, `--salary-min`, `--salary-max`) is passed, both `--currency` and `--salary-period` become mandatory.
 - Omit optional flags whose value is unknown rather than guessing.
 - This writes to your remote Applika account, an outward-facing action: confirm before running.
 - If `applika whoami` fails or the CLI is missing, skip tracking and run the one-time setup, rather than failing the CV workflow.
