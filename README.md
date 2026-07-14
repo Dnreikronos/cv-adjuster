@@ -4,6 +4,7 @@ I'm Joao, a senior backend engineer (6+ years in Go) who spends the rest of his 
 
 **Highlights:**
 - A ZK dark pool DEX (halo2 + arkworks) and a Solana compliance layer that runs Groth16 verification inside a Token-2022 transfer hook under 200k compute units.
+- 49 merged PRs across Rust open source: 30 in [Zed](https://github.com/zed-industries/zed), 18 in the [Rust compiler](https://github.com/rust-lang/rust), 1 in [Sway](https://github.com/FuelLabs/sway).
 
 ## What this repo does
 
