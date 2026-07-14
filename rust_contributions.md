@@ -74,3 +74,4 @@
 - **Diagnostic quality**: reducing misleading suggestions, fixing spans, preventing duplicate notes, improving compiler guidance
 - **ICE prevention**: rustdoc delegated async functions, method suggestions, assumptions-on-binders edge cases
 - **Language feature support**: generic const args, pin projection, const argument lowering, ergonomic clones capture behavior
+- **Build tooling**: bootstrap configuration parsing and test-driven compiler changes
