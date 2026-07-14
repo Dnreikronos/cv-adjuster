@@ -83,3 +83,4 @@ Current open rustc work covers eager invocation parent handling, invalid direct 
 Six years of senior backend work, mostly in Go. A few things from that side:
 
 - Fixed a concurrency bug in an invoicing pipeline that processes 140M+ transactions a month.
+- Cut PostgreSQL query times by up to 85% on the heaviest aggregations.
