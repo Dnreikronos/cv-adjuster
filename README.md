@@ -89,3 +89,4 @@ Six years of senior backend work, mostly in Go. A few things from that side:
 The full backend history lives on my LinkedIn.
 
 ---
+
