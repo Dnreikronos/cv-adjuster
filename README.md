@@ -86,3 +86,4 @@ Six years of senior backend work, mostly in Go. A few things from that side:
 - Cut PostgreSQL query times by up to 85% on the heaviest aggregations.
 - Saved roughly $10k by migrating an invoicing stack from Java/Oracle to Go/PostgreSQL.
 
+The full backend history lives on my LinkedIn.
