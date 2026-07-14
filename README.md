@@ -66,7 +66,6 @@ Current open rustc work covers eager invocation parent handling, invalid direct 
 
 ## Tech stack
 
-### Recording an application
 
 Run after the archive folder is populated, using metadata extracted from the JD:
 
