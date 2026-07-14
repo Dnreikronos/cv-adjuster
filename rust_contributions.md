@@ -84,3 +84,4 @@
 - **Review pipeline**: 12 active PRs spanning compiler, types, rustdoc, proc macros, and next-solver work
 - **Bug fixes**: resolved ICEs, incorrect spans, misleading diagnostics, trait solver recovery gaps, pin-projection validation holes
 - **Compiler breadth**: touched diagnostics, type checking, trait solving, HIR/AST lowering, rustdoc, proc macros, bootstrap, and backend diagnostics
+
