@@ -64,3 +64,4 @@
 - **HIR and AST lowering**: inherent aliases, anonymous const recovery, direct const-arg owner validation, const-arg tuple-call lowering, literal const args (5 PRs)
 - **Rustdoc**: delegated async function ICE, auto-trait normalization environment (2 PRs)
 - **Proc macros**: file-module span preservation for inner attributes (1 PR)
+- **Pin projection**: explicit `#[pin_v2]` validation and packed representation rejection (2 PRs)
