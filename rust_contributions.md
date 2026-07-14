@@ -27,3 +27,4 @@
 | #156892 | Suppress E0621 perpetual borrow suggestion | 7 | +108/-4 | 2026-06-05 |
 | #157223 | rustdoc: Fix ICE on delegated async functions | 2 | +79/-12 | 2026-06-01 |
 | #157126 | Avoid redundant note when a #[derive] is already suggested | 12 | +62/-17 | 2026-05-30 |
+| #157025 | Show crate root path in misplaced crate-level attribute diagnostic | 5 | +44/-1 | 2026-05-28 |
