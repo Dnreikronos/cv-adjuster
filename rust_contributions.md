@@ -59,3 +59,4 @@
 ## Areas of Expertise Demonstrated
 
 ### Core Subsystems Touched
+- **Diagnostics**: strict provenance lint suggestions, E0621 borrow suggestions, derive suggestions, generic const args hints, formatter hints, misplaced crate-level attributes, method suggestion ICEs, index-expression spans (9 PRs)
