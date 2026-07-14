@@ -80,7 +80,6 @@ Current open rustc work covers eager invocation parent handling, invalid direct 
 
 ## Backend, briefly
 
-## Output rules (non-negotiable)
 
 - Final CV PDF is always `joao_soares_curriculum_vitae.pdf`.
 - Cover letters are per-company: `cover_letter_<company>.pdf` / `.tex`.
