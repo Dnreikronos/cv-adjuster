@@ -82,5 +82,4 @@ Current open rustc work covers eager invocation parent handling, invalid direct 
 
 Six years of senior backend work, mostly in Go. A few things from that side:
 
-- Zero em dashes anywhere (CV, cover letter, outreach).
 - No fabricated experience, metrics, or certifications.
