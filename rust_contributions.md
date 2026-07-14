@@ -15,3 +15,4 @@
 | #158637 | hir_ty_lowering: avoid self type lookup for inherent aliases | 3 | +53/-7 | 2026-07-05 |
 | #158081 | trait-system: Recover deferred closure calls after errors | 4 | +70/-6 | 2026-06-30 |
 | #156885 | Fix misattributed type inference error span for index expressions | 5 | +266/-2 | 2026-06-25 |
+| #157807 | don't ice on non-lifetime binders under `-Zassumptions-on-binders` | 3 | +61/-7 | 2026-06-25 |
