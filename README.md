@@ -74,7 +74,6 @@ Current open rustc work covers eager invocation parent handling, invalid direct 
 
 **Backend (day-job stack):** Go, Spring Boot, NestJS, REST, gRPC, GraphQL, microservices, Kafka, PostgreSQL, MongoDB, Redis
 
-- If `applika whoami` fails or the CLI is missing, skip tracking and run the one-time setup, rather than failing the CV workflow.
 
 ### Other Applika commands
 
