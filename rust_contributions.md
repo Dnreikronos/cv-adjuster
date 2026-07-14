@@ -80,3 +80,4 @@
 ### Impact Summary
 - **Total submitted changes**: 4,288 additions / 1,205 deletions across 303 changed files
 - **Merged changes**: 1,888 additions / 175 deletions across 154 changed files
+- **Merged PRs**: 19 accepted into rust-lang/rust in under two months
