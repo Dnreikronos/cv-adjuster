@@ -52,7 +52,6 @@ Plus 5 merged PRs on the OCaml extension (Dune support, MLX files, LSP argument 
 - [#157223](https://github.com/rust-lang/rust/pull/157223): fixed a rustdoc ICE on delegated async functions.
 - [#156861](https://github.com/rust-lang/rust/pull/156861): suppressed garbled strict-provenance lint suggestions inside macros.
 
-Already installed in this environment via `pipx` (binary at `~/.local/bin/applika.exe`, on PATH). To reproduce on a new machine:
 
 ```bash
 pipx install applika-cli      # or: uv tool install applika-cli
