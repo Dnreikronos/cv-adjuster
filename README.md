@@ -17,7 +17,6 @@ I'm Joao, a senior backend engineer (6+ years in Go) who spends the rest of his 
 
 ---
 
-## Prerequisites
 
 - [`tectonic`](https://tectonic-typst.dev/) for LaTeX compilation
 - `pdftotext` (poppler) for extraction validation
