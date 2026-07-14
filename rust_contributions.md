@@ -39,3 +39,4 @@
 | #159194 | rustdoc: Fix auto trait normalization env | 3 | +44/-28 | 2026-07-12 |
 | #158874 | hir_ty_lowering: fix anon const type recovery | 3 | +95/-6 | 2026-07-06 |
 | #158738 | next_trait_solver: Recover from GCE const exprs | 5 | +50/-37 | 2026-07-03 |
+| #158588 | trait_selection: fix assumptions-on-binders diagnostics | 10 | +45/-26 | 2026-06-29 |
