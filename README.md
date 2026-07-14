@@ -100,3 +100,4 @@ The full backend history lives on my LinkedIn.
 
 - Brazil (UTC-3), remote, comfortable with US and EU overlap
 - Email: [blsoaresdev@gmail.com](mailto:blsoaresdev@gmail.com)
+- LinkedIn: [linkedin.com/in/blsoaresdev](https://www.linkedin.com/in/blsoaresdev/)
