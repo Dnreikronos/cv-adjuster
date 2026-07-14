@@ -28,7 +28,6 @@ I'm Joao, a senior backend engineer (6+ years in Go) who spends the rest of his 
 
 ## Web3 community
 
-7. Compile and validate:
 
    ```bash
    tectonic cv_output.tex && mv cv_output.pdf joao_soares_curriculum_vitae.pdf
