@@ -90,3 +90,4 @@
 ## Links
 
 - [All rust-lang/rust PRs by Dnreikronos](https://github.com/rust-lang/rust/pulls?q=author%3ADnreikronos)
+- [Merged rust-lang/rust PRs by Dnreikronos](https://github.com/rust-lang/rust/pulls?q=author%3ADnreikronos+is%3Amerged)
