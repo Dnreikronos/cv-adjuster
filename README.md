@@ -54,6 +54,7 @@ Plus 5 merged PRs on the OCaml extension (Dune support, MLX files, LSP argument 
 
 Current open rustc work covers eager invocation parent handling, invalid direct const-arg owner rejection, rustdoc auto-trait normalization, anonymous const recovery, binder diagnostics, next-solver region constraints, proc-macro spans, and const-arg tuple-call lowering.
 
+[All my rustc PRs](https://github.com/rust-lang/rust/pulls?q=author%3ADnreikronos).
 
 `login` is interactive (opens a browser) and auto-refreshes, so it is needed only once per device. In a Claude Code session, run it yourself with `! applika login`.
 
