@@ -78,7 +78,6 @@ Current open rustc work covers eager invocation parent handling, invalid direct 
 
 ---
 
-applika applications steps add [ID] --step <step> --date <YYYY-MM-DD>
 applika applications finalize [ID] --step <step> --feedback <text> --date <YYYY-MM-DD>
 ```
 
