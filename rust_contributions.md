@@ -61,3 +61,4 @@
 ### Core Subsystems Touched
 - **Diagnostics**: strict provenance lint suggestions, E0621 borrow suggestions, derive suggestions, generic const args hints, formatter hints, misplaced crate-level attributes, method suggestion ICEs, index-expression spans (9 PRs)
 - **Trait solver and type system**: existential trait refs, auto-trait orphan checks, assumptions-on-binders, next-solver region constraints, binder diagnostics, eager placeholder handling, deferred closure recovery (10 PRs)
+- **HIR and AST lowering**: inherent aliases, anonymous const recovery, direct const-arg owner validation, const-arg tuple-call lowering, literal const args (5 PRs)
