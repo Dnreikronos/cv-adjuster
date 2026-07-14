@@ -42,3 +42,4 @@
 | #158588 | trait_selection: fix assumptions-on-binders diagnostics | 10 | +45/-26 | 2026-06-29 |
 | #158404 | trait_solver: normalize next-gen region constraints | 2 | +44/-2 | 2026-06-25 |
 | #158362 | trait solver: limit eager placeholder handling | 4 | +58/-2 | 2026-06-24 |
+| #158046 | proc_macro: preserve file module spans for inner attrs | 8 | +142/-16 | 2026-06-17 |
