@@ -43,6 +43,7 @@ Web3 Technical Mentor and Ambassador at **Borderless Coding** (USA). Mentored 60
 
 Plus 5 merged PRs on the OCaml extension (Dune support, MLX files, LSP argument forwarding, project root detection). [All my Zed PRs](https://github.com/zed-industries/zed/pulls?q=author%3ADnreikronos).
 
+**[Rust compiler](https://github.com/rust-lang/rust)** (Rust, 114k+ stars): 29 PRs submitted, 18 merged across diagnostics, type checking, traits, rustdoc, pin projection, formatting diagnostics, and bootstrap.
 
 ### One-time setup (per device)
 
