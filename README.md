@@ -92,3 +92,4 @@ The full backend history lives on my LinkedIn.
 
 ## Stats
 
+![Streak](https://github-readme-streak-stats.herokuapp.com/?user=Dnreikronos&theme=vue-dark&hide_border=true)
