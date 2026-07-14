@@ -60,7 +60,6 @@ Current open rustc work covers eager invocation parent handling, invalid direct 
 
 - [#7629](https://github.com/FuelLabs/sway/pull/7629): optimized away zero-length MCP/MCPI instructions in the compiler backend.
 
-The `applika-cli` skill is installed under `~/.claude/skills/applika-cli/`. It triggers whenever Applika is mentioned and provides the full command reference. Reinstall with:
 
 ```bash
 applika skill --dir "C:\Users\<user>\.claude\skills"
