@@ -63,3 +63,4 @@
 - **Trait solver and type system**: existential trait refs, auto-trait orphan checks, assumptions-on-binders, next-solver region constraints, binder diagnostics, eager placeholder handling, deferred closure recovery (10 PRs)
 - **HIR and AST lowering**: inherent aliases, anonymous const recovery, direct const-arg owner validation, const-arg tuple-call lowering, literal const args (5 PRs)
 - **Rustdoc**: delegated async function ICE, auto-trait normalization environment (2 PRs)
+- **Proc macros**: file-module span preservation for inner attributes (1 PR)
