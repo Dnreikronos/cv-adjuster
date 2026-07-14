@@ -19,6 +19,7 @@ I'm Joao, a senior backend engineer (6+ years in Go) who spends the rest of his 
 
 ## Other Web3 projects
 
+- **[Crypto-Tip](https://github.com/Dnreikronos/crypto-tip)** (35 stars): decentralized tipping platform. Solidity contracts on Ethereum plus a Solana program in Rust, integrated with MetaMask and Phantom.
 
 ## Generation workflow
 
