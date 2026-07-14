@@ -70,7 +70,6 @@ Current open rustc work covers eager invocation parent handling, invalid direct 
 
 **ZK:** halo2, arkworks, Groth16 (BN254), Circom, Noir, WASM proof generation, Sparse Merkle Trees
 
-  --date <YYYY-MM-DD> \
   --job-url "<JD link if known>" \
   --work-mode <remote | hybrid | on_site> \
   --country "<country if stated>" \
