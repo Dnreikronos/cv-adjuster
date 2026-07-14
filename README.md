@@ -11,7 +11,6 @@ I'm Joao, a senior backend engineer (6+ years in Go) who spends the rest of his 
 
 ## What I'm building right now
 
-- An application tracking entry in [Applika](https://github.com/ProgramadoresSemPatria/applika)
 
 ## Layout
 
