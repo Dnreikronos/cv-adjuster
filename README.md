@@ -28,7 +28,6 @@ I'm Joao, a senior backend engineer (6+ years in Go) who spends the rest of his 
 
 ## Web3 community
 
-3. Requirements and keywords are analyzed (Must-Have vs Nice-to-Have, location/visa, seniority).
 4. A tailored `cv_output.tex` is generated, sections ordered by JD signal.
 5. A keyword coverage matrix is built; Must-Have gaps are fixed.
 6. Humanizer pass runs (zero em dashes, no AI-style filler).
