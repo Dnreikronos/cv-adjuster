@@ -78,3 +78,4 @@
 - **Large-codebase workflow**: small targeted patches, regression tests, bors-driven review and merge process
 
 ### Impact Summary
+- **Total submitted changes**: 4,288 additions / 1,205 deletions across 303 changed files
