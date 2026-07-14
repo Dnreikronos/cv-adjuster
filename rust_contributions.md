@@ -71,3 +71,4 @@
 ### Technical Skills Demonstrated
 - **Rust compiler internals**: HIR/AST lowering, type checking, trait selection, diagnostics, rustdoc, proc macro spans
 - **Type-system debugging**: binder regions, escaping self types, universes, auto-trait orphan rules, next-generation trait solver behavior
+- **Diagnostic quality**: reducing misleading suggestions, fixing spans, preventing duplicate notes, improving compiler guidance
