@@ -87,3 +87,4 @@ Six years of senior backend work, mostly in Go. A few things from that side:
 - Saved roughly $10k by migrating an invoicing stack from Java/Oracle to Go/PostgreSQL.
 
 The full backend history lives on my LinkedIn.
+
