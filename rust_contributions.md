@@ -22,3 +22,4 @@
 | #157725 | Keep generic suggestion for macro-expanded missing-type items | 3 | +14/-2 | 2026-06-12 |
 | #157280 | traits: Allow escaping self types in ExistentialTraitRef::with_self_ty | 4 | +61/-7 | 2026-06-11 |
 | #157335 | bootstrap: Handle dotted table keys when parsing bootstrap.toml | 2 | +104/-5 | 2026-06-10 |
+| #157542 | Reject `#[repr(packed)]` on `#[pin_v2]` types | 4 | +106/-0 | 2026-06-09 |
