@@ -51,3 +51,4 @@
 
 | # | Title | Files Changed | +/- | Opened |
 |---|-------|--------------|-----|--------|
+| #158827 | cranelift: fix backend limit diagnostics | 8 | +65/-14 | 2026-07-05 |
