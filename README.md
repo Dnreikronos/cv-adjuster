@@ -13,7 +13,6 @@ I'm Joao, a senior backend engineer (6+ years in Go) who spends the rest of his 
 
 **[DarkPool-Exchange](https://github.com/Dnreikronos/DarkPool-Exchange)**, a ZK dark pool DEX. Orders stay private until settlement. The engine matches them in batch auctions every 5 seconds with one clearing price per round, which kills most front-running and MEV. I work on the Rust and Web3 side: halo2 and arkworks circuits, WASM and native proof generation, the proof aggregator, and the Solidity verifier integration.
 
-## Layout
 
 ```text
 cv-adjuster/
