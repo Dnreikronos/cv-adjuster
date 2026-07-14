@@ -32,3 +32,4 @@
 
 ## Open Contributions (12 - in review)
 
+| # | Title | Files Changed | +/- | Opened |
