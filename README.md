@@ -56,6 +56,7 @@ Current open rustc work covers eager invocation parent handling, invalid direct 
 
 [All my rustc PRs](https://github.com/rust-lang/rust/pulls?q=author%3ADnreikronos).
 
+**[Sway](https://github.com/FuelLabs/sway)** (Rust, 61k+ stars): the smart-contract language for the Fuel blockchain. 7 PRs submitted, 1 merged.
 
 ### AI skill
 
