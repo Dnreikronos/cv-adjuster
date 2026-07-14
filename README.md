@@ -15,7 +15,6 @@ I'm Joao, a senior backend engineer (6+ years in Go) who spends the rest of his 
 
 **[zksettle](https://github.com/yuribodo/zksettle)**, a Solana compliance layer for stablecoin fintechs. Proves travel-rule and sanctions conformance without putting any PII on-chain. A Token-2022 Transfer Hook verifies Groth16 proofs in under 200k compute units. Off-chain side is a Rust workspace: issuer service, OFAC sanctions updater with a Sparse Merkle Tree, Helius-webhook indexer that pins attestations to Arweave, and an axum API gateway.
 
-```text
 cv-adjuster/
   CLAUDE.md            # full generation ruleset (source of truth for behavior)
   README.md            # this file
