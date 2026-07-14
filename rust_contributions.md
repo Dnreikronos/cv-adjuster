@@ -69,3 +69,4 @@
 - **Cranelift backend**: backend limit diagnostics (1 PR)
 
 ### Technical Skills Demonstrated
+- **Rust compiler internals**: HIR/AST lowering, type checking, trait selection, diagnostics, rustdoc, proc macro spans
