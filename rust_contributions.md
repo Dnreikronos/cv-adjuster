@@ -75,3 +75,4 @@
 - **ICE prevention**: rustdoc delegated async functions, method suggestions, assumptions-on-binders edge cases
 - **Language feature support**: generic const args, pin projection, const argument lowering, ergonomic clones capture behavior
 - **Build tooling**: bootstrap configuration parsing and test-driven compiler changes
+- **Large-codebase workflow**: small targeted patches, regression tests, bors-driven review and merge process
