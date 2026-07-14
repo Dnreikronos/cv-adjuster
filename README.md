@@ -19,7 +19,6 @@ I'm Joao, a senior backend engineer (6+ years in Go) who spends the rest of his 
 
 ## Other Web3 projects
 
-- [`tectonic`](https://tectonic-typst.dev/) for LaTeX compilation
 - `pdftotext` (poppler) for extraction validation
 - `applika-cli` for application tracking (see below)
 
