@@ -68,3 +68,4 @@
 - **Bootstrap/build system**: dotted table key handling in `bootstrap.toml` (1 PR)
 - **Cranelift backend**: backend limit diagnostics (1 PR)
 
+### Technical Skills Demonstrated
