@@ -26,6 +26,7 @@ I'm Joao, a senior backend engineer (6+ years in Go) who spends the rest of his 
 
 ---
 
+## Web3 community
 
 1. Provide the job description and any extra target skills.
 2. The base CV (`cv_base.tex`) is read as the content source of truth.
