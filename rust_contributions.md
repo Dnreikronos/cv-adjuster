@@ -11,3 +11,4 @@
 | # | Title | Files Changed | +/- | Merged |
 |---|-------|--------------|-----|--------|
 | #156968 | diagnostics: suggest generic_const_args for const ops | 73 | +219/-30 | 2026-07-11 |
+| #157835 | expand free alias types in the auto-trait orphan check | 5 | +82/-13 | 2026-07-05 |
