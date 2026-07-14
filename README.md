@@ -74,6 +74,7 @@ Current open rustc work covers eager invocation parent handling, invalid direct 
 
 **Backend (day-job stack):** Go, Spring Boot, NestJS, REST, gRPC, GraphQL, microservices, Kafka, PostgreSQL, MongoDB, Redis
 
+**Infra:** Docker, Kubernetes, ArgoCD, Datadog, AWS, OCI
 
 ### Other Applika commands
 
