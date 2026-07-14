@@ -80,6 +80,7 @@ Current open rustc work covers eager invocation parent handling, invalid direct 
 
 ## Backend, briefly
 
+Six years of senior backend work, mostly in Go. A few things from that side:
 
 - Final CV PDF is always `joao_soares_curriculum_vitae.pdf`.
 - Cover letters are per-company: `cover_letter_<company>.pdf` / `.tex`.
