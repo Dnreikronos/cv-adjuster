@@ -52,6 +52,7 @@ Plus 5 merged PRs on the OCaml extension (Dune support, MLX files, LSP argument 
 - [#157223](https://github.com/rust-lang/rust/pull/157223): fixed a rustdoc ICE on delegated async functions.
 - [#156861](https://github.com/rust-lang/rust/pull/156861): suppressed garbled strict-provenance lint suggestions inside macros.
 
+Current open rustc work covers eager invocation parent handling, invalid direct const-arg owner rejection, rustdoc auto-trait normalization, anonymous const recovery, binder diagnostics, next-solver region constraints, proc-macro spans, and const-arg tuple-call lowering.
 
 ```bash
 pipx install applika-cli      # or: uv tool install applika-cli
