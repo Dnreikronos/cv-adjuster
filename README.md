@@ -45,7 +45,6 @@ Plus 5 merged PRs on the OCaml extension (Dune support, MLX files, LSP argument 
 
 **[Rust compiler](https://github.com/rust-lang/rust)** (Rust, 114k+ stars): 29 PRs submitted, 18 merged across diagnostics, type checking, traits, rustdoc, pin projection, formatting diagnostics, and bootstrap.
 
-### One-time setup (per device)
 
 Already installed in this environment via `pipx` (binary at `~/.local/bin/applika.exe`, on PATH). To reproduce on a new machine:
 
