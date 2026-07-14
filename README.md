@@ -38,6 +38,7 @@ Web3 Technical Mentor and Ambassador at **Borderless Coding** (USA). Mentored 60
 
 - [#51035](https://github.com/zed-industries/zed/pull/51035): found and fixed a macOS deadlock in the GPUI rendering framework. Re-entrant key status changes were freezing the UI.
 - [#50705](https://github.com/zed-industries/zed/pull/50705): reworked picker selection logic across 11 files so non-selectable entries can no longer confirm unintended actions in the command palette.
+- [#51623](https://github.com/zed-industries/zed/pull/51623): SVG renderer was failing to render text when system fonts were unavailable.
 
 [Applika](https://github.com/ProgramadoresSemPatria/applika) is a job-application tracker. Every generated application is also logged there via its CLI.
 
