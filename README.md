@@ -47,6 +47,7 @@ Plus 5 merged PRs on the OCaml extension (Dune support, MLX files, LSP argument 
 
 - [#158637](https://github.com/rust-lang/rust/pull/158637): fixed HIR type lowering by avoiding self type lookup for inherent aliases.
 - [#158222](https://github.com/rust-lang/rust/pull/158222): fixed foreign-format diagnostic hints around `println!` newlines.
+- [#158081](https://github.com/rust-lang/rust/pull/158081): recovered deferred closure calls after trait-system errors.
 
 Already installed in this environment via `pipx` (binary at `~/.local/bin/applika.exe`, on PATH). To reproduce on a new machine:
 
