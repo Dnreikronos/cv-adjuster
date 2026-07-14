@@ -56,3 +56,4 @@
 
 ---
 
+## Areas of Expertise Demonstrated
