@@ -7,7 +7,6 @@ I'm Joao, a senior backend engineer (6+ years in Go) who spends the rest of his 
 - 49 merged PRs across Rust open source: 30 in [Zed](https://github.com/zed-industries/zed), 18 in the [Rust compiler](https://github.com/rust-lang/rust), 1 in [Sway](https://github.com/FuelLabs/sway).
 - Web3 mentor at Borderless Coding: 60+ engineers, 20+ live workshops.
 
-## What this repo does
 
 Given a job description, it produces:
 
