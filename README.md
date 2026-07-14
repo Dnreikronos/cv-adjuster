@@ -70,7 +70,6 @@ Current open rustc work covers eager invocation parent handling, invalid direct 
 
 **ZK:** halo2, arkworks, Groth16 (BN254), Circom, Noir, WASM proof generation, Sparse Merkle Trees
 
-applika applications new \
   --company "<company>" \
   --role "<role title>" \
   --platform "<LinkedIn | Email | company site | ...>" \
