@@ -34,6 +34,7 @@ Web3 Technical Mentor and Ambassador at **Borderless Coding** (USA). Mentored 60
 
 ## Open source
 
+**[Zed](https://github.com/zed-industries/zed)** (Rust, 70k+ stars): 56 PRs submitted, 30 merged across 15+ subsystems, around 6,800 lines. A few I'm proud of:
 
 ## Applika tracking integration
 
