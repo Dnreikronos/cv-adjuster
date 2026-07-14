@@ -9,6 +9,7 @@ I'm Joao, a senior backend engineer (6+ years in Go) who spends the rest of his 
 
 ---
 
+## What I'm building right now
 
 - A tailored `cv_output.tex`, compiled to `joao_soares_curriculum_vitae.pdf`
 - A per-company cover letter (`cover_letter_<company>.tex` / `.pdf`)
