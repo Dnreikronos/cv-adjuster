@@ -72,6 +72,7 @@ Current open rustc work covers eager invocation parent handling, invalid direct 
 
 **Languages:** Rust, Go, TypeScript, Solidity, Java, Python, SQL, Bash
 
+**Backend (day-job stack):** Go, Spring Boot, NestJS, REST, gRPC, GraphQL, microservices, Kafka, PostgreSQL, MongoDB, Redis
 
 - Required: `--company`, `--role`, `--platform`, `--mode`, `--date`.
 - `--mode active` when you applied; `--mode passive` when a recruiter reached out first.
