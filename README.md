@@ -54,7 +54,6 @@ Plus 5 merged PRs on the OCaml extension (Dune support, MLX files, LSP argument 
 
 Current open rustc work covers eager invocation parent handling, invalid direct const-arg owner rejection, rustdoc auto-trait normalization, anonymous const recovery, binder diagnostics, next-solver region constraints, proc-macro spans, and const-arg tuple-call lowering.
 
-```bash
 pipx install applika-cli      # or: uv tool install applika-cli
 applika login                 # GitHub OAuth, session saved to ~/.config/applika/session.json
 applika whoami                # confirm the session
